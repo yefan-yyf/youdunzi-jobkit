@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>岗位管理 · 油墩子求职工作台</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/ux.css">
+  <link rel="stylesheet" href="/static/dashboard.css">
+  <link rel="stylesheet" href="/static/shell.css">
+</head>
+<body class="home y-app">
+<div class="app-shell">
+  <aside class="yside" aria-label="工作区导航">
+    <a class="yside-brand" href="/">
+      <img class="yside-logo" src="/static/youdunzi-cat.jpg" width="512" height="512" alt="油墩子的猫">
+      <span class="yside-brandtext"><strong>油墩子</strong><span>求职工作台</span><small>本地版 · 不自动投递</small></span>
+    </a>
+    <div class="yside-label"><span>工作区</span><small>WORKSPACE</small></div>
+    <nav class="yside-nav" aria-label="主导航">
+        <a class="yside-link" href="/search">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span>
+          <span class="yside-txt"><strong>找工作</strong><small>搜岗位 · AI 初筛 · 多平台</small></span>
+        </a>
+        <a class="yside-link is-on" href="/" aria-current="page">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2.4"/><path d="M9 7.5V5.8A1.8 1.8 0 0 1 10.8 4h2.4A1.8 1.8 0 0 1 15 5.8v1.7M3.5 12.4h17M10.5 12.4v2h3v-2"/></svg></span>
+          <span class="yside-txt"><strong>岗位管理</strong><small>岗位库 · 证据 · 回收站</small></span>
+        </a>
+        <a class="yside-link" href="/resumes">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.3 3.8h7.2l4.2 4.2v12.2H6.3z"/><path d="M13.3 3.9v4.3h4.3M9.3 12h5.4M9.3 15.4h5.4M9.3 18.2h3.2"/></svg></span>
+          <span class="yside-txt"><strong>简历</strong><small>底稿库 · 定制工坊 · 事实账本</small></span>
+        </a>
+        <a class="yside-link" href="/tracker">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.8" y="5.3" width="16.4" height="14.9" rx="2.4"/><path d="M7.7 3.5v4M16.3 3.5v4M3.9 10h16.2M8.2 14.1l2.1 2.1 4.6-4.4"/></svg></span>
+          <span class="yside-txt"><strong>求职跟进</strong><small>跟进 · 面试 · 漏斗</small></span>
+        </a>
+    </nav>
+    <div class="yside-spacer"></div>
+    <button class="yside-kbtn" type="button" data-ux-palette>快速跳转 <kbd>⌘K</kbd></button>
+    <div class="yside-foot"><strong>本地模式 · 不自动投递</strong><small>资料保存在这台电脑</small></div>
+  </aside>
+  <div class="main-col">
+    <header class="topbar">
+    <div class="topbar-inner">
+      <a class="tb-brand" href="/" aria-label="油墩子求职工作台 首页">
+        <img class="tb-brand-mark" src="/static/youdunzi-cat.jpg" width="512" height="512" alt="" aria-hidden="true">
+        <span class="tb-brand-text">油墩子求职工作台</span>
+      </a>
+      <div class="tb-context"><span class="tb-section">岗位管理</span><span class="tb-slash" aria-hidden="true">/</span><span class="tb-page">岗位库</span></div>
+      <nav class="top-actions" aria-label="快捷操作">
+        <button class="btn btn-primary" id="open-add" type="button">＋ 收一个岗位</button>
+        <button class="tb-kbtn" type="button" data-ux-palette aria-label="快速跳转" title="快速跳转（⌘K）"><span class="tb-kbtn-ico" aria-hidden="true">⌕</span><span class="tb-kbtn-txt">快速跳转</span><kbd>⌘K</kbd></button>
+        <details class="tb-settings">
+            <summary class="tb-setbtn" aria-label="设置与工具菜单">设置与工具<span class="tb-caret" aria-hidden="true">▾</span></summary>
+            <div class="tb-menu">
+              <div class="tb-menu-title">设置与工具</div>
+              <a href="/ai"><strong>AI 设置</strong><small>模型、接口与调用日志</small></a>
+              <a href="/browser"><strong>平台登录</strong><small>受控 Chrome 登录与只读采集</small></a>
+              <a href="/tools"><strong>数据与工具</strong><small>备份恢复、MCP、Chrome 扩展</small></a>
+              <a href="/onboarding"><strong>新手指引</strong><small>六步上手进度</small></a>
+              <div class="tb-menu-foot">本地模式 · 不自动投递</div>
+            </div>
+          </details>
+      </nav>
+    </div>
+  </header>
+    <div class="ysubbar" aria-label="本组导航">
+    <div class="ysubbar-inner">
+      <nav class="ysubnav" aria-label="本组页面">
+        <a class="ysub-link is-on" href="/" aria-current="page">岗位库</a>
+        <a class="ysub-link" href="/evidence">岗位证据</a>
+        <a class="ysub-link" href="/trash">回收站</a>
+      </nav>
+      <div class="ysub-aux"><a class="ysub-auxlink" href="/api/export.csv" title="导出全部岗位为 CSV">导出 CSV</a></div>
+    </div>
+  </div>
+    <main class="wrap">
+        <section class="hero" aria-labelledby="home-title">
+          <div class="hero-copy">
+            <p class="hero-kicker"><span class="hero-kicker-line" aria-hidden="true"></span>岗位库 <i>·</i> <span id="brief-date">今日</span></p>
+            <h1 id="home-title">岗位管理</h1>
+            <p class="hero-sub">岗位库、今日下一步和各岗位状态都在这里；回收站只可恢复，不设自动期限；投递由你自己完成。</p>
+            <details class="hero-more">
+              <summary>本页怎么看 <small>下一步 → 评估 → 定制 → 人工投递 → 记录</small></summary>
+              <div class="hero-more-body">
+                <p class="hero-sub">
+                  首页只读本地资料，不会自动发起 AI 请求或投递。收来的 JD 先评估、再按岗位定制材料，
+                  投递后回这里记录进度。
+                </p>
+                <div class="flow" aria-label="工作流">
+                  <b>01 采集 JD</b><span class="arrow" aria-hidden="true">→</span>
+                  <b>02 评估打分</b><span class="arrow" aria-hidden="true">→</span>
+                  <b>03 定制简历</b><span class="arrow" aria-hidden="true">→</span>
+                  <b>04 人工投递</b><span class="arrow" aria-hidden="true">→</span>
+                  <b>05 记录进度</b>
+                </div>
+              </div>
+            </details>
+          </div>
+
+          <div class="pace" aria-label="队列节奏">
+            <div class="pace-head"><span>队列节奏 <small>QUEUE PULSE</small></span><b id="pace-label">—</b></div>
+            <div class="pace-track" id="pace-track" role="progressbar" aria-label="在跟候选里已有评分或报告的比例" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="暂无在跟候选"><i id="pace-fill"></i></div>
+            <p class="pace-note" id="pace-note">正在读取岗位记录…</p>
+          </div>
+        </section>
+
+        <div class="dash-grid">
+          <div class="dash-main">
+            <section class="next-card" id="next-card" aria-labelledby="next-title">
+              <div class="next-main">
+                <p class="next-kicker"><span class="spark" aria-hidden="true">✦</span> 今日下一步 <small>NEXT STEP</small><span class="next-rule">按「状态 → 时间」规则排出 · 不是 AI 评分</span></p>
+                <h2 id="next-title">正在翻你的岗位记录…</h2>
+                <p class="next-sub" id="next-sub">只读本地资料；本页不会自动发起 AI 请求，也不会自动投递。</p>
+                <div class="next-facts" id="next-facts" aria-label="这条岗位的已有记录"></div>
+                <div class="next-actions" id="next-actions"></div>
+                <p class="next-fine" id="next-fine">排序只看状态与时间，不是 AI 推荐，也不代表匹配度。</p>
+              </div>
+              <aside class="gate" aria-label="做决定前先看清">
+                <div class="gate-head"><span>下决定前，先看清</span><small>READ BEFORE YOU GO</small></div>
+                <ul class="gate-list" id="gate-list"><li><span class="gate-ico" aria-hidden="true">·</span><span><b>正在读取</b><small>只摆记录里已有的东西。</small></span></li></ul>
+                <div class="gate-stamp"><span class="gate-stamp-dot" aria-hidden="true">!</span><span id="gate-stamp"><b>不替你下结论</b><small>缺的项会写「尚未评估」。</small></span></div>
+              </aside>
+            </section>
+
+            <section class="queue" id="queue" aria-labelledby="queue-title">
+              <div class="queue-head">
+                <div class="queue-title-wrap">
+                  <p class="section-kicker">JOB QUEUE</p>
+                  <h2 id="queue-title">岗位队列 <span class="queue-count" id="queue-count">正在读取…</span></h2>
+                </div>
+              </div>
+
+              <div class="toolbar">
+                <div class="chips" id="filters" role="group" aria-label="按状态筛选"></div>
+                <label class="searchbox">
+                  <input id="search" type="search" placeholder="搜岗位、公司、标签…" autocomplete="off" aria-label="搜索岗位">
+                </label>
+              </div>
+
+              <div class="rule-toolbar" role="group" aria-label="粗筛与范围筛选">
+                <div class="chips rule-chips" id="rule-filters" role="group" aria-label="按粗筛结果筛选" aria-describedby="rule-note"></div>
+                <div class="range-filters">
+                  <label class="selectbox">
+                    <span>时间</span>
+                    <select id="time-filter" aria-label="按时间筛选">
+                      <option value="">不限</option>
+                      <option value="post7">7 天内发布</option>
+                      <option value="post30">30 天内发布</option>
+                      <option value="seen7">7 天内采集</option>
+                      <option value="seen30">30 天内采集</option>
+                    </select>
+                  </label>
+                  <label class="selectbox" id="city-filter-wrap">
+                    <span>城市</span>
+                    <select id="city-filter" aria-label="按城市筛选"><option value="">全部</option></select>
+                  </label>
+                </div>
+                <p class="rule-note" id="rule-note"><span class="rule-note-tag">默认</span><span>「可看」会隐藏被粗筛排除的岗位；要看到它们，切到上方粗筛栏的「全部」或「已排除」。</span></p>
+              </div>
+
+              <div class="queue-overview">
+                <div class="queue-overview-label">队列概览 <small>OVERVIEW</small></div>
+                <section class="stats" id="stats" aria-label="岗位数据概览">
+                  <div class="stat"><div class="n">—</div><div class="l">加载中</div></div>
+                  <div class="stat"><div class="n">—</div><div class="l">加载中</div></div>
+                  <div class="stat"><div class="n">—</div><div class="l">加载中</div></div>
+                  <div class="stat"><div class="n">—</div><div class="l">加载中</div></div>
+                </section>
+              </div>
+
+              <div class="list-head">
+                <h2 class="list-title">岗位列表</h2>
+                <p class="list-summary" id="list-summary" role="status" aria-live="polite">正在加载岗位…</p>
+              </div>
+
+              <section id="job-list" class="job-list" aria-label="岗位列表">
+                <div class="empty-state">
+                  <div class="glyph">◎</div>
+                  <h3>正在打开你的岗位库…</h3>
+                  <p>如果一直停在这里，请确认本机服务 jobkit.py serve 还在运行。</p>
+                </div>
+              </section>
+            </section>
+
+            <details class="howto" id="howto">
+              <summary>三步用起来 <span class="small-note">书签抓取 · 页面 AI · 你自己按下投递键</span></summary>
+              <div class="howto-grid">
+                <div class="howto-card">
+                  <div class="step">01</div>
+                  <h3>把 JD 收进来</h3>
+                  <p>先把这个按钮拖到书签栏，再打开 BOSS / 猎聘 / 智联的岗位详情页点一下。<br>如果页面上选了文字，只收选中的那一段。</p>
+                  <a class="bookmarklet" id="bookmarklet" href="#" title="把按钮拖到浏览器书签栏，不要直接点">↧ 拖我 · 收岗位</a>
+                  <div class="bookmarklet-row">
+                    <button class="linklike" id="copy-bookmarklet" type="button">复制书签代码</button>
+                    <span class="hint">拖不进去就新建书签、把代码粘到网址里</span>
+                  </div>
+                  <p class="hint">也可以在右上角「收一个岗位」里贴上链接或正文；公司官网的招聘链接直接粘进去，会自动渲染。</p>
+                </div>
+                <div class="howto-card">
+                  <div class="step">02</div>
+                  <h3>用页面上的 AI 按钮</h3>
+                  <p>点开一个岗位，页面上有「AI 岗位评估」「AI 定制简历」「AI 写开场白」「AI 出面试准备」；先到 <a href="/ai">AI 设置</a> 配好兼容 OpenAI 的模型。</p>
+                  <p class="hint">评估会读 JD、求职画像和事实底稿，生成时可以边看边写；结果自动写回本岗位的报告和简历。</p>
+                  <p class="hint">JD 只有标题时会先提醒你补全，不会把空泛的分数当完整依据。</p>
+                </div>
+                <div class="howto-card">
+                  <div class="step">03</div>
+                  <h3>定制 · 投递 · 记录</h3>
+                  <p>先在岗位详情点「AI 定制简历」生成，再到 <a href="/review">定制简历工坊</a> 审阅、调模板/版式和导出 PDF；内容只能用底稿和当前在线简历里的事实。</p>
+                  <p>投递仍然由你本人去原平台确认。投完把状态改成「已投递」，后来有回复、面试都记在这里。</p>
+                  <p class="hint">还没有当前在线简历？到 <a href="/resumes">在线简历底稿库</a> 上传并拆分、核对。</p>
+                </div>
+              </div>
+            </details>
+
+            <footer class="home-foot">
+              <p class="privacy-note" id="privacy-note">资料保存在本机；使用 AI 时相关内容会发送到你配置的接口。不自动投递，也不自动联系。 <a href="/ai">查看 AI 设置</a></p>
+            </footer>
+          </div>
+
+          <aside class="rail" aria-label="判断留给你">
+            <div class="rail-head">
+              <span class="rail-mark" aria-hidden="true">✦</span>
+              <div>
+                <h2>判断留给你</h2>
+                <p>JUDGEMENT, NOT AUTO-PILOT</p>
+              </div>
+            </div>
+            <p class="rail-lead">这里只摆出记录里已有的东西。<br>没有的，就写「尚未评估」。</p>
+
+            <div class="rail-block">
+              <div class="rail-label">当前这条 <small>AT A GLANCE</small></div>
+              <ul class="rail-facts" id="rail-facts">
+                <li><span>评分</span><b class="is-off">—</b></li>
+                <li><span>评估报告</span><b class="is-off">—</b></li>
+                <li><span>定制简历</span><b class="is-off">—</b></li>
+                <li><span>开场白</span><b class="is-off">—</b></li>
+                <li><span>面试准备</span><b class="is-off">—</b></li>
+              </ul>
+            </div>
+
+            <div class="rail-confirm">
+              <div class="rail-confirm-head">
+                <span class="rail-dot" aria-hidden="true">!</span>
+                <div><strong>轮到你确认</strong><small>ALWAYS YOUR CALL</small></div>
+              </div>
+              <p>本页不会自动发起 AI 请求；评估、定制简历、开场白与面试准备，都在你点下按钮之后才开始。</p>
+              <p class="rail-hard">投递与联系，也必须你本人去原平台完成。</p>
+            </div>
+
+            <div class="rail-block">
+              <div class="rail-label">工具会做 / 不会做</div>
+              <ul class="rail-split">
+                <li class="will"><b>会</b>收取 JD、按规则筛选、保存记录</li>
+                <li class="will"><b>会</b>在你点击后，调用你配置的 AI</li>
+                <li class="wont"><b>不会</b>自动评估、自动投递或联系</li>
+              </ul>
+            </div>
+
+            <div class="rail-foot"><span>AI 只在点击后运行</span><span>每一步都由你确认</span></div>
+          </aside>
+        </div>
+      </main>
+<dialog id="add-dialog" aria-labelledby="add-title">
+    <form id="add-form" novalidate>
+      <div class="dialog-head">
+        <div>
+          <h2 id="add-title">收一个岗位</h2>
+          <p>从招聘页或公司官网粘贴。没贴正文的话，会先试着去抓这个链接。</p>
+        </div>
+        <button class="icon-btn" id="add-close" type="button" aria-label="关闭">×</button>
+      </div>
+      <div class="form-grid">
+        <div class="field">
+          <label for="f-url">原链接 <span class="opt">选填</span></label>
+          <input id="f-url" name="url" type="url" placeholder="https://www.zhipin.com/job_detail/…">
+        </div>
+        <div class="field">
+          <label for="f-source">来源</label>
+          <input id="f-source" name="source" placeholder="BOSS直聘 / 公司官网 / 手动录入">
+        </div>
+        <div class="field">
+          <label for="f-title">岗位名称 <span class="opt">选填</span></label>
+          <input id="f-title" name="title" placeholder="例如：运营主管">
+        </div>
+        <div class="field">
+          <label for="f-company">公司 <span class="opt">选填</span></label>
+          <input id="f-company" name="company" placeholder="公司全称或品牌名">
+        </div>
+        <div class="field">
+          <label for="f-location">地点 <span class="opt">选填</span></label>
+          <input id="f-location" name="location" placeholder="城市 · 区县">
+        </div>
+        <div class="field">
+          <label for="f-salary">薪资 <span class="opt">选填</span></label>
+          <input id="f-salary" name="salary" placeholder="15-25K · 13薪">
+        </div>
+        <div class="field">
+          <label for="f-posted">发布 / 更新日期 <span class="opt">选填</span></label>
+          <input id="f-posted" name="posted_at" type="date">
+        </div>
+        <div class="field full">
+          <label for="f-text">JD 正文 <span class="opt">不填正文就会尝试抓链接</span></label>
+          <textarea id="f-text" name="text" rows="8" placeholder="把岗位职责和要求粘在这里；或只贴一个链接，保存后由服务端去抓。"></textarea>
+        </div>
+      </div>
+      <p class="dialog-body-hint">保存后可以进去补公司、薪资和状态；评估、改简历都在岗位详情页里发起。</p>
+      <p class="dialog-error" id="add-error" role="alert"></p>
+      <div class="dialog-foot">
+        <button class="btn" id="add-cancel" type="button">取消</button>
+        <button class="btn btn-primary" id="add-submit" type="submit">收进岗位库 →</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="job-trash-dialog" id="trash-dialog" aria-labelledby="trash-dialog-title" aria-describedby="trash-dialog-lead">
+    <div class="job-trash-dialog-head">
+      <p class="job-trash-kicker">移入回收站 · 可恢复</p>
+      <h2 id="trash-dialog-title">把这个岗位移入回收站？</h2>
+      <p class="job-trash-lead" id="trash-dialog-lead">岗位会从岗位库和单岗页移走；关联资料不会删除，之后可以在回收站恢复。</p>
+    </div>
+    <div class="job-trash-dialog-body">
+      <dl class="job-trash-facts">
+        <div><dt>岗位</dt><dd id="trash-job-title">—</dd></div>
+        <div><dt>公司</dt><dd id="trash-job-company">—</dd></div>
+        <div><dt>岗位 ID</dt><dd id="trash-job-id">—</dd></div>
+      </dl>
+      <div class="job-trash-keep">
+        <p class="job-trash-keep-title">这些关联资料会保留</p>
+        <ul class="job-trash-keep-list">
+          <li>评估报告、定制简历、开场白、面试准备</li>
+          <li>求职 CRM 的跟进记录、联系人、面试、任务等关联数据</li>
+        </ul>
+        <p class="job-trash-keep-note">原始 JD、时间线和岗位文件一起进入回收站；不会自动清空，也不会永久删除。</p>
+      </div>
+      <div class="job-trash-error" id="trash-dialog-error" role="alert" tabindex="-1" hidden>
+        <strong id="trash-error-title"></strong>
+        <p id="trash-error-message"></p>
+        <p id="trash-error-note" class="job-trash-error-note"></p>
+      </div>
+    </div>
+    <div class="job-trash-dialog-actions">
+      <button class="btn" id="trash-cancel-btn" type="button">取消</button>
+      <button class="btn job-trash-confirm" id="trash-confirm-btn" type="button">确认移入回收站</button>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <nav class="ybotnav" aria-label="移动端主导航">
+    <a class="ybot-link" href="/search"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span><span>找工作</span></a>
+    <a class="ybot-link is-on" href="/" aria-current="page"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2.4"/><path d="M9 7.5V5.8A1.8 1.8 0 0 1 10.8 4h2.4A1.8 1.8 0 0 1 15 5.8v1.7M3.5 12.4h17M10.5 12.4v2h3v-2"/></svg></span><span>岗位管理</span></a>
+    <a class="ybot-link" href="/resumes"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.3 3.8h7.2l4.2 4.2v12.2H6.3z"/><path d="M13.3 3.9v4.3h4.3M9.3 12h5.4M9.3 15.4h5.4M9.3 18.2h3.2"/></svg></span><span>简历</span></a>
+    <a class="ybot-link" href="/tracker"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.8" y="5.3" width="16.4" height="14.9" rx="2.4"/><path d="M7.7 3.5v4M16.3 3.5v4M3.9 10h16.2M8.2 14.1l2.1 2.1 4.6-4.4"/></svg></span><span>求职跟进</span></a>
+    <button class="ybot-link ybot-jump" type="button" data-ux-palette aria-label="快速跳转" title="快速跳转"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span><span>跳转</span></button>
+  </nav>
+
+  <script src="/static/dashboard.js"></script>
+  <script src="/static/ux.js"></script>
+</body>
+</html>

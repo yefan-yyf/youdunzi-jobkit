@@ -1,0 +1,257 @@
+/* 在线简历库 /resumes */
+.resume-wrap { padding-bottom: 90px; }
+.resume-hero { margin-bottom: 26px; }
+
+.resume-page-msg {
+  margin: 0 0 16px;
+  padding: 12px 15px;
+  border: 1px solid #c6e1d4;
+  border-radius: 10px;
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  font-size: 13px;
+  line-height: 1.65;
+}
+.resume-page-msg.bad { border-color: #e8c3be; background: var(--red-soft); color: var(--red); }
+
+.resume-import-row {
+  display: grid;
+  grid-template-columns: minmax(260px, 1.25fr) minmax(200px, 1fr) auto;
+  gap: 14px;
+  align-items: end;
+}
+.resume-import-row .field { margin-bottom: 0; }
+.resume-import-submit { padding-bottom: 1px; }
+.resume-import-submit .btn { height: 38px; padding: 0 22px; white-space: nowrap; }
+#file-input {
+  width: 100%;
+  min-width: 0;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--card);
+  font-size: 12px;
+  line-height: 1.5;
+}
+#file-input::file-selector-button {
+  margin-right: 10px;
+  padding: 5px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--paper-2);
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+#import-result { margin-top: 12px; }
+#import-result ul { margin: 6px 0 0 18px; padding: 0; }
+
+.resume-list { display: flex; flex-direction: column; gap: 10px; }
+.resume-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card);
+}
+.resume-item.current {
+  border-color: #9ac6b8;
+  box-shadow: inset 3px 0 0 var(--accent);
+  background: linear-gradient(90deg, rgba(13, 122, 95, .045), var(--card) 45%);
+}
+.resume-item-main { min-width: 0; flex: 1; }
+.resume-item-title { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; font-size: 15px; line-height: 1.5; }
+.resume-item-title b { font-weight: 700; }
+.resume-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border: 1px solid #bfe0d1;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  font-size: 10.5px;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+.resume-badge.plain { border-color: var(--line); background: var(--paper-2); color: var(--muted); font-weight: 500; }
+.resume-item-meta { margin-top: 3px; color: var(--muted); font-size: 11.5px; line-height: 1.7; }
+.resume-snippet { margin-top: 5px; color: var(--ink-2); font-size: 12.5px; line-height: 1.65; overflow-wrap: anywhere; }
+.resume-item-actions { flex: 0 0 auto; display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; max-width: 300px; }
+.resume-item-actions .btn-small { height: 30px; padding: 0 10px; font-size: 11.5px; }
+
+.btn-danger { border-color: #e2bcb5; color: var(--red); }
+.btn-danger:hover { background: var(--red-soft); border-color: #d9a79f; }
+
+#editor-card { margin-top: 18px; }
+.resume-editor {
+  width: 100%;
+  min-height: 480px;
+  padding: 14px 15px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 1.8;
+  tab-size: 2;
+  white-space: pre-wrap;
+}
+.resume-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 4px; }
+.resume-actions .btn { height: 34px; padding: 0 15px; font-size: 12px; }
+.raw-resume { margin-top: 16px; padding-top: 13px; border-top: 1px solid var(--line); }
+.raw-resume summary { cursor: pointer; color: var(--muted); font-size: 12px; user-select: none; }
+.raw-resume summary:hover { color: var(--accent-ink); }
+.raw-resume pre {
+  max-height: 380px;
+  margin: 10px 0 0;
+  padding: 12px;
+  overflow: auto;
+  border-radius: 8px;
+  background: var(--paper-2);
+  color: var(--ink-2);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.75;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.resume-help { margin-top: 18px; }
+.resume-help ol { margin: 8px 0 6px 18px; padding: 0; color: var(--ink-2); font-size: 13px; line-height: 1.9; }
+.resume-help li { margin-bottom: 5px; }
+.resume-help .note { margin-top: 10px; }
+
+/* 模块化在线简历编辑器 */
+.rs-modules { display: flex; flex-direction: column; gap: 14px; margin: 14px 0 4px; }
+.rs-module {
+  padding: 14px 16px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+}
+.rs-module-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 4px;
+}
+.rs-module-head > div { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; min-width: 0; }
+.rs-seq { color: var(--accent-ink); font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; }
+.rs-module-head h3 { margin: 0; font-size: 16px; line-height: 1.5; }
+.rs-count { color: var(--muted); font-size: 11.5px; }
+.rs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+.rs-field { margin-bottom: 0; }
+.rs-span-2 { grid-column: span 2; }
+.rs-span-3 { grid-column: 1 / -1; }
+.rs-module .field textarea { min-height: 68px; }
+.rs-empty {
+  margin-top: 10px;
+  padding: 13px 14px;
+  border: 1px dashed var(--line);
+  border-radius: 9px;
+  color: var(--muted);
+  font-size: 12.5px;
+  line-height: 1.8;
+  background: var(--paper-2);
+}
+.rs-item {
+  position: relative;
+  margin-top: 10px;
+  padding: 12px 12px 2px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--paper-2);
+}
+.rs-item-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+.rs-item-lead { display: flex; align-items: flex-start; gap: 8px; min-width: 0; flex: 1; }
+.rs-drag-handle {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  margin-top: -1px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--card);
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1;
+  letter-spacing: -2px;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+}
+.rs-drag-handle:hover, .rs-drag-handle:focus-visible { color: var(--accent-ink); border-color: var(--accent); }
+.rs-drag-handle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.rs-drag-handle:active { cursor: grabbing; }
+body.resume-busy .rs-drag-handle { opacity: .45; cursor: default; }
+.rs-item.rs-dragging { opacity: .45; }
+.rs-item.rs-drop-before::before, .rs-item.rs-drop-after::after {
+  content: "";
+  position: absolute;
+  left: 4px;
+  right: 4px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--accent);
+  pointer-events: none;
+}
+.rs-item.rs-drop-before::before { top: -7px; }
+.rs-item.rs-drop-after::after { bottom: -7px; }
+.rs-item-title { display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1; }
+.rs-item-title b { font-size: 13.5px; line-height: 1.6; overflow-wrap: anywhere; }
+.rs-item-no { color: var(--muted); font-size: 11px; }
+.rs-item-ops { display: flex; flex: 0 0 auto; flex-wrap: wrap; justify-content: flex-end; gap: 5px; }
+.rs-item-ops .btn, .rs-add-row .btn, .rs-module-head .btn { height: 30px; padding: 0 11px; font-size: 11.5px; }
+.rs-add-row { margin-top: 10px; }
+.rs-module > .rs-field { margin-top: 10px; }
+
+@media (max-width: 860px) {
+  .rs-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rs-span-3 { grid-column: 1 / -1; }
+  .rs-item-head { flex-direction: column; }
+  .rs-item-ops { justify-content: flex-start; }
+}
+@media (max-width: 560px) {
+  .rs-grid { grid-template-columns: 1fr; }
+  .rs-span-2, .rs-span-3 { grid-column: 1 / -1; }
+  .rs-module { padding: 12px 12px 14px; }
+  .rs-module-head { align-items: flex-start; }
+}
+
+@media (max-width: 860px) {
+  .resume-import-row { grid-template-columns: 1fr 1fr; }
+  .resume-import-submit { grid-column: 1 / -1; }
+  .resume-item { flex-direction: column; gap: 10px; }
+  .resume-item-actions { justify-content: flex-start; max-width: none; }
+}
+@media (max-width: 560px) {
+  .resume-import-row { grid-template-columns: 1fr; }
+  .resume-editor { min-height: 320px; }
+  .resume-actions .btn { height: auto; min-height: 34px; padding: 6px 12px; }
+}
+
+/* ---------- 照片元信息 / 空态小字对比度（features-audit F2） ----------
+   照片的基础样式在 ui/style.css（本文件在其后加载）；那里 .rs-photo-meta、
+   .rs-photo-state 空态仍是 --muted，.rs-photo-empty 仍是 #87877a，在暖纸底上
+   只有 3.2–3.9:1。这里只加深正常字号小字的文字颜色到 --ink-2（实测最差 7.97:1），
+   不改布局、背景和已通过的强调色；.rs-photo-state.is-on 仍用 --accent-ink，
+   装饰图标 .rs-photo-empty-ico 不在此范围。 */
+.rs-photo-state:not(.is-on),
+.rs-photo-meta,
+.rs-photo-empty { color: var(--ink-2); }

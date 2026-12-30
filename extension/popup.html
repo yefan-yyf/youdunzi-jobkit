@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>保存当前岗位 · 求职工作台</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="popup">
+    <header class="head">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">求</span>
+        <div class="brand-text">
+          <strong>求职工作台</strong>
+          <small>岗位采集</small>
+        </div>
+      </div>
+      <span class="local-badge">仅本机</span>
+    </header>
+
+    <section class="page-card" aria-labelledby="page-heading">
+      <div class="section-head">
+        <h1 id="page-heading">保存当前岗位</h1>
+        <span id="platform-badge" class="badge" hidden></span>
+      </div>
+      <p id="page-title" class="page-title">正在读取当前标签页…</p>
+      <p id="page-url" class="page-url"></p>
+      <p id="page-hint" class="hint">读取你当前看到的页面文字（最多 12000 字），保存到本机工作台。</p>
+    </section>
+
+    <button type="button" id="save-btn" class="primary" disabled>保存当前岗位到工作台</button>
+
+    <p id="status" class="status" role="status" aria-live="polite" hidden></p>
+
+    <div id="success-actions" class="success-actions" hidden>
+      <button type="button" id="view-job-btn" class="secondary">在工作台查看这份岗位</button>
+    </div>
+
+    <footer class="foot">
+      <span>只连接本机 127.0.0.1:8765</span>
+      <button type="button" id="open-tools-btn" class="link">数据与扩展</button>
+    </footer>
+    <p class="fineprint">需要先启动求职工作台（python3 jobkit.py serve --open）。采集只读当前页面可见文字，不会自动登录、翻页、提交或投递，也不读取验证码。</p>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

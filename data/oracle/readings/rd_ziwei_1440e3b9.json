@@ -1,0 +1,1131 @@
+{
+  "id": "rd_ziwei_1440e3b9",
+  "module": "ziwei",
+  "kind": null,
+  "created_at": "2026-12-27T14:45:28+08:00",
+  "title": "紫微·天相",
+  "profile_id": "pr_0154e6f0",
+  "input": {
+    "year": 1995,
+    "month": 8,
+    "day": 15,
+    "hour": 10,
+    "minute": 30,
+    "calendar": "solar",
+    "is_leap_month": false,
+    "gender": "female",
+    "fix_leap": true
+  },
+  "board": {
+    "algorithm": "default",
+    "fix_leap": true,
+    "day_divide": "forward",
+    "year_divide": "normal",
+    "horoscope_divide": "normal",
+    "input_gender": "female",
+    "gender": "女",
+    "calendar": "solar",
+    "time_index": 5,
+    "hour": 10,
+    "minute": 30,
+    "solar_date": "1995-8-15",
+    "lunar_date": "一九九五年七月二十",
+    "chinese_date": "乙亥 甲申 戊寅 丁巳",
+    "raw_dates": {
+      "lunarDate": {
+        "lunarYear": 1995,
+        "lunarMonth": 7,
+        "lunarDay": 20,
+        "isLeap": false
+      },
+      "chineseDate": {
+        "yearly": [
+          "乙",
+          "亥"
+        ],
+        "monthly": [
+          "甲",
+          "申"
+        ],
+        "daily": [
+          "戊",
+          "寅"
+        ],
+        "hourly": [
+          "丁",
+          "巳"
+        ]
+      }
+    },
+    "time": "巳时",
+    "time_range": "09:00~11:00",
+    "sign": "狮子座",
+    "zodiac": "猪",
+    "year_yin_yang": "阴年",
+    "soul_palace_branch": "卯",
+    "body_palace_branch": "丑",
+    "soul": "文曲",
+    "body": "天机",
+    "five_elements_class": "土五局",
+    "mutagens": [
+      {
+        "star": "天机",
+        "mutagen": "禄"
+      },
+      {
+        "star": "天梁",
+        "mutagen": "权"
+      },
+      {
+        "star": "紫微",
+        "mutagen": "科"
+      },
+      {
+        "star": "太阴",
+        "mutagen": "忌"
+      }
+    ],
+    "palaces": [
+      {
+        "index": 0,
+        "name": "兄弟",
+        "earthly_branch": "寅",
+        "heavenly_stem": "戊",
+        "is_soul_palace": false,
+        "is_body_palace": false,
+        "is_original_palace": false,
+        "major_stars": [
+          {
+            "name": "太阳",
+            "brightness": "旺"
+          },
+          {
+            "name": "巨门",
+            "brightness": "庙"
+          }
+        ],
+        "minor_stars": [
+          {
+            "name": "火星",
+            "category": "tough",
+            "brightness": "庙"
+          },
+          {
+            "name": "陀罗",
+            "category": "tough",
+            "brightness": "陷"
+          }
+        ],
+        "adjective_stars": [
+          {
+            "name": "解神",
+            "category": "helper"
+          },
+          {
+            "name": "天才",
+            "category": "adjective"
+          },
+          {
+            "name": "天巫",
+            "category": "adjective"
+          },
+          {
+            "name": "孤辰",
+            "category": "adjective"
+          },
+          {
+            "name": "阴煞",
+            "category": "adjective"
+          }
+        ],
+        "decadal": {
+          "range": [
+            115,
+            124
+          ],
+          "heavenly_stem": "戊",
+          "earthly_branch": "寅"
+        },
+        "ages": [
+          12,
+          24,
+          36,
+          48,
+          60,
+          72,
+          84,
+          96,
+          108,
+          120
+        ],
+        "changsheng12": "病",
+        "boshi12": "官府",
+        "jiangqian12": "亡神",
+        "suiqian12": "贯索"
+      },
+      {
+        "index": 1,
+        "name": "命宫",
+        "earthly_branch": "卯",
+        "heavenly_stem": "己",
+        "is_soul_palace": true,
+        "is_body_palace": false,
+        "is_original_palace": false,
+        "major_stars": [
+          {
+            "name": "天相",
+            "brightness": "陷"
+          }
+        ],
+        "minor_stars": [
+          {
+            "name": "禄存",
+            "category": "lucun"
+          },
+          {
+            "name": "铃星",
+            "category": "tough",
+            "brightness": "利"
+          }
+        ],
+        "adjective_stars": [
+          {
+            "name": "天贵",
+            "category": "adjective"
+          },
+          {
+            "name": "龙池",
+            "category": "adjective"
+          },
+          {
+            "name": "天刑",
+            "category": "adjective"
+          }
+        ],
+        "decadal": {
+          "range": [
+            5,
+            14
+          ],
+          "heavenly_stem": "己",
+          "earthly_branch": "卯"
+        },
+        "ages": [
+          11,
+          23,
+          35,
+          47,
+          59,
+          71,
+          83,
+          95,
+          107,
+          119
+        ],
+        "changsheng12": "死",
+        "boshi12": "博士",
+        "jiangqian12": "将星",
+        "suiqian12": "官符"
+      },
+      {
+        "index": 2,
+        "name": "父母",
+        "earthly_branch": "辰",
+        "heavenly_stem": "庚",
+        "is_soul_palace": false,
+        "is_body_palace": false,
+        "is_original_palace": false,
+        "major_stars": [
+          {
+            "name": "天机",
+            "brightness": "利",
+            "mutagen": "禄"
+          },
+          {
+            "name": "天梁",
+            "brightness": "庙",
+            "mutagen": "权"
+          }
+        ],
+        "minor_stars": [
+          {
+            "name": "右弼",
+            "category": "soft"
+          },
+          {
+            "name": "地劫",
+            "category": "tough"
+          },
+          {
+            "name": "擎羊",
+            "category": "tough",
+            "brightness": "庙"
+          }
+        ],
+        "adjective_stars": [
+          {
+            "name": "红鸾",
+            "category": "flower"
+          },
+          {
+            "name": "天官",
+            "category": "adjective"
+          },
+          {
+            "name": "月德",
+            "category": "adjective"
+          }
+        ],
+        "decadal": {
+          "range": [
+            15,
+            24
+          ],
+          "heavenly_stem": "庚",
+          "earthly_branch": "辰"
+        },
+        "ages": [
+          10,
+          22,
+          34,
+          46,
+          58,
+          70,
+          82,
+          94,
+          106,
+          118
+        ],
+        "changsheng12": "墓",
+        "boshi12": "力士",
+        "jiangqian12": "攀鞍",
+        "suiqian12": "小耗"
+      },
+      {
+        "index": 3,
+        "name": "福德",
+        "earthly_branch": "巳",
+        "heavenly_stem": "辛",
+        "is_soul_palace": false,
+        "is_body_palace": false,
+        "is_original_palace": false,
+        "major_stars": [
+          {
+            "name": "紫微",
+            "brightness": "旺",
+            "mutagen": "科"
+          },
+          {
+            "name": "七杀",
+            "brightness": "平"
+          }
+        ],
+        "minor_stars": [
+          {
+            "name": "文昌",
+            "category": "soft",
+            "brightness": "庙"
+          },
+          {
+            "name": "天马",
+            "category": "tianma"
+          }
+        ],
+        "adjective_stars": [
+          {
+            "name": "三台",
+            "category": "adjective"
+          },
+          {
+            "name": "天虚",
+            "category": "adjective"
+          }
+        ],
+        "decadal": {
+          "range": [
+            25,
+            34
+          ],
+          "heavenly_stem": "辛",
+          "earthly_branch": "巳"
+        },
+        "ages": [
+          9,
+          21,
+          33,
+          45,
+          57,
+          69,
+          81,
+          93,
+          105,
+          117
+        ],
+        "changsheng12": "绝",
+        "boshi12": "青龙",
+        "jiangqian12": "岁驿",
+        "suiqian12": "大耗"
+      },
+      {
+        "index": 4,
+        "name": "田宅",
+        "earthly_branch": "午",
+        "heavenly_stem": "壬",
+        "is_soul_palace": false,
+        "is_body_palace": false,
+        "is_original_palace": false,
+        "major_stars": [],
+        "minor_stars": [
+          {
+            "name": "地空",
+            "category": "tough"
+          }
+        ],
+        "adjective_stars": [
+          {
+            "name": "天厨",
+            "category": "adjective"
+          },
+          {
+            "name": "截路",
+            "category": "adjective"
+          }
+        ],
+        "decadal": {
+          "range": [
+            35,
+            44
+          ],
+          "heavenly_stem": "壬",
+          "earthly_branch": "午"
+        },
+        "ages": [
+          8,
+          20,
+          32,
+          44,
+          56,
+          68,
+          80,
+          92,
+          104,
+          116
+        ],
+        "changsheng12": "胎",
+        "boshi12": "小耗",
+        "jiangqian12": "息神",
+        "suiqian12": "龙德"
+      },
+      {
+        "index": 5,
+        "name": "官禄",
+        "earthly_branch": "未",
+        "heavenly_stem": "癸",
+        "is_soul_palace": false,
+        "is_body_palace": false,
+        "is_original_palace": false,
+        "major_stars": [],
+        "minor_stars": [],
+        "adjective_stars": [
+          {
+            "name": "天姚",
+            "category": "flower"
+          },
+          {
+            "name": "封诰",
+            "category": "adjective"
+          },
+          {
+            "name": "华盖",
+            "category": "adjective"
+          },
+          {
+            "name": "空亡",
+            "category": "adjective"
+          },
+          {
+            "name": "天哭",
+            "category": "adjective"
+          }
+        ],
+        "decadal": {
+          "range": [
+            45,
+            54
+          ],
+          "heavenly_stem": "癸",
+          "earthly_branch": "未"
+        },
+        "ages": [
+          7,
+          19,
+          31,
+          43,
+          55,
+          67,
+          79,
+          91,
+          103,
+          115
+        ],
+        "changsheng12": "养",
+        "boshi12": "将军",
+        "jiangqian12": "华盖",
+        "suiqian12": "白虎"
+      },
+      {
+        "index": 6,
+        "name": "仆役",
+        "earthly_branch": "申",
+        "heavenly_stem": "甲",
+        "is_soul_palace": false,
+        "is_body_palace": false,
+        "is_original_palace": false,
+        "major_stars": [],
+        "minor_stars": [
+          {
+            "name": "天钺",
+            "category": "soft"
+          }
+        ],
+        "adjective_stars": [
+          {
+            "name": "天福",
+            "category": "adjective"
+          },
+          {
+            "name": "天德",
+            "category": "adjective"
+          },
+          {
+            "name": "天伤",
+            "category": "adjective"
+          }
+        ],
+        "decadal": {
+          "range": [
+            55,
+            64
+          ],
+          "heavenly_stem": "甲",
+          "earthly_branch": "申"
+        },
+        "ages": [
+          6,
+          18,
+          30,
+          42,
+          54,
+          66,
+          78,
+          90,
+          102,
+          114
+        ],
+        "changsheng12": "长生",
+        "boshi12": "奏书",
+        "jiangqian12": "劫煞",
+        "suiqian12": "天德"
+      },
+      {
+        "index": 7,
+        "name": "迁移",
+        "earthly_branch": "酉",
+        "heavenly_stem": "乙",
+        "is_soul_palace": false,
+        "is_body_palace": false,
+        "is_original_palace": true,
+        "major_stars": [
+          {
+            "name": "廉贞",
+            "brightness": "平"
+          },
+          {
+            "name": "破军",
+            "brightness": "陷"
+          }
+        ],
+        "minor_stars": [
+          {
+            "name": "文曲",
+            "category": "soft",
+            "brightness": "庙"
+          }
+        ],
+        "adjective_stars": [
+          {
+            "name": "八座",
+            "category": "adjective"
+          },
+          {
+            "name": "旬空",
+            "category": "adjective"
+          },
+          {
+            "name": "破碎",
+            "category": "adjective"
+          }
+        ],
+        "decadal": {
+          "range": [
+            65,
+            74
+          ],
+          "heavenly_stem": "乙",
+          "earthly_branch": "酉"
+        },
+        "ages": [
+          5,
+          17,
+          29,
+          41,
+          53,
+          65,
+          77,
+          89,
+          101,
+          113
+        ],
+        "changsheng12": "沐浴",
+        "boshi12": "飞廉",
+        "jiangqian12": "灾煞",
+        "suiqian12": "吊客"
+      },
+      {
+        "index": 8,
+        "name": "疾厄",
+        "earthly_branch": "戌",
+        "heavenly_stem": "丙",
+        "is_soul_palace": false,
+        "is_body_palace": false,
+        "is_original_palace": false,
+        "major_stars": [],
+        "minor_stars": [
+          {
+            "name": "左辅",
+            "category": "soft"
+          }
+        ],
+        "adjective_stars": [
+          {
+            "name": "天喜",
+            "category": "flower"
+          },
+          {
+            "name": "寡宿",
+            "category": "adjective"
+          },
+          {
+            "name": "天使",
+            "category": "adjective"
+          }
+        ],
+        "decadal": {
+          "range": [
+            75,
+            84
+          ],
+          "heavenly_stem": "丙",
+          "earthly_branch": "戌"
+        },
+        "ages": [
+          4,
+          16,
+          28,
+          40,
+          52,
+          64,
+          76,
+          88,
+          100,
+          112
+        ],
+        "changsheng12": "冠带",
+        "boshi12": "喜神",
+        "jiangqian12": "天煞",
+        "suiqian12": "病符"
+      },
+      {
+        "index": 9,
+        "name": "财帛",
+        "earthly_branch": "亥",
+        "heavenly_stem": "丁",
+        "is_soul_palace": false,
+        "is_body_palace": false,
+        "is_original_palace": false,
+        "major_stars": [
+          {
+            "name": "天府",
+            "brightness": "得"
+          }
+        ],
+        "minor_stars": [],
+        "adjective_stars": [
+          {
+            "name": "恩光",
+            "category": "adjective"
+          },
+          {
+            "name": "凤阁",
+            "category": "adjective"
+          },
+          {
+            "name": "台辅",
+            "category": "adjective"
+          },
+          {
+            "name": "天月",
+            "category": "adjective"
+          },
+          {
+            "name": "年解",
+            "category": "helper"
+          }
+        ],
+        "decadal": {
+          "range": [
+            85,
+            94
+          ],
+          "heavenly_stem": "丁",
+          "earthly_branch": "亥"
+        },
+        "ages": [
+          3,
+          15,
+          27,
+          39,
+          51,
+          63,
+          75,
+          87,
+          99,
+          111
+        ],
+        "changsheng12": "临官",
+        "boshi12": "病符",
+        "jiangqian12": "指背",
+        "suiqian12": "岁建"
+      },
+      {
+        "index": 10,
+        "name": "子女",
+        "earthly_branch": "子",
+        "heavenly_stem": "戊",
+        "is_soul_palace": false,
+        "is_body_palace": false,
+        "is_original_palace": false,
+        "major_stars": [
+          {
+            "name": "天同",
+            "brightness": "旺"
+          },
+          {
+            "name": "太阴",
+            "brightness": "庙",
+            "mutagen": "忌"
+          }
+        ],
+        "minor_stars": [
+          {
+            "name": "天魁",
+            "category": "soft"
+          }
+        ],
+        "adjective_stars": [
+          {
+            "name": "咸池",
+            "category": "flower"
+          },
+          {
+            "name": "天寿",
+            "category": "adjective"
+          },
+          {
+            "name": "天空",
+            "category": "adjective"
+          }
+        ],
+        "decadal": {
+          "range": [
+            95,
+            104
+          ],
+          "heavenly_stem": "戊",
+          "earthly_branch": "子"
+        },
+        "ages": [
+          2,
+          14,
+          26,
+          38,
+          50,
+          62,
+          74,
+          86,
+          98,
+          110
+        ],
+        "changsheng12": "帝旺",
+        "boshi12": "大耗",
+        "jiangqian12": "咸池",
+        "suiqian12": "晦气"
+      },
+      {
+        "index": 11,
+        "name": "夫妻",
+        "earthly_branch": "丑",
+        "heavenly_stem": "己",
+        "is_soul_palace": false,
+        "is_body_palace": true,
+        "is_original_palace": false,
+        "major_stars": [
+          {
+            "name": "武曲",
+            "brightness": "庙"
+          },
+          {
+            "name": "贪狼",
+            "brightness": "庙"
+          }
+        ],
+        "minor_stars": [],
+        "adjective_stars": [
+          {
+            "name": "蜚廉",
+            "category": "adjective"
+          }
+        ],
+        "decadal": {
+          "range": [
+            105,
+            114
+          ],
+          "heavenly_stem": "己",
+          "earthly_branch": "丑"
+        },
+        "ages": [
+          1,
+          13,
+          25,
+          37,
+          49,
+          61,
+          73,
+          85,
+          97,
+          109
+        ],
+        "changsheng12": "衰",
+        "boshi12": "伏兵",
+        "jiangqian12": "月煞",
+        "suiqian12": "丧门"
+      }
+    ],
+    "decadal_list": [
+      {
+        "index": 1,
+        "name": "大限",
+        "palace_name": "命宫",
+        "heavenly_stem": "己",
+        "earthly_branch": "卯",
+        "age_range": [
+          5,
+          14
+        ],
+        "year_range": [
+          1999,
+          2008
+        ],
+        "mutagen": [
+          "武曲",
+          "贪狼",
+          "天梁",
+          "文曲"
+        ]
+      },
+      {
+        "index": 2,
+        "name": "大限",
+        "palace_name": "父母",
+        "heavenly_stem": "庚",
+        "earthly_branch": "辰",
+        "age_range": [
+          15,
+          24
+        ],
+        "year_range": [
+          2009,
+          2018
+        ],
+        "mutagen": [
+          "太阳",
+          "武曲",
+          "太阴",
+          "天同"
+        ]
+      },
+      {
+        "index": 3,
+        "name": "大限",
+        "palace_name": "福德",
+        "heavenly_stem": "辛",
+        "earthly_branch": "巳",
+        "age_range": [
+          25,
+          34
+        ],
+        "year_range": [
+          2019,
+          2028
+        ],
+        "mutagen": [
+          "巨门",
+          "太阳",
+          "文曲",
+          "文昌"
+        ]
+      },
+      {
+        "index": 4,
+        "name": "大限",
+        "palace_name": "田宅",
+        "heavenly_stem": "壬",
+        "earthly_branch": "午",
+        "age_range": [
+          35,
+          44
+        ],
+        "year_range": [
+          2029,
+          2038
+        ],
+        "mutagen": [
+          "天梁",
+          "紫微",
+          "左辅",
+          "武曲"
+        ]
+      },
+      {
+        "index": 5,
+        "name": "大限",
+        "palace_name": "官禄",
+        "heavenly_stem": "癸",
+        "earthly_branch": "未",
+        "age_range": [
+          45,
+          54
+        ],
+        "year_range": [
+          2039,
+          2048
+        ],
+        "mutagen": [
+          "破军",
+          "巨门",
+          "太阴",
+          "贪狼"
+        ]
+      },
+      {
+        "index": 6,
+        "name": "大限",
+        "palace_name": "仆役",
+        "heavenly_stem": "甲",
+        "earthly_branch": "申",
+        "age_range": [
+          55,
+          64
+        ],
+        "year_range": [
+          2049,
+          2058
+        ],
+        "mutagen": [
+          "廉贞",
+          "破军",
+          "武曲",
+          "太阳"
+        ]
+      },
+      {
+        "index": 7,
+        "name": "大限",
+        "palace_name": "迁移",
+        "heavenly_stem": "乙",
+        "earthly_branch": "酉",
+        "age_range": [
+          65,
+          74
+        ],
+        "year_range": [
+          2059,
+          2068
+        ],
+        "mutagen": [
+          "天机",
+          "天梁",
+          "紫微",
+          "太阴"
+        ]
+      },
+      {
+        "index": 8,
+        "name": "大限",
+        "palace_name": "疾厄",
+        "heavenly_stem": "丙",
+        "earthly_branch": "戌",
+        "age_range": [
+          75,
+          84
+        ],
+        "year_range": [
+          2069,
+          2078
+        ],
+        "mutagen": [
+          "天同",
+          "天机",
+          "文昌",
+          "廉贞"
+        ]
+      },
+      {
+        "index": 9,
+        "name": "大限",
+        "palace_name": "财帛",
+        "heavenly_stem": "丁",
+        "earthly_branch": "亥",
+        "age_range": [
+          85,
+          94
+        ],
+        "year_range": [
+          2079,
+          2088
+        ],
+        "mutagen": [
+          "太阴",
+          "天同",
+          "天机",
+          "巨门"
+        ]
+      },
+      {
+        "index": 10,
+        "name": "大限",
+        "palace_name": "子女",
+        "heavenly_stem": "戊",
+        "earthly_branch": "子",
+        "age_range": [
+          95,
+          104
+        ],
+        "year_range": [
+          2089,
+          2098
+        ],
+        "mutagen": [
+          "贪狼",
+          "太阴",
+          "右弼",
+          "天机"
+        ]
+      },
+      {
+        "index": 11,
+        "name": "大限",
+        "palace_name": "夫妻",
+        "heavenly_stem": "己",
+        "earthly_branch": "丑",
+        "age_range": [
+          105,
+          114
+        ],
+        "year_range": [
+          2099,
+          2108
+        ],
+        "mutagen": [
+          "武曲",
+          "贪狼",
+          "天梁",
+          "文曲"
+        ]
+      },
+      {
+        "index": 0,
+        "name": "大限",
+        "palace_name": "兄弟",
+        "heavenly_stem": "戊",
+        "earthly_branch": "寅",
+        "age_range": [
+          115,
+          124
+        ],
+        "year_range": [
+          2109,
+          2118
+        ],
+        "mutagen": [
+          "贪狼",
+          "太阴",
+          "右弼",
+          "天机"
+        ]
+      }
+    ]
+  },
+  "rule_tags": [
+    "iztro default 通行版",
+    "fixLeap=true",
+    "dayDivide=forward（23:00 起归次日）",
+    "yearDivide=normal（正月初一年界）",
+    "horoscopeDivide=normal"
+  ],
+  "engine": {
+    "name": "iztro",
+    "version": "2.7.1"
+  },
+  "warnings": [],
+  "disclaimer": "本内容为传统文化趣味改编，仅供内部娱乐参考，不构成职业决策或录取预测。",
+  "local": {
+    "summary": "从紫微盘看，命宫主星「天相」，身宫主星「武曲、贪狼」，四化为「天机化禄、天梁化权、紫微化科、太阴化忌」。命宫主星给你的底色是：重规则和合作，能在不同角色间协调。身宫主星落到行动上更像：目标清楚、执行硬朗，愿意对结果负责；愿意接触人和新资源，兴趣广、适应快。求职里把这种倾向讲成具体做法和结果，比贴性格标签更有用。",
+    "strengths": [
+      "重规则和合作，能在不同角色间协调",
+      "目标清楚、执行硬朗，愿意对结果负责",
+      "愿意接触人和新资源，兴趣广、适应快"
+    ],
+    "cautions": [
+      "太顾全流程时可能不主动争资源或露功",
+      "推进太直接时可能显得不近人情",
+      "多线投入时容易分散精力"
+    ],
+    "interview_tips": [
+      "准备一个你主动争取资源、推动协同的案例，让贡献看得见。",
+      "用一项真实成果讲清执行方法，同时补一句你如何对齐合作方。",
+      "挑一项真正做深的结果讲，说明你怎样筛选机会、集中投入。"
+    ],
+    "suggestions": [
+      "准备一个你主动争取资源、推动协同的案例，让贡献看得见。",
+      "用一项真实成果讲清执行方法，同时补一句你如何对齐合作方。"
+    ]
+  },
+  "ai": {
+    "enabled": true,
+    "status": "ok",
+    "text": {
+      "summary": "【核心判断】这份盘在求职上的主线不是“缺机会”，而是“定位要收窄、表达要落到可核对的产出”。命宫天相落陷，配禄存、铃星，容易让你形成偏向配合、不主动主张的表达习惯；身宫武曲贪狼庙旺，迁移宫廉贞破军，又说明你真正被看见的地方在敢推进、能破局。官禄宫无主星，意味着岗位适配不能只靠一个标签自我证明，要靠对外场景里的具体动作和成果来说话。\n\n【盘面依据】第一，命宫天相落陷，同宫有禄存、铃星：天相主协调、规则、配合，落陷时容易在表达上先让步，把自己说成“都能配合”；禄存偏保守、珍惜手头，铃星内紧、临场易急。现实含义是你倾向先求稳、先照顾对方需求；对本次问题而言，面试中容易把主导权交出去，需要把“我配合得好”改写成“我在配合中推动了什么”。第二，身宫在夫妻宫，主星武曲庙、贪狼庙：行动方式上目标清楚、执行硬朗、愿意争取资源、兴趣面广；对求职的含义是，你的可信度来自“做过、推进过”，而不是“愿意学”。第三，官禄宫在未无主星，只有天姚、封诰、华盖、空亡、天哭：无主星说明工作产出没有固定定型，要借对宫迁移宫的廉贞、破军与文曲庙来定；空亡、天哭提示对岗位的预期容易一阵空落，需要具体化。第四，四化组合：天机化禄、天梁化权同落父母宫，紫微化科在福德，太阴化忌在子女；天机化禄主机会、人缘、资源流动，天梁化权主原则、责任、掌控，两者同宫说明跟上级、前辈、平台的关系是你的资源入口，但也容易因讲原则而显得端着；紫微化科在福德，说明你对专业形象有要求，利于文书与专业呈现；太阴化忌在子女，意味着对成果呈现、对合作方的期待容易反复、内耗。第五，把命宫天相落陷与身宫武曲贪狼合看：内在想稳妥配合，外在能硬推目标；两者不协调时，面试里会出现“先把自己说小、再想补回主导”的犹豫。解决方式是先定主线，再谈配合；官禄无主星要借迁移宫的对外场景来补，不能只等岗位标签来定义你。\n\n【放到你的求职场景】其一，被问到“你最擅长什么”时，不要答“我比较全面、什么都能配合”，而要先给一句主线句：“我擅长把跨方需求理成可执行步骤，并把结果交付出来”，再接一个对外推进的具体场景，说明你如何把混乱局面拆成步骤、如何用文档或口头同步让相关方对上。其二，跟招聘方或前辈沟通时，带着自己的判断去问：“这个岗位当前最需要先解决的是哪类问题？如果我进来，前三个月最该交付什么？”既显示责任，也接住资源，而不是只问“岗位做什么”。其三，投递前核对简历时，把“协助、参与、配合”逐条改成“推进、拆解、交付”这类带主语的动词，并检查是否有一条主线贯穿；成果呈现单独列一页，避免反复修改和内耗。\n\n【优先修正与验证】最该先修正的盲点，是官禄宫无主星、空亡天哭，加上命宫天相落陷共同造成的定位模糊，以及把自己讲成“万能配合者”的倾向。验证信号：被追问“你为什么适合”时，能否在半分钟内说清“解决哪类问题、用什么方式、留下什么可核对产出”，而不是回到“我都可以”。改进顺序是先写主线句，再选一个对外推进的例子佐证，最后才补协作细节；每完成一次模拟问答，检查自己有没有主动说出“我推动了什么”，有则算改善。",
+      "tips": [
+        "面试前写一句主线句：我解决哪类问题、用什么方式、留下什么产出，再对着岗位要求逐条比对。模拟被问“你最擅长什么”时，先说出这句再举例，能半分钟内讲完不跑题算完成。",
+        "主动约一次请教式沟通，对象是前辈或招聘方：准备两个带判断的问题，例如“这个岗位当前最需要先解决哪类问题”“前三个月最该交付什么”。问完记录对方原话，能复述出对方最在意的两件事算完成。",
+        "逐条核对简历：把“协助、参与、配合”改成“推进、拆解、交付”等带主语的动词，并检查是否有一条主线贯穿。改完让一位不了解你经历的人读一遍，对方能说出你擅长什么算完成。",
+        "单独整理一页产出清单，只写可核对的动作和结果，不堆形容词；投递前隔一段时间再读，删掉反复修改后仍不确定的表述。清单能在两分钟内讲清、且每条都经得起追问算完成。"
+      ]
+    },
+    "model": "deepseek-v4.1-flash-1017",
+    "at": "2026-12-27T15:28:24+08:00",
+    "error": ""
+  }
+}

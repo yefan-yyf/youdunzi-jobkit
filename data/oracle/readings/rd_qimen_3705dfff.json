@@ -1,0 +1,661 @@
+{
+  "id": "rd_qimen_3705dfff",
+  "module": "qimen",
+  "kind": null,
+  "created_at": "2026-12-27T13:57:19+08:00",
+  "title": "奇门·阳遁4局·下元",
+  "profile_id": null,
+  "input": {
+    "year": 2026,
+    "month": 12,
+    "day": 27,
+    "hour": 13,
+    "minute": 57
+  },
+  "board": {
+    "datetime": "2026-12-27 13:57",
+    "timezone": "Asia/Shanghai",
+    "utc_offset": "+08:00",
+    "four_pillars": {
+      "year": "丙午",
+      "month": "庚子",
+      "day": "乙亥",
+      "hour": "癸未"
+    },
+    "solar_term": {
+      "name": "冬至",
+      "time": "2026-12-22 04:50:14"
+    },
+    "method": {
+      "name": "拆补法",
+      "dun": "阳遁",
+      "ju": 4,
+      "yuan": "下元",
+      "dunju": "阳遁4局·下元"
+    },
+    "xun_shou": "甲戌",
+    "fu_shou": "己",
+    "zhi_fu": {
+      "star": "天禽",
+      "palace": 9,
+      "palace_name": "离",
+      "in_center": false
+    },
+    "zhi_shi": {
+      "door": "死门",
+      "palace": 2,
+      "palace_name": "坤",
+      "in_center": true
+    },
+    "palaces": [
+      {
+        "palace": 1,
+        "name": "坎",
+        "direction": "北",
+        "star": "天任",
+        "door": "休门",
+        "deity": "白虎",
+        "heaven_stem": "壬",
+        "earth_stem": "丁",
+        "is_center": false,
+        "ji_stem": null,
+        "ji_star": null,
+        "notes": [],
+        "raw": {
+          "position": "坎",
+          "star": "天任",
+          "door": "休門",
+          "deity": "勾陳",
+          "heaven_stem": "壬",
+          "earth_stem": "丁"
+        }
+      },
+      {
+        "palace": 2,
+        "name": "坤",
+        "direction": "西南",
+        "star": "天柱",
+        "door": "死门",
+        "deity": "腾蛇",
+        "heaven_stem": "辛",
+        "earth_stem": "丙",
+        "is_center": false,
+        "ji_stem": null,
+        "ji_star": null,
+        "notes": [
+          "值使入中：落宫按固定流派寄坤二宫回报（in_center=true）。"
+        ],
+        "raw": {
+          "position": "坤",
+          "star": "天柱",
+          "door": "死門",
+          "deity": "騰蛇",
+          "heaven_stem": "辛",
+          "earth_stem": "丙"
+        }
+      },
+      {
+        "palace": 3,
+        "name": "震",
+        "direction": "东",
+        "star": "天辅",
+        "door": "伤门",
+        "deity": "九地",
+        "heaven_stem": "戊",
+        "earth_stem": "乙",
+        "is_center": false,
+        "ji_stem": null,
+        "ji_star": null,
+        "notes": [],
+        "raw": {
+          "position": "震",
+          "star": "天輔",
+          "door": "傷門",
+          "deity": "九地",
+          "heaven_stem": "戊",
+          "earth_stem": "乙"
+        }
+      },
+      {
+        "palace": 4,
+        "name": "巽",
+        "direction": "东南",
+        "star": "天英",
+        "door": "杜门",
+        "deity": "九天",
+        "heaven_stem": "癸",
+        "earth_stem": "戊",
+        "is_center": false,
+        "ji_stem": null,
+        "ji_star": null,
+        "notes": [],
+        "raw": {
+          "position": "巽",
+          "star": "天英",
+          "door": "杜門",
+          "deity": "九天",
+          "heaven_stem": "癸",
+          "earth_stem": "戊"
+        }
+      },
+      {
+        "palace": 5,
+        "name": "中",
+        "direction": "中",
+        "star": "天禽",
+        "door": "",
+        "deity": "",
+        "heaven_stem": "己",
+        "earth_stem": "己",
+        "is_center": true,
+        "ji_stem": null,
+        "ji_star": null,
+        "notes": [
+          "中五宫：天禽本宫，无门、无神；中宫寄干「己」寄于离宫（天芮所在宫）。"
+        ],
+        "raw": {
+          "position": "中",
+          "star": "天禽",
+          "door": "",
+          "deity": "",
+          "heaven_stem": "己",
+          "earth_stem": "己"
+        }
+      },
+      {
+        "palace": 6,
+        "name": "乾",
+        "direction": "西北",
+        "star": "天蓬",
+        "door": "开门",
+        "deity": "六合",
+        "heaven_stem": "丁",
+        "earth_stem": "庚",
+        "is_center": false,
+        "ji_stem": null,
+        "ji_star": null,
+        "notes": [],
+        "raw": {
+          "position": "乾",
+          "star": "天蓬",
+          "door": "開門",
+          "deity": "六合",
+          "heaven_stem": "丁",
+          "earth_stem": "庚"
+        }
+      },
+      {
+        "palace": 7,
+        "name": "兑",
+        "direction": "西",
+        "star": "天心",
+        "door": "惊门",
+        "deity": "太阴",
+        "heaven_stem": "庚",
+        "earth_stem": "辛",
+        "is_center": false,
+        "ji_stem": null,
+        "ji_star": null,
+        "notes": [],
+        "raw": {
+          "position": "兑",
+          "star": "天心",
+          "door": "驚門",
+          "deity": "太陰",
+          "heaven_stem": "庚",
+          "earth_stem": "辛"
+        }
+      },
+      {
+        "palace": 8,
+        "name": "艮",
+        "direction": "东北",
+        "star": "天冲",
+        "door": "生门",
+        "deity": "玄武",
+        "heaven_stem": "乙",
+        "earth_stem": "壬",
+        "is_center": false,
+        "ji_stem": null,
+        "ji_star": null,
+        "notes": [],
+        "raw": {
+          "position": "艮",
+          "star": "天沖",
+          "door": "生門",
+          "deity": "朱雀",
+          "heaven_stem": "乙",
+          "earth_stem": "壬"
+        }
+      },
+      {
+        "palace": 9,
+        "name": "离",
+        "direction": "南",
+        "star": "天芮",
+        "door": "景门",
+        "deity": "值符",
+        "heaven_stem": "丙",
+        "earth_stem": "癸",
+        "is_center": false,
+        "ji_stem": "己",
+        "ji_star": "天禽",
+        "notes": [
+          "天禽寄宫：天禽寄于离宫（天芮代天禽），天盘寄干「己」；本宫星为天芮，天盘干丙、地盘干癸。"
+        ],
+        "raw": {
+          "position": "离",
+          "star": "天芮",
+          "door": "景門",
+          "deity": "值符",
+          "heaven_stem": "丙",
+          "earth_stem": "癸"
+        }
+      }
+    ],
+    "center": {
+      "palace": 5,
+      "name": "中",
+      "star": "天禽",
+      "door": "",
+      "deity": "",
+      "heaven_stem": "己",
+      "earth_stem": "己",
+      "ji_gong": "离",
+      "ji_gong_palace": 9,
+      "ji_stem": "己"
+    },
+    "tian_qin": {
+      "star": "天禽",
+      "host_star": "天芮",
+      "palace": 9,
+      "palace_name": "离",
+      "ji_stem": "己"
+    },
+    "void": {
+      "year": [
+        "寅",
+        "卯"
+      ],
+      "month": [
+        "辰",
+        "巳"
+      ],
+      "day": [
+        "申",
+        "酉"
+      ],
+      "hour": [
+        "申",
+        "酉"
+      ],
+      "xun": {
+        "year": "甲辰",
+        "month": "甲午",
+        "day": "甲戌",
+        "hour": "甲戌"
+      },
+      "positions": {
+        "year": {
+          "gu": [
+            "东北东",
+            "东"
+          ],
+          "xu": [
+            "西南西",
+            "西"
+          ]
+        },
+        "month": {
+          "gu": [
+            "东南东",
+            "南南东"
+          ],
+          "xu": [
+            "西北西",
+            "北北西"
+          ]
+        },
+        "day": {
+          "gu": [
+            "西南西",
+            "西"
+          ],
+          "xu": [
+            "东北东",
+            "东"
+          ]
+        },
+        "hour": {
+          "gu": [
+            "西南西",
+            "西"
+          ],
+          "xu": [
+            "东北东",
+            "东"
+          ]
+        }
+      }
+    },
+    "source": {
+      "order": [
+        "巽",
+        "离",
+        "坤",
+        "震",
+        "中",
+        "兑",
+        "艮",
+        "坎",
+        "乾"
+      ],
+      "palace_by_position": {
+        "巽": 4,
+        "离": 9,
+        "坤": 2,
+        "震": 3,
+        "中": 5,
+        "兑": 7,
+        "艮": 8,
+        "坎": 1,
+        "乾": 6
+      },
+      "raw": {
+        "年柱": "丙午",
+        "年旬空": {
+          "孤": [
+            "東北東",
+            "東"
+          ],
+          "虛": [
+            "西南西",
+            "西"
+          ]
+        },
+        "年孤虛": {
+          "孤": "南南東",
+          "虛": "北北西"
+        },
+        "月柱": "庚子",
+        "月旬空": {
+          "孤": [
+            "東南東",
+            "南南東"
+          ],
+          "虛": [
+            "西北西",
+            "北北西"
+          ]
+        },
+        "月孤虛": {
+          "孤": "北北西",
+          "虛": "南南東"
+        },
+        "日柱": "乙亥",
+        "日旬空": {
+          "孤": [
+            "西南西",
+            "西"
+          ],
+          "虛": [
+            "東北東",
+            "東"
+          ]
+        },
+        "日孤虛": {
+          "孤": "西北西",
+          "虛": "東南東"
+        },
+        "時柱": "癸未",
+        "時旬空": {
+          "孤": [
+            "西南西",
+            "西"
+          ],
+          "虛": [
+            "東北東",
+            "東"
+          ]
+        },
+        "時孤虛": {
+          "孤": "南",
+          "虛": "北"
+        },
+        "時干": "癸",
+        "陰陽": "陽",
+        "局數": 4,
+        "旬首": "甲戌",
+        "符首": "己",
+        "值使": "死門",
+        "值符": "天禽",
+        "值符落宮": "離",
+        "值符入中": false,
+        "值使落宮": "坤",
+        "值使入中": true,
+        "飛步": 9,
+        "河圖": [
+          "兌",
+          "乾",
+          "巽",
+          "離",
+          "中",
+          "坎",
+          "震",
+          "坤",
+          "艮"
+        ],
+        "方位": [
+          "巽",
+          "離",
+          "坤",
+          "震",
+          "中",
+          "兌",
+          "艮",
+          "坎",
+          "乾"
+        ],
+        "九宮": [
+          "三碧祿存",
+          "八白左輔",
+          "一白貪狼",
+          "二黑巨門",
+          "四綠文昌",
+          "六白武曲",
+          "七赤破軍",
+          "九紫右弼",
+          "五黃廉貞"
+        ],
+        "地盤": [
+          "戊",
+          "癸",
+          "丙",
+          "乙",
+          "己",
+          "辛",
+          "壬",
+          "丁",
+          "庚"
+        ],
+        "地門": [
+          "杜門",
+          "景門",
+          "死門",
+          "傷門",
+          "",
+          "驚門",
+          "生門",
+          "休門",
+          "開門"
+        ],
+        "天盤": [
+          "癸",
+          "丙",
+          "辛",
+          "戊",
+          "己",
+          "庚",
+          "乙",
+          "壬",
+          "丁"
+        ],
+        "天門": [
+          "杜門",
+          "景門",
+          "死門",
+          "傷門",
+          "",
+          "驚門",
+          "生門",
+          "休門",
+          "開門"
+        ],
+        "原星": [
+          "天輔",
+          "天英",
+          "天芮",
+          "天沖",
+          "天禽",
+          "天柱",
+          "天任",
+          "天蓬",
+          "天心"
+        ],
+        "九星": [
+          "天英",
+          "天芮",
+          "天柱",
+          "天輔",
+          "天禽",
+          "天心",
+          "天沖",
+          "天任",
+          "天蓬"
+        ],
+        "天禽寄宮": "↓",
+        "天禽落宮": "離",
+        "中宮寄干": {
+          "干": "己",
+          "落宮": "離"
+        },
+        "八神": [
+          "九天",
+          "值符",
+          "騰蛇",
+          "九地",
+          "",
+          "太陰",
+          "朱雀",
+          "勾陳",
+          "六合"
+        ]
+      }
+    }
+  },
+  "rule_tags": [
+    "固定流派·时家转盘拆补法：时家转盘奇门 + 拆补定局；不做置闰、不按茅山法，无流派开关",
+    "固定流派·定局：拆补法，由上一节气 + 日干支 + 时支定局（bigfishmarquis-qimen chaiBuJuByGanZhi）",
+    "固定流派·四柱：年柱/月柱/日柱/时柱用 lunar-javascript sect1 子初换日（23:00 起按次日）；日柱 23:00–23:59 属次日",
+    "定局用未换日日柱：传 sect2 日柱给 bigfish（23:00 后仍是当日），hour>=23 由 bigfish 自行加一天定局；两口径等价",
+    "固定流派·节气：lunar-javascript getPrevJieQi(false) 取按精确交节时刻的上一节气；交节时刻精确到秒，节气在交节分钟切换，阴阳遁/局数随节气切换",
+    "固定流派·历法：lunar-javascript 1.7.8，公历 1900–2100；固定 Asia/Shanghai 墙钟 UTC+08:00，无真太阳时、无经度/地点修正、不读系统时区",
+    "固定流派·排盘：qimen-dunjia generateQimenChart 显式传四柱、局数、阴阳 + chartToObject；不调用默认按时间/茅山/置闰的快捷入口",
+    "固定流派·值符：值符随地盘时干；值符为天禽时取天芮落宫（天禽寄天芮，随天芮同宫转动，落宫随局而变，并非固定“阳艮阴坤”）",
+    "固定流派·值使：值使随时宫，自旬首（符首）地盘宫起算；符首落中五宫时从 5 起算（中五起算）",
+    "固定流派·值符寄宫（入中）：值符落中五宫时按固定流派寄坤二宫回报（palace=2、in_center=true）；中五宫无独立门神",
+    "固定流派·值使寄宫（入中）：值使落中五宫时按固定流派寄坤二宫回报（palace=2、in_center=true）；中五宫无独立门神",
+    "固定流派·天禽寄宫：天禽寄于天芮所在宫（天芮代天禽）；该宫星为天芮，保留天芮天盘干与天禽寄干 ji_stem；中五宫保留天禽本宫与中宫寄干",
+    "固定流派·神名归一：勾陈→白虎、朱雀→玄武（阴遁本即白虎/玄武）；原始古神名保留于 board.source.raw.八神",
+    "固定流派·字形归一：门/星/神/方位用现代简体常用字（死门、天冲、天辅、腾蛇、太阴、离、兑、东…）；原始繁体与原始宫序保留于 board.source.raw",
+    "固定流派·九宫：洛书宫号 1坎北、2坤西南、3震东、4巽东南、5中、6乾西北、7兑西、8艮东北、9离南；palaces 按宫号 1..9 升序；中五无门无神",
+    "固定流派·四柱与局：使用 sect1 四柱（年/月/日/时）、三元（上/中/下元）、旬首、符首、阴阳遁；局按小时，minute 仅用于精确交节边界判定",
+    "时间粒度：输入到分钟；同一时辰内 minute 一般不改变盘，跨交节分钟边界时节气/局/四柱随之变化",
+    "无随机数、不读系统时钟、不联网、不写 data；纯函数，同一输入逐字节确定"
+  ],
+  "engine": {
+    "name": "youdunzi-qimen-chaibu-hybrid",
+    "version": "1.0.0",
+    "rule_version": "qimen-chaibu-hybrid-v1",
+    "components": [
+      {
+        "name": "lunar-javascript",
+        "version": "1.7.8",
+        "commit": null,
+        "version_ref": "npm:lunar-javascript@1.7.8",
+        "role": "四柱（sect1 子初换日）、二十四节气精确交节、公历历法；项目既有 vendor 只读复用",
+        "license": "MIT",
+        "source": "https://github.com/6tail/lunar-javascript",
+        "sha256": "84f0105dd1c0be1c39990a0f38084f857901b1368c787c70b5687c8afd02298a",
+        "artifact": "vendor/lunar-javascript/lunar.js"
+      },
+      {
+        "name": "bigfishmarquis-qimen",
+        "version": "1.0.0",
+        "commit": "6112b3937d7fcaa2ab0a34aec2a52f74e2effe6c",
+        "role": "拆补法定局（chaiBuJuByGanZhi）、三元与局数、阴阳遁",
+        "license": "MIT",
+        "source": "https://github.com/perfhelf/bigfishmarquis-qimen",
+        "sha256": "751455122347314e8c8a7bf773f4381fb05a934c7b2a41a152085fafa14a8954",
+        "artifact": "vendor/bigfish-qimen/dist/bigfish-chaibu.cjs",
+        "upstream_files": [
+          "vendor/bigfish-qimen/src/engines/chaibuquju.ts",
+          "vendor/bigfish-qimen/src/engines/maoshan.ts"
+        ]
+      },
+      {
+        "name": "qimen-dunjia",
+        "version": "3.1.0+2cfdd1a",
+        "commit": "2cfdd1a4e09fa5613f65723c841c607b8a2a4eab",
+        "role": "时家转盘排盘（generateQimenChart/chartToObject）、八神九星八门天盘地盘、旬空",
+        "license": "MIT",
+        "source": "https://github.com/arc119226/qimen_dunjia",
+        "sha256": "662668cdf75bfb432c385f21985887a08b679b378d918d8fce43ce01fdd7ecc5",
+        "artifact": "vendor/qimen-dunjia/qimen.standalone.min.js"
+      }
+    ]
+  },
+  "warnings": [
+    "值使入中：值使落中五宫，按固定流派寄坤二宫回报（palace=2、palace_name=\"坤\"、in_center=true）；盘面该宫星/门/神为坤二宫所得。"
+  ],
+  "disclaimer": "本内容为传统文化趣味改编，仅供内部娱乐参考，不构成职业决策或录取预测。",
+  "local": {
+    "summary": "从奇门盘看，遁局「阳遁4局·下元」，值符「天禽」，值使「死门」，门星神与宫位提供了时机与方位的文化参考；作为求职行动提示，不预测录用。",
+    "strengths": [
+      "遁局与门星神提供了把握时机的文化视角",
+      "值符值使可提示当前重点方向与行动侧重",
+      "宫位格局便于形成具体的求职行动提醒"
+    ],
+    "cautions": [
+      "本内容仅供内部娱乐参考，不构成职业决策或录取预测",
+      "不要据此判断面试结果、放弃机会或过度自信",
+      "命理不能替代对岗位要求、自身经历与事实底稿的准备"
+    ],
+    "interview_tips": [
+      "面试前确认时间与地点，做好路线与设备准备",
+      "结合值符值使提示把握表达的重点，但不据此预测结果",
+      "准备简洁有力的自我介绍，突出与岗位的匹配点"
+    ],
+    "suggestions": [
+      "把本次排盘当作文化参考，与求职准备分开看待",
+      "以岗位 JD 和事实底稿为准，命理不替代真实准备",
+      "有拿不准的判断时，回到事实与证据再决定"
+    ]
+  },
+  "ai": {
+    "enabled": true,
+    "status": "ok",
+    "text": {
+      "summary": "这次沟通，最该先确认的不是“说什么”，而是对面是谁、能不能拍板、信息是否已经对齐。盘面倾向“先确认再推进”，不宜一上来就全力推销自己。依据一：值使死门落坤二宫，临腾蛇、天柱，天盘辛加地盘丙，死门主推进慢，腾蛇主反复，说明对方态度可能含糊、口径有变，或流程卡在中间环节；若你直接按对方第一次说法准备，容易白费。依据二：时干癸落巽四宫，临杜门、九天，杜门主信息封闭、通道不畅，说明关键条件尚未完全露出来，比如岗位归属、汇报对象、后续安排还没有说清。依据三：值符天禽、天芮落离九宫，临景门，天盘丙加地盘癸，景门主文书、呈现与信息核对，代表这次沟通里“看清文字、确认口径”比口头热络更重要。再看开门落乾六宫，临六合、天蓬，天盘丁加地盘庚，开门代表正式沟通渠道可用，六合代表人脉牵线或多人协作，但丁加庚有阻力，说明可走正式渠道推进，同时要确认对接人是否有决定权。日时申酉空亡，兑、坤方向的事项容易“说了没下文”，更要把口头承诺变成可核对的回复。现实中，你更适合以“核实条件”的姿态进入沟通，用问题建立专业感，而不是急着表态。",
+      "tips": [
+        "先把要确认的事项压缩成三条：对接人是否有决定权、流程下一步给谁、关键条件何时给书面回复；开场就按这三条问，别铺太多自我介绍。",
+        "针对死门加腾蛇的反复信号，把“你看什么时候方便”改成给对方两个具体选项（如本周内或下周初），从对方的选择里判断真实推进意愿。",
+        "沟通后立刻发一条简短确认信息，把双方说定的内容、待定项和下一步各自负责的事写成文字，请对方回一句确认，避免口头共识落空。"
+      ]
+    },
+    "model": "deepseek-v4.1-flash-1017",
+    "at": "2026-12-27T14:41:21+08:00",
+    "error": ""
+  },
+  "question": "这次沟通还有哪些情况需要先确认？"
+}

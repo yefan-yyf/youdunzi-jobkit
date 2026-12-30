@@ -1,0 +1,61 @@
+{
+  "package": "iztro",
+  "version": "2.7.1",
+  "license": "MIT",
+  "source": "https://registry.npmjs.org/iztro/-/iztro-2.7.1.tgz",
+  "tarballSha256": "4eec3ada5487a5bff5bad8912fc0a9c97ae908f413556ee3bcd369104fbf01ec",
+  "registryShasum": "fea251d24ffb796e5d0dd68951f5d6ad01a9fa39",
+  "registryIntegrity": "sha512-VFVt+flARu7sA+yL0Uv+gkzVkuv1+EJIn3h6YxotIpBRaSPWJ0yYXiUCb7RS3xReIMCAY0AM1MLRFESar70u4A==",
+  "gitHead": "1a7f2a9e37b0eef91d4928e37aa3c768102a6f39",
+  "gitTag": "v2.7.1",
+  "vendoredAt": "2026-12-27",
+  "bundledDependencies": {
+    "dayjs": "1.11.23",
+    "i18next": "26.7.2",
+    "lunar-lite": "0.2.9",
+    "lunar-typescript": "1.8.8"
+  },
+  "note": "iztro.min.js/LICENSE/README.md/UPSTREAM-package.json are byte-identical copies from the npm tarball; load.cjs/VENDORING.md/INTEGRITY.json are local additions.",
+  "files": {
+    "LICENSE": {
+      "sha256": "e6c7b6e313cbda3135b41bccc66c98be132cb8319d0d465903d17e669e748b36",
+      "bytes": 1073
+    },
+    "README.md": {
+      "sha256": "aafe420aab9f910588880052f4e949417bd1dc70adc80b8a7126a70612598d1d",
+      "bytes": 22595
+    },
+    "THIRD_PARTY_LICENSES/dayjs-1.11.23-LICENSE": {
+      "sha256": "5faab7526d055651be3aab769d58897be6bd91f3d39d137f25f12dba1b31d5dc",
+      "bytes": 1072
+    },
+    "THIRD_PARTY_LICENSES/i18next-26.7.2-LICENSE": {
+      "sha256": "1cd0a2b02a6cc40ef8ee16310d13eeffdd7b5de4a562fd3ee7c921d8eb54f60a",
+      "bytes": 1082
+    },
+    "THIRD_PARTY_LICENSES/lunar-lite-0.2.9-LICENSE": {
+      "sha256": "21c79dc1c4df538c682573291f8824be1b1313e309a32f1e2367e3fd4c66d62a",
+      "bytes": 1062
+    },
+    "THIRD_PARTY_LICENSES/lunar-typescript-1.8.8-LICENSE": {
+      "sha256": "097ec7989106eb9a27b6eff71dbaf1cd6bb04a9b35b6c94b54fff0829a041a8c",
+      "bytes": 1062
+    },
+    "UPSTREAM-package.json": {
+      "sha256": "fdf0fdea279517f24a034b997a7a8980cf2306d85f345cc98419f6748db5f12f",
+      "bytes": 2753
+    },
+    "VENDORING.md": {
+      "sha256": "01cd541ddb67a1af235f460e52f1c37b31f6527617145f842d3815926b34624a",
+      "bytes": 2324
+    },
+    "iztro.min.js": {
+      "sha256": "b3671c69dd9cd3ab44660f45be096c096084f9624639468eb8ad44d6136ad0fd",
+      "bytes": 501071
+    },
+    "load.cjs": {
+      "sha256": "00b47a59a1d9dd951c3d02d04b42422cbba62403d052b8cd97cf140b6360f8bb",
+      "bytes": 292
+    }
+  }
+}

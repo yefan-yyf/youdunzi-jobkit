@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>岗位证据评分 · 油墩子求职工作台</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/evidence.css">
+  <link rel="stylesheet" href="/static/ux.css">
+  <link rel="stylesheet" href="/static/shell.css">
+</head>
+<body class="y-app">
+<div class="app-shell">
+  <aside class="yside" aria-label="工作区导航">
+    <a class="yside-brand" href="/">
+      <img class="yside-logo" src="/static/youdunzi-cat.jpg" width="512" height="512" alt="油墩子的猫">
+      <span class="yside-brandtext"><strong>油墩子</strong><span>求职工作台</span><small>本地版 · 不自动投递</small></span>
+    </a>
+    <div class="yside-label"><span>工作区</span><small>WORKSPACE</small></div>
+    <nav class="yside-nav" aria-label="主导航">
+        <a class="yside-link" href="/search">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span>
+          <span class="yside-txt"><strong>找工作</strong><small>搜岗位 · AI 初筛 · 多平台</small></span>
+        </a>
+        <a class="yside-link is-on" href="/" aria-current="page">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2.4"/><path d="M9 7.5V5.8A1.8 1.8 0 0 1 10.8 4h2.4A1.8 1.8 0 0 1 15 5.8v1.7M3.5 12.4h17M10.5 12.4v2h3v-2"/></svg></span>
+          <span class="yside-txt"><strong>岗位管理</strong><small>岗位库 · 证据 · 回收站</small></span>
+        </a>
+        <a class="yside-link" href="/resumes">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.3 3.8h7.2l4.2 4.2v12.2H6.3z"/><path d="M13.3 3.9v4.3h4.3M9.3 12h5.4M9.3 15.4h5.4M9.3 18.2h3.2"/></svg></span>
+          <span class="yside-txt"><strong>简历</strong><small>底稿库 · 定制工坊 · 事实账本</small></span>
+        </a>
+        <a class="yside-link" href="/tracker">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.8" y="5.3" width="16.4" height="14.9" rx="2.4"/><path d="M7.7 3.5v4M16.3 3.5v4M3.9 10h16.2M8.2 14.1l2.1 2.1 4.6-4.4"/></svg></span>
+          <span class="yside-txt"><strong>求职跟进</strong><small>跟进 · 面试 · 漏斗</small></span>
+        </a>
+    </nav>
+    <div class="yside-spacer"></div>
+    <button class="yside-kbtn" type="button" data-ux-palette>快速跳转 <kbd>⌘K</kbd></button>
+    <div class="yside-foot"><strong>本地模式 · 不自动投递</strong><small>资料保存在这台电脑</small></div>
+  </aside>
+  <div class="main-col">
+    <header class="topbar">
+    <div class="topbar-inner">
+      <a class="tb-brand" href="/" aria-label="油墩子求职工作台 首页">
+        <img class="tb-brand-mark" src="/static/youdunzi-cat.jpg" width="512" height="512" alt="" aria-hidden="true">
+        <span class="tb-brand-text">油墩子求职工作台</span>
+      </a>
+      <div class="tb-context"><span class="tb-section">岗位管理</span><span class="tb-slash" aria-hidden="true">/</span><span class="tb-page">岗位证据</span></div>
+      <nav class="top-actions" aria-label="快捷操作">
+        
+        <button class="tb-kbtn" type="button" data-ux-palette aria-label="快速跳转" title="快速跳转（⌘K）"><span class="tb-kbtn-ico" aria-hidden="true">⌕</span><span class="tb-kbtn-txt">快速跳转</span><kbd>⌘K</kbd></button>
+        <details class="tb-settings">
+            <summary class="tb-setbtn" aria-label="设置与工具菜单">设置与工具<span class="tb-caret" aria-hidden="true">▾</span></summary>
+            <div class="tb-menu">
+              <div class="tb-menu-title">设置与工具</div>
+              <a href="/ai"><strong>AI 设置</strong><small>模型、接口与调用日志</small></a>
+              <a href="/browser"><strong>平台登录</strong><small>受控 Chrome 登录与只读采集</small></a>
+              <a href="/tools"><strong>数据与工具</strong><small>备份恢复、MCP、Chrome 扩展</small></a>
+              <a href="/onboarding"><strong>新手指引</strong><small>六步上手进度</small></a>
+              <div class="tb-menu-foot">本地模式 · 不自动投递</div>
+            </div>
+          </details>
+      </nav>
+    </div>
+  </header>
+    <div class="ysubbar" aria-label="本组导航">
+    <div class="ysubbar-inner">
+      <nav class="ysubnav" aria-label="本组页面">
+        <a class="ysub-link" href="/">岗位库</a>
+        <a class="ysub-link is-on" href="/evidence" aria-current="page">岗位证据</a>
+        <a class="ysub-link" href="/trash">回收站</a>
+      </nav>
+      <div class="ysub-aux"><a class="ysub-auxlink" href="/api/export.csv" title="导出全部岗位为 CSV">导出 CSV</a></div>
+    </div>
+  </div>
+    <main class="wrap ev-wrap">
+    <section class="hero ev-hero">
+      <div class="kicker">岗位管理 · 岗位证据</div>
+      <h1>岗位证据评分</h1>
+      <p class="hero-sub">
+        AI 只做两件事：把 JD 拆成<strong>必须 / 加分</strong>的要求，再从事实底稿与当前在线简历里找原文；<strong>加权分、覆盖率、硬门槛封顶由本地独立计算</strong>，模型给的总分只作参考。
+        资料里找不到证据的一律记为「未知」，不猜、不编。
+      </p>
+      <p class="ev-hero-note" id="heroSnapshotNote">
+        每次评分保存的是<strong>生成时的资料快照</strong>：之后修改当前 JD、事实底稿或在线简历，结果不会自动更新；
+        单条「重评这条」只改该条，按当前资料全量重算需要你手动点击整份重跑。
+      </p>
+    </section>
+
+    <section class="ev-card ev-setup" aria-label="岗位与 AI 状态">
+      <div class="ev-status-row">
+        <div class="ev-status" id="aiStatus" data-state="loading">
+          <span class="ev-dot" aria-hidden="true"></span>
+          <span class="ev-status-label">AI 接口</span>
+          <strong id="aiStatusText">读取中…</strong>
+        </div>
+        <a class="ev-link" id="aiLink" href="/ai">去 AI 设置 →</a>
+        <div class="ev-status" id="resumeStatus" data-state="loading">
+          <span class="ev-dot" aria-hidden="true"></span>
+          <span class="ev-status-label">当前在线简历</span>
+          <strong id="resumeStatusText">读取中…</strong>
+        </div>
+      </div>
+      <div class="ev-setup-grid">
+        <label class="ev-field">
+          <span class="ev-field-label">选择岗位</span>
+          <select id="jobSelect" class="ev-input" aria-label="选择岗位"></select>
+        </label>
+        <label class="ev-field">
+          <span class="ev-field-label">搜索岗位（标题 / 公司）</span>
+          <input id="jobFilter" class="ev-input" type="search" placeholder="输入关键词过滤上面的下拉列表" autocomplete="off">
+        </label>
+        <div class="ev-actions">
+          <button id="runBtn" class="btn btn-primary ev-run-btn" type="button">拆分 JD + 证据评分</button>
+          <button id="deleteBtn" class="btn ev-delete-btn" type="button" hidden>删除本岗位评分</button>
+        </div>
+      </div>
+      <p class="ev-hint" id="setupHint">正在读取岗位列表…</p>
+    </section>
+
+    <div id="errorBox" class="ev-error" role="alert" hidden></div>
+    <div id="noticeBox" class="ev-notice" role="status" hidden></div>
+
+    <section id="loading" class="ev-card ev-loading" hidden aria-live="polite">
+      <span class="ev-spinner" aria-hidden="true"></span>
+      <div>
+        <strong>正在把 JD 拆成要求，并逐条核对证据…</strong>
+        <p>这一步由已配置的 AI 接口完成，通常需要几十秒到两分钟，请不要重复点击。失败不会改动旧结果。</p>
+      </div>
+    </section>
+
+    <section id="empty" class="ev-card ev-empty" hidden>
+      <h2>还没有可展示的岗位</h2>
+      <p>先到 <a class="ev-link" href="/">全部岗位</a> 添加或导入一个岗位，再回来拆分要求。</p>
+    </section>
+
+    <section id="noResult" class="ev-card ev-empty" hidden>
+      <h2>这个岗位还没有做过证据评分</h2>
+      <p>上面的按钮会调用一次 AI，把 JD 拆成可核对的要求并生成结果。没有配置 AI 时，请先到 <a class="ev-link" href="/ai">AI 设置</a> 保存接口配置。</p>
+    </section>
+
+    <section id="result" hidden>
+      <section class="ev-card ev-snapshot" id="snapshotCard" aria-label="结果快照与时效说明">
+        <div class="ev-snapshot-head">
+          <span class="ev-snapshot-tag">生成时快照</span>
+          <h2>这是生成时的资料快照，不是实时结论</h2>
+        </div>
+        <p class="ev-snapshot-lead">
+          下面的分数、引文和要求判断，来自生成这份结果时读取的岗位 JD、事实底稿与当前在线简历；
+          本页不会自动重跑 AI，也不会把旧结果自动改算成新资料的结果。
+        </p>
+        <ul class="ev-snapshot-list">
+          <li><strong>资料变了不一定能发现：</strong>结果只记录生成时的资料文件名与字数，不保存正文指纹，也没有过期检测。
+            当前 JD 即使只是同字数（等长）改写，或事实底稿 / 在线简历内容有改动，都不一定能被识别；字数相同不代表内容相同，不能据此认定结果仍与当前资料一致。</li>
+          <li><strong>重评一条只更新这一条：</strong>「重评这条」只针对该条要求重新调用一次 AI，并由本地重算总分；
+            其它要求、硬门槛和未知问题仍来自原快照，不代表全部已按当前资料重算。</li>
+          <li><strong>按当前资料全量重算，需要你手动点击：</strong>只有点击上方「拆分 JD + 证据评分」整份重跑，才会用当时读取的资料重新生成全部结果；
+            不会因为打开页面、切换岗位或重评单条而自动重跑。</li>
+        </ul>
+        <p class="ev-snapshot-meta" id="snapshotMeta">正在读取生成时间与当前 JD 字数…</p>
+      </section>
+
+      <section class="ev-card ev-headline" aria-label="本地计算结论">
+        <div class="ev-headline-main">
+          <div class="ev-score-block">
+            <span class="ev-score-label">本地加权匹配分</span>
+            <div class="ev-score"><span id="scoreVal">—</span><small> / 100</small></div>
+            <div class="ev-verdict-row">
+              <span id="verdictPill" class="ev-pill ev-pill-lg">—</span>
+              <span id="capPill" class="ev-pill ev-pill-warn" hidden></span>
+            </div>
+          </div>
+          <div class="ev-headline-meta">
+            <div class="ev-kv"><span>覆盖率 coverage</span><strong id="coverageVal">—</strong></div>
+            <div class="ev-kv"><span>已判定 / 未知权重</span><strong id="weightVal">—</strong></div>
+            <div class="ev-kv"><span>模型参考分（不参与结论）</span><strong id="modelScoreVal">—</strong></div>
+            <div class="ev-kv"><span>生成时间（快照）</span><strong id="generatedVal">—</strong></div>
+            <div class="ev-kv"><span>模型</span><strong id="modelVal">—</strong></div>
+          </div>
+        </div>
+        <p id="summaryText" class="ev-summary"></p>
+        <p id="capText" class="ev-cap-text" hidden></p>
+        <p id="formulaText" class="ev-hint"></p>
+        <p id="lowCoverageText" class="ev-warn-text" hidden></p>
+      </section>
+
+      <section class="ev-card" aria-label="硬门槛">
+        <div class="ev-section-head">
+          <div>
+            <h2>硬门槛 <span class="ev-count" id="gateCount"></span></h2>
+            <p class="ev-hint">只做能从岗位信息里确定的检查；不确定记「未知」，不当作通过也不当作失败。门槛失败只封顶结论，不改本地分数。</p>
+          </div>
+        </div>
+        <div id="gateList" class="ev-gate-list"></div>
+      </section>
+
+      <section class="ev-card" aria-label="要求统计">
+        <div class="ev-section-head">
+          <div>
+            <h2>要求清单 <span class="ev-count" id="reqCount"></span></h2>
+            <p class="ev-hint">点击下面的标签筛选；每条卡片都带有 JD 原句、证据引文与来源。「重评这条」只重评该条，其它要求不会更新。</p>
+          </div>
+        </div>
+        <div id="stats" class="ev-stats"></div>
+        <div id="tabs" class="ev-tabs" role="tablist" aria-label="按类型 / 状态筛选"></div>
+        <div id="reqList" class="ev-req-list"></div>
+        <p id="reqEmpty" class="ev-hint" hidden>这个筛选下没有条目。</p>
+      </section>
+
+      <section class="ev-card" aria-label="需要确认的问题" id="unknownsCard">
+        <div class="ev-section-head">
+          <div>
+            <h2>需要问 HR / 本人确认 <span class="ev-count" id="unknownCount"></span></h2>
+            <p class="ev-hint">未知项不等于失败；确认清楚后，可点单条「重评这条」（只更新该条），或手动整份重跑。结果不会自动重跑。</p>
+          </div>
+        </div>
+        <div id="unknownList" class="ev-unknown-list"></div>
+        <p id="unknownEmpty" class="ev-hint" hidden>没有未知项。</p>
+      </section>
+
+      <section class="ev-card" aria-label="提示与来源">
+        <div class="ev-section-head"><div><h2>提示与来源</h2></div></div>
+        <div id="warningList" class="ev-warning-list"></div>
+        <div id="sourceBox" class="ev-source-box"></div>
+        <div id="historyBox" class="ev-history-box" hidden></div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="ev-footer">
+    <p>仅在本机运行。评分只依据事实底稿与当前在线简历，AI 调用只发往你在 <a href="/ai">AI 设置</a> 配置的接口；不自动沟通、不自动投递。</p>
+  </footer>
+
+  <div id="toast" class="ev-toast" role="status" aria-live="polite" hidden></div>
+    </div>
+  </div>
+
+  <nav class="ybotnav" aria-label="移动端主导航">
+    <a class="ybot-link" href="/search"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span><span>找工作</span></a>
+    <a class="ybot-link is-on" href="/" aria-current="page"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2.4"/><path d="M9 7.5V5.8A1.8 1.8 0 0 1 10.8 4h2.4A1.8 1.8 0 0 1 15 5.8v1.7M3.5 12.4h17M10.5 12.4v2h3v-2"/></svg></span><span>岗位管理</span></a>
+    <a class="ybot-link" href="/resumes"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.3 3.8h7.2l4.2 4.2v12.2H6.3z"/><path d="M13.3 3.9v4.3h4.3M9.3 12h5.4M9.3 15.4h5.4M9.3 18.2h3.2"/></svg></span><span>简历</span></a>
+    <a class="ybot-link" href="/tracker"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.8" y="5.3" width="16.4" height="14.9" rx="2.4"/><path d="M7.7 3.5v4M16.3 3.5v4M3.9 10h16.2M8.2 14.1l2.1 2.1 4.6-4.4"/></svg></span><span>求职跟进</span></a>
+    <button class="ybot-link ybot-jump" type="button" data-ux-palette aria-label="快速跳转" title="快速跳转"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span><span>跳转</span></button>
+  </nav>
+
+  <script src="/static/evidence.js"></script>
+  <script src="/static/ux.js"></script>
+</body>
+</html>

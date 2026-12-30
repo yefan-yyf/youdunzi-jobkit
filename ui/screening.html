@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>AI 初筛 · 油墩子求职工作台</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/screening.css">
+  <link rel="stylesheet" href="/static/ux.css">
+  <link rel="stylesheet" href="/static/shell.css">
+</head>
+<body class="y-app">
+<div class="app-shell">
+  <aside class="yside" aria-label="工作区导航">
+    <a class="yside-brand" href="/">
+      <img class="yside-logo" src="/static/youdunzi-cat.jpg" width="512" height="512" alt="油墩子的猫">
+      <span class="yside-brandtext"><strong>油墩子</strong><span>求职工作台</span><small>本地版 · 不自动投递</small></span>
+    </a>
+    <div class="yside-label"><span>工作区</span><small>WORKSPACE</small></div>
+    <nav class="yside-nav" aria-label="主导航">
+        <a class="yside-link is-on" href="/search" aria-current="page">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span>
+          <span class="yside-txt"><strong>找工作</strong><small>搜岗位 · AI 初筛 · 多平台</small></span>
+        </a>
+        <a class="yside-link" href="/">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2.4"/><path d="M9 7.5V5.8A1.8 1.8 0 0 1 10.8 4h2.4A1.8 1.8 0 0 1 15 5.8v1.7M3.5 12.4h17M10.5 12.4v2h3v-2"/></svg></span>
+          <span class="yside-txt"><strong>岗位管理</strong><small>岗位库 · 证据 · 回收站</small></span>
+        </a>
+        <a class="yside-link" href="/resumes">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.3 3.8h7.2l4.2 4.2v12.2H6.3z"/><path d="M13.3 3.9v4.3h4.3M9.3 12h5.4M9.3 15.4h5.4M9.3 18.2h3.2"/></svg></span>
+          <span class="yside-txt"><strong>简历</strong><small>底稿库 · 定制工坊 · 事实账本</small></span>
+        </a>
+        <a class="yside-link" href="/tracker">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.8" y="5.3" width="16.4" height="14.9" rx="2.4"/><path d="M7.7 3.5v4M16.3 3.5v4M3.9 10h16.2M8.2 14.1l2.1 2.1 4.6-4.4"/></svg></span>
+          <span class="yside-txt"><strong>求职跟进</strong><small>跟进 · 面试 · 漏斗</small></span>
+        </a>
+    </nav>
+    <div class="yside-spacer"></div>
+    <button class="yside-kbtn" type="button" data-ux-palette>快速跳转 <kbd>⌘K</kbd></button>
+    <div class="yside-foot"><strong>本地模式 · 不自动投递</strong><small>资料保存在这台电脑</small></div>
+  </aside>
+  <div class="main-col">
+    <header class="topbar">
+    <div class="topbar-inner">
+      <a class="tb-brand" href="/" aria-label="油墩子求职工作台 首页">
+        <img class="tb-brand-mark" src="/static/youdunzi-cat.jpg" width="512" height="512" alt="" aria-hidden="true">
+        <span class="tb-brand-text">油墩子求职工作台</span>
+      </a>
+      <div class="tb-context"><span class="tb-section">找工作</span><span class="tb-slash" aria-hidden="true">/</span><span class="tb-page">AI 初筛</span></div>
+      <nav class="top-actions" aria-label="快捷操作">
+        
+        <button class="tb-kbtn" type="button" data-ux-palette aria-label="快速跳转" title="快速跳转（⌘K）"><span class="tb-kbtn-ico" aria-hidden="true">⌕</span><span class="tb-kbtn-txt">快速跳转</span><kbd>⌘K</kbd></button>
+        <details class="tb-settings">
+            <summary class="tb-setbtn" aria-label="设置与工具菜单">设置与工具<span class="tb-caret" aria-hidden="true">▾</span></summary>
+            <div class="tb-menu">
+              <div class="tb-menu-title">设置与工具</div>
+              <a href="/ai"><strong>AI 设置</strong><small>模型、接口与调用日志</small></a>
+              <a href="/browser"><strong>平台登录</strong><small>受控 Chrome 登录与只读采集</small></a>
+              <a href="/tools"><strong>数据与工具</strong><small>备份恢复、MCP、Chrome 扩展</small></a>
+              <a href="/onboarding"><strong>新手指引</strong><small>六步上手进度</small></a>
+              <div class="tb-menu-foot">本地模式 · 不自动投递</div>
+            </div>
+          </details>
+      </nav>
+    </div>
+  </header>
+    <div class="ysubbar" aria-label="本组导航">
+    <div class="ysubbar-inner">
+      <nav class="ysubnav" aria-label="本组页面">
+        <a class="ysub-link" href="/search">搜岗位</a>
+        <a class="ysub-link is-on" href="/screening" aria-current="page">AI 初筛</a>
+        <a class="ysub-link" href="/platforms">多平台</a>
+      </nav>
+      <div class="ysub-aux"><a class="ysub-auxlink" href="/browser">平台登录</a></div>
+    </div>
+  </div>
+    <main class="wrap screen-wrap">
+    <section class="hero screen-hero">
+      <div class="kicker">找工作 · AI 初筛</div>
+      <h1>AI 初筛</h1>
+      <p class="hero-sub">
+        在受控 Chrome 里打开已登录的招聘搜索列表页。工作台自动向下滚动加载岗位、读取卡片，
+        再按你的求职画像和事实底稿让 AI 判断成「推荐 / 可看 / 跳过」。
+        <b>只读列表卡片；不点沟通、不投递、不发送消息</b>，提交始终由你自己点。
+      </p>
+    </section>
+
+    <div class="screen-callout" id="screen-callout" hidden></div>
+
+    <section class="card" aria-labelledby="screen-start-title">
+      <div class="card-head">
+        <h2 id="screen-start-title">从当前搜索结果开始</h2>
+        <span class="hint" id="screen-ai-state"></span>
+      </div>
+      <div class="screen-start-grid">
+        <div class="field screen-tab-field">
+          <label for="screen-tab">搜索结果标签页</label>
+          <div class="screen-tab-row">
+            <select id="screen-tab" aria-label="选择已登录的招聘搜索标签页"></select>
+            <button class="btn btn-small" type="button" id="screen-tab-refresh">刷新标签页</button>
+          </div>
+        </div>
+        <div class="field">
+          <label for="screen-loads">再自动加载几批</label>
+          <input id="screen-loads" type="number" min="0" max="20" step="1" value="3">
+        </div>
+        <button class="btn btn-primary screen-start-btn" id="screen-start-btn" type="button">开始 AI 初筛</button>
+      </div>
+      <p class="field-hint">
+        会先判断当前列表里已有的卡片，再自动滚动 / 点「下一页」加载后面的岗位；每批约 15 条（BOSS 列表）。
+        最多再加载 20 批、总共 300 条。只读你选中的这一个标签页，不会后台开新窗口偷跑。
+      </p>
+      <p class="screen-form-error" id="screen-form-error" hidden></p>
+    </section>
+
+    <section class="card" id="screen-progress" hidden>
+      <div class="card-head">
+        <h2>本轮进度</h2>
+        <span class="pill" id="screen-status-pill">准备中</span>
+      </div>
+      <div class="screen-progress-top">
+        <strong id="screen-phase">准备读取当前列表</strong>
+        <span class="hint" id="screen-run-meta"></span>
+      </div>
+      <div class="screen-bar" aria-hidden="true"><span class="screen-bar-fill" id="screen-bar-fill"></span></div>
+      <div class="screen-statline">
+        <span id="screen-stat-found">发现 0</span>
+        <span id="screen-stat-graded">已判断 0</span>
+        <span id="screen-stat-loads">已加载 0 批</span>
+      </div>
+      <p class="note" id="screen-run-note" hidden></p>
+      <p class="screen-run-error" id="screen-run-error" hidden></p>
+    </section>
+
+    <section class="card" id="screen-result" hidden>
+      <div class="card-head">
+        <h2>本轮初筛结果</h2>
+        <span class="hint" id="screen-result-meta"></span>
+      </div>
+      <div class="screen-counts" id="screen-counts"></div>
+      <div class="screen-deepen" id="screen-deepen">
+        <button class="btn btn-primary" id="screen-deepen-btn" type="button">补全 JD 并复评</button>
+        <span class="hint" id="screen-deepen-hint"></span>
+      </div>
+      <div class="screen-tools">
+        <div class="screen-filters" id="screen-filters" role="tablist" aria-label="按初筛结果筛选"></div>
+        <span class="hint">初筛只看列表卡片；点进去做完整 AI 岗位评估才算数。</span>
+      </div>
+      <div class="screen-results" id="screen-items"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>最近几轮初筛</h2>
+        <span class="hint">保留在本机，可回看</span>
+      </div>
+      <div class="screen-runs" id="screen-runs">
+        <div class="placeholder">还没有初筛记录。</div>
+      </div>
+    </section>
+
+    <section class="card screen-safety">
+      <div class="card-head"><h2>这批结果怎么用</h2></div>
+      <ul class="safety-list">
+        <li><b>先看「推荐」</b>：点「在受控 Chrome 打开」看完整 JD，或点「入库为岗位」再去做完整评估。</li>
+        <li><b>列表卡片不是完整 JD</b>：AI 只根据标题、公司、地点、薪资和标签初判；信息不够时会放「可看」，别把它当最终结论。</li>
+        <li><b>薪资可能未解析</b>：BOSS 列表页的薪资格式用特殊字体加密，页面文字读不到数字时会显示「薪资未解析」，不是 0。</li>
+        <li><b>边界</b>：自动滚动只为加载搜索结果；不会登录、不会点「立即沟通」、不会投递或发送。初筛记录只在本机 <code>data/screening/</code>。</li>
+      </ul>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <nav class="ybotnav" aria-label="移动端主导航">
+    <a class="ybot-link is-on" href="/search" aria-current="page"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span><span>找工作</span></a>
+    <a class="ybot-link" href="/"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2.4"/><path d="M9 7.5V5.8A1.8 1.8 0 0 1 10.8 4h2.4A1.8 1.8 0 0 1 15 5.8v1.7M3.5 12.4h17M10.5 12.4v2h3v-2"/></svg></span><span>岗位管理</span></a>
+    <a class="ybot-link" href="/resumes"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.3 3.8h7.2l4.2 4.2v12.2H6.3z"/><path d="M13.3 3.9v4.3h4.3M9.3 12h5.4M9.3 15.4h5.4M9.3 18.2h3.2"/></svg></span><span>简历</span></a>
+    <a class="ybot-link" href="/tracker"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.8" y="5.3" width="16.4" height="14.9" rx="2.4"/><path d="M7.7 3.5v4M16.3 3.5v4M3.9 10h16.2M8.2 14.1l2.1 2.1 4.6-4.4"/></svg></span><span>求职跟进</span></a>
+    <button class="ybot-link ybot-jump" type="button" data-ux-palette aria-label="快速跳转" title="快速跳转"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span><span>跳转</span></button>
+  </nav>
+
+  <script src="/static/screening.js"></script>
+  <script src="/static/ux.js"></script>
+</body>
+</html>

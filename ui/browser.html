@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>平台登录 · 油墩子求职工作台</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/ux.css">
+  <link rel="stylesheet" href="/static/shell.css">
+  <style>
+    /* SEC-05：仅在标准启动失败后提供一次兼容模式确认；禁止自动降级。 */
+    .browser-compat[hidden], .browser-sandbox-warn[hidden] { display: none !important; }
+    .browser-sandbox-warn {
+      margin-top: 10px; padding: 9px 12px;
+      border: 1px solid #d8b573; border-left: 4px solid #a56814; border-radius: 10px;
+      background: #fff8e7; color: #5a3c12; font-size: 12px; line-height: 1.7;
+    }
+    .browser-sandbox-warn strong { display: inline; margin: 0; font-size: 12px; }
+    .browser-compat {
+      margin-top: 12px; padding: 11px 13px;
+      border: 1px solid #d8b573; border-left: 4px solid #a56814; border-radius: 10px;
+      background: #fff8e7; color: #5a3c12; font-size: 12px; line-height: 1.7;
+    }
+    .browser-compat-title { display: block; margin: 0 0 3px; font-size: 13px; }
+    .browser-compat p { margin: 0 0 9px; }
+    .browser-compat-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    @media (max-width: 720px) {
+      .browser-compat-actions .btn { flex: 1 1 160px; }
+    }
+  </style>
+</head>
+<body class="y-app">
+<div class="app-shell">
+  <aside class="yside" aria-label="工作区导航">
+    <a class="yside-brand" href="/">
+      <img class="yside-logo" src="/static/youdunzi-cat.jpg" width="512" height="512" alt="油墩子的猫">
+      <span class="yside-brandtext"><strong>油墩子</strong><span>求职工作台</span><small>本地版 · 不自动投递</small></span>
+    </a>
+    <div class="yside-label"><span>工作区</span><small>WORKSPACE</small></div>
+    <nav class="yside-nav" aria-label="主导航">
+        <a class="yside-link" href="/search">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span>
+          <span class="yside-txt"><strong>找工作</strong><small>搜岗位 · AI 初筛 · 多平台</small></span>
+        </a>
+        <a class="yside-link" href="/">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2.4"/><path d="M9 7.5V5.8A1.8 1.8 0 0 1 10.8 4h2.4A1.8 1.8 0 0 1 15 5.8v1.7M3.5 12.4h17M10.5 12.4v2h3v-2"/></svg></span>
+          <span class="yside-txt"><strong>岗位管理</strong><small>岗位库 · 证据 · 回收站</small></span>
+        </a>
+        <a class="yside-link" href="/resumes">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.3 3.8h7.2l4.2 4.2v12.2H6.3z"/><path d="M13.3 3.9v4.3h4.3M9.3 12h5.4M9.3 15.4h5.4M9.3 18.2h3.2"/></svg></span>
+          <span class="yside-txt"><strong>简历</strong><small>底稿库 · 定制工坊 · 事实账本</small></span>
+        </a>
+        <a class="yside-link" href="/tracker">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.8" y="5.3" width="16.4" height="14.9" rx="2.4"/><path d="M7.7 3.5v4M16.3 3.5v4M3.9 10h16.2M8.2 14.1l2.1 2.1 4.6-4.4"/></svg></span>
+          <span class="yside-txt"><strong>求职跟进</strong><small>跟进 · 面试 · 漏斗</small></span>
+        </a>
+    </nav>
+    <div class="yside-spacer"></div>
+    <button class="yside-kbtn" type="button" data-ux-palette>快速跳转 <kbd>⌘K</kbd></button>
+    <div class="yside-foot"><strong>本地模式 · 不自动投递</strong><small>资料保存在这台电脑</small></div>
+  </aside>
+  <div class="main-col">
+    <header class="topbar">
+    <div class="topbar-inner">
+      <a class="tb-brand" href="/" aria-label="油墩子求职工作台 首页">
+        <img class="tb-brand-mark" src="/static/youdunzi-cat.jpg" width="512" height="512" alt="" aria-hidden="true">
+        <span class="tb-brand-text">油墩子求职工作台</span>
+      </a>
+      <div class="tb-context"><span class="tb-section">设置与工具</span><span class="tb-slash" aria-hidden="true">/</span><span class="tb-page">平台登录</span></div>
+      <nav class="top-actions" aria-label="快捷操作">
+        <button class="btn btn-primary" type="button" id="browser-start">启动受控浏览器</button>
+        <button class="tb-kbtn" type="button" data-ux-palette aria-label="快速跳转" title="快速跳转（⌘K）"><span class="tb-kbtn-ico" aria-hidden="true">⌕</span><span class="tb-kbtn-txt">快速跳转</span><kbd>⌘K</kbd></button>
+        <details class="tb-settings is-settings">
+            <summary class="tb-setbtn" aria-label="设置与工具菜单">设置与工具<span class="tb-caret" aria-hidden="true">▾</span></summary>
+            <div class="tb-menu">
+              <div class="tb-menu-title">设置与工具</div>
+              <a href="/ai"><strong>AI 设置</strong><small>模型、接口与调用日志</small></a>
+              <a href="/browser"><strong>平台登录</strong><small>受控 Chrome 登录与只读采集</small></a>
+              <a href="/tools"><strong>数据与工具</strong><small>备份恢复、MCP、Chrome 扩展</small></a>
+              <a href="/onboarding"><strong>新手指引</strong><small>六步上手进度</small></a>
+              <div class="tb-menu-foot">本地模式 · 不自动投递</div>
+            </div>
+          </details>
+      </nav>
+    </div>
+  </header>
+    <div class="ysubbar" aria-label="本组导航">
+    <div class="ysubbar-inner">
+      <nav class="ysubnav" aria-label="本组页面">
+        <a class="ysub-link" href="/ai">AI 设置</a>
+        <a class="ysub-link is-on" href="/browser" aria-current="page">平台登录</a>
+        <a class="ysub-link" href="/tools">数据与工具</a>
+        <a class="ysub-link" href="/onboarding">新手指引</a>
+      </nav>
+    </div>
+  </div>
+    <main class="wrap browser-wrap">
+    <section class="hero browser-hero">
+      <div class="kicker">设置与工具 · 平台登录</div>
+      <h1>平台登录与受控 Chrome</h1>
+      <p class="hero-sub">
+        工作台可以启动一个专用 Chrome 窗口：你在里面扫码登录、打开岗位页或申请页。
+        工作台只读取你点选的那一页，或把预填资料、开场白和简历 PDF 填进表单；
+        <b>不会替你提交、发送，也不会在后台批量抓岗位</b>。
+      </p>
+    </section>
+
+    <section class="card browser-statusbar">
+      <div>
+        <div class="eyebrow">浏览器状态</div>
+        <strong id="browser-status">还在检查…</strong>
+        <p class="note" id="browser-hint">受控 Chrome 会用自己专用的资料目录（data/browser-profile），不会动你平时的浏览器登录状态。</p>
+        <div class="browser-sandbox-warn" id="browser-sandbox-warn" role="status" aria-live="polite" hidden></div>
+        <div class="browser-compat" id="browser-compat" role="region" aria-labelledby="browser-compat-title" hidden>
+          <strong class="browser-compat-title" id="browser-compat-title">标准模式启动失败</strong>
+          <p id="browser-compat-detail">兼容模式会加 <code>--no-sandbox</code> 参数，降低 Chrome 的沙箱隔离；只在你确认后本次重试一次，失败不会自动重试。</p>
+          <div class="browser-compat-actions">
+            <button class="btn btn-small btn-primary" type="button" id="browser-compat-start">兼容模式启动（需确认）</button>
+            <button class="btn btn-small" type="button" id="browser-compat-cancel">暂不重试</button>
+          </div>
+        </div>
+      </div>
+      <div class="browser-actions">
+        <button class="btn btn-small" type="button" id="tab-refresh">刷新标签页</button>
+      </div>
+    </section>
+
+    <section class="card browser-sites-card">
+      <div class="card-head"><h2>平台登录入口</h2><span class="hint">在受控 Chrome 里新开标签页</span></div>
+      <p class="note">点一个平台，会在受控 Chrome 里打开它。第一次需要你在那个窗口里自己扫码、
+        输入账号密码登录 —— 工作台不保存密码，也不会代你登录。登录后搜索并打开一个岗位详情页，
+        再回这里点「刷新标签页」。</p>
+      <div class="browser-sites" id="browser-sites">
+        <div class="placeholder">正在读取登录入口…</div>
+      </div>
+      <p class="note browser-sites-more">公司官网或其他平台：直接在受控 Chrome 的地址栏打开；
+        也可以从已入库岗位的详情页点「在受控 Chrome 里打开」。</p>
+    </section>
+
+    <section class="card" id="job-open-card" hidden>
+      <div class="card-head"><h2>从岗位详情页过来</h2></div>
+      <p id="job-open-title" class="browser-linked-title"></p>
+      <button class="btn btn-small btn-primary" type="button" id="job-open">在受控 Chrome 里打开这个岗位</button>
+      <p class="note" id="job-open-note">会新开一个标签页。如果浏览器还没启动，会先启动它。</p>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h2>当前打开的外部标签页</h2><span class="hint" id="tab-count"></span></div>
+      <p class="note">选一个岗位页标签，点「读 JD 入库」。只读取你点的这一页，不会遍历列表或批量抓取。岗位入库后还需要在工作台里评估。</p>
+      <div id="tab-list" class="browser-tabs">
+        <div class="placeholder">还在找标签页…</div>
+      </div>
+      <div id="capture-result" class="browser-result" hidden></div>
+    </section>
+
+    <section class="card browser-safety">
+      <div class="card-head"><h2>边界</h2></div>
+      <ul class="safety-list">
+        <li>只读你亲手打开、亲手点选的那一个标签页。</li>
+        <li>登录由你在 Chrome 里完成；登录状态只存在本机的 <code>data/browser-profile</code>。</li>
+        <li>预填只写表单字段，<strong>不点提交、不点发送、不群发</strong>。填完请逐项核对，再自己按下去。</li>
+        <li>预填资料在 <code>profile/application.json</code>，可随时修改；不存密码。</li>
+      </ul>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <nav class="ybotnav" aria-label="移动端主导航">
+    <a class="ybot-link" href="/search"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span><span>找工作</span></a>
+    <a class="ybot-link" href="/"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2.4"/><path d="M9 7.5V5.8A1.8 1.8 0 0 1 10.8 4h2.4A1.8 1.8 0 0 1 15 5.8v1.7M3.5 12.4h17M10.5 12.4v2h3v-2"/></svg></span><span>岗位管理</span></a>
+    <a class="ybot-link" href="/resumes"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.3 3.8h7.2l4.2 4.2v12.2H6.3z"/><path d="M13.3 3.9v4.3h4.3M9.3 12h5.4M9.3 15.4h5.4M9.3 18.2h3.2"/></svg></span><span>简历</span></a>
+    <a class="ybot-link" href="/tracker"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.8" y="5.3" width="16.4" height="14.9" rx="2.4"/><path d="M7.7 3.5v4M16.3 3.5v4M3.9 10h16.2M8.2 14.1l2.1 2.1 4.6-4.4"/></svg></span><span>求职跟进</span></a>
+    <button class="ybot-link ybot-jump" type="button" data-ux-palette aria-label="快速跳转" title="快速跳转"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span><span>跳转</span></button>
+  </nav>
+
+  <script src="/static/browser.js"></script>
+  <script src="/static/ux.js"></script>
+</body>
+</html>

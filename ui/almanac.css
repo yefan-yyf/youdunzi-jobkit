@@ -1,0 +1,1063 @@
+/* ==========================================================================
+   今日求职签 · 今日求职黄历（ui/almanac.css）
+   仅在 /search /resumes /tracker 的旧壳侧栏与移动端正文顶部挂载。
+   视觉：深绿侧栏里的「深绿签纸」与米纸页面的「米纸签条」两套皮肤；
+   所有颜色通过 .almanac-mount--side / --inline 上的变量切换。
+   不覆盖旧壳的导航、hero、底部控件；仅使用 .alm-* / .almanac-mount--* 命名。
+   ========================================================================== */
+
+.almanac-mount {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+/* 侧栏细滚动条：为签卡多留 9px 可读宽度，滚动仍清晰可见（仅三页挂载后生效的同一侧栏容器） */
+.yside::-webkit-scrollbar { width: 6px; }
+.yside::-webkit-scrollbar-track { background: transparent; }
+.yside::-webkit-scrollbar-thumb {
+  border-radius: 3px;
+  background: rgba(224, 208, 174, .30);
+}
+.yside::-webkit-scrollbar-thumb:hover { background: rgba(224, 208, 174, .48); }
+@supports not selector(::-webkit-scrollbar) {
+  .yside { scrollbar-width: thin; scrollbar-color: rgba(224, 208, 174, .32) transparent; }
+}
+
+/* 桌面：侧栏挂载；移动入口隐藏 */
+.almanac-mount--side {
+  display: block;
+  margin-top: 8px;
+  /* deep-green slip on the dark sidebar */
+  --alm-serif: "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", "SimSun", Georgia, serif;
+  --alm-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+  --alm-mono: "SF Mono", "JetBrains Mono", Menlo, Consolas, "Courier New", monospace;
+
+  --alm-bg: #13382e;
+  --alm-glow: radial-gradient(130% 90% at 100% 0%, rgba(245, 239, 224, .085), transparent 58%),
+              repeating-linear-gradient(0deg, rgba(245, 239, 224, .018) 0 1px, transparent 1px 3px);
+  --alm-card-bd: rgba(244, 238, 223, .24);
+  --alm-ink: #f4eedf;
+  --alm-ink-2: #dcd7c8;
+  --alm-muted: #b9c9be;
+  --alm-accent: #f2a179;
+  --alm-accent-ink: #ffc7a6;
+  --alm-accent-deep: #ffb58f;
+  --alm-line: rgba(244, 238, 223, .18);
+  --alm-rule: rgba(244, 238, 223, .26);
+  --alm-mark-bg: #e9dfc8;
+  --alm-mark-ink: #17392f;
+  --alm-mark-dont-bd: #e8a887;
+  --alm-mark-dont-ink: #ffd0b3;
+  --alm-chip-bg: rgba(242, 161, 121, .08);
+  --alm-chip-bd: #cf9374;
+  --alm-chip-ink: #ffc7a6;
+  --alm-panel-bg: #1c4438;
+  --alm-panel-bd: rgba(244, 238, 223, .18);
+  --alm-notice-bg: rgba(242, 161, 121, .12);
+  --alm-notice-bd: rgba(242, 161, 121, .5);
+  --alm-notice-ink: #ffd5bd;
+  --alm-btn-bg: rgba(242, 161, 121, .07);
+  --alm-btn-bg-hover: rgba(242, 161, 121, .16);
+  --alm-btn-bd: #cf9374;
+  --alm-btn-ink: #ffe0cd;
+  --alm-link: #ffd5bd;
+  --alm-focus: #ffd9a8;
+  --alm-chev: #dcd7c8;
+  --alm-shadow: 0 16px 30px -24px rgba(0, 0, 0, .75);
+}
+
+/* 移动：正文顶部折叠入口；桌面隐藏 */
+.almanac-mount--inline {
+  display: none;
+  margin: 0 0 16px;
+  /* cream slip on the paper page */
+  --alm-serif: "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", "SimSun", Georgia, serif;
+  --alm-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+  --alm-mono: "SF Mono", "JetBrains Mono", Menlo, Consolas, "Courier New", monospace;
+
+  --alm-bg: #f8f1df;
+  --alm-glow: radial-gradient(140% 100% at 100% 0%, rgba(255, 255, 255, .75), transparent 60%),
+              repeating-linear-gradient(0deg, rgba(120, 95, 50, .022) 0 1px, transparent 1px 3px);
+  --alm-card-bd: #d3c3a0;
+  --alm-ink: #1a2d23;
+  --alm-ink-2: #3f4d43;
+  --alm-muted: #5a635a;
+  --alm-accent: #9a4524;
+  --alm-accent-ink: #8f3f1f;
+  --alm-accent-deep: #8f3f1f;
+  --alm-line: rgba(26, 45, 35, .18);
+  --alm-rule: rgba(26, 45, 35, .26);
+  --alm-mark-bg: #1d5a46;
+  --alm-mark-ink: #f6f1e3;
+  --alm-mark-dont-bd: #a4552f;
+  --alm-mark-dont-ink: #8f3f1f;
+  --alm-chip-bg: rgba(154, 69, 36, .06);
+  --alm-chip-bd: #b06a49;
+  --alm-chip-ink: #8f3f1f;
+  --alm-panel-bg: #f1e9d4;
+  --alm-panel-bd: #d9cba9;
+  --alm-notice-bg: #f6e3d2;
+  --alm-notice-bd: #d9a889;
+  --alm-notice-ink: #74391c;
+  --alm-btn-bg: #f3e3cf;
+  --alm-btn-bg-hover: #eed5b9;
+  --alm-btn-bd: #a55c36;
+  --alm-btn-ink: #74391c;
+  --alm-link: #74391c;
+  --alm-focus: #0b6f57;
+  --alm-chev: #3f4d43;
+  --alm-shadow: 0 14px 28px -22px rgba(20, 40, 30, .42);
+}
+
+@media (max-width: 960px) {
+  .almanac-mount--side { display: none !important; }
+  .almanac-mount--inline { display: block; }
+}
+
+/* ---------- 侧栏签纸卡 ---------- */
+.alm-card {
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 10px 10px 8px;
+  border: 1px solid var(--alm-card-bd);
+  border-radius: 15px;
+  background-color: var(--alm-bg);
+  background-image: var(--alm-glow);
+  color: var(--alm-ink);
+  font-family: var(--alm-sans);
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 1.5;
+  text-align: left;
+  text-wrap: pretty;
+  overflow-wrap: break-word;
+  box-shadow: var(--alm-shadow);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 签纸顶部一小段橘色书签线 */
+.almanac-mount--side .alm-card::before {
+  content: "";
+  position: absolute;
+  top: -1px;
+  left: 14px;
+  width: 26px;
+  height: 2px;
+  border-radius: 0 0 2px 2px;
+  background: var(--alm-accent);
+  opacity: .95;
+}
+
+/* 移动端：外层 details 已是纸卡，内层卡片去掉重复边框与底色 */
+.almanac-mount--inline .alm-card {
+  padding: 0 16px 14px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.almanac-mount--inline .alm-head { display: none; }
+
+/* ---------- 头部 ---------- */
+.alm-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  margin: 0 0 2px;
+}
+.alm-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex: none;
+  color: var(--alm-ink);
+  font-family: var(--alm-serif);
+  font-size: 10.5px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: .12em;
+  white-space: nowrap;
+}
+.alm-eyebrow::before {
+  content: "";
+  flex: none;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--alm-accent);
+}
+.alm-demo {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+  height: 15px;
+  padding: 0 5px;
+  border: 1px solid var(--alm-chip-bd);
+  border-radius: 999px;
+  background: var(--alm-chip-bg);
+  color: var(--alm-chip-ink);
+  font-family: var(--alm-sans);
+  font-size: 8px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: .08em;
+  white-space: nowrap;
+}
+.alm-date {
+  flex: none;
+  margin-left: auto;
+  color: var(--alm-muted);
+  font-family: var(--alm-mono);
+  font-size: 9px;
+  line-height: 1.3;
+  letter-spacing: .04em;
+  white-space: nowrap;
+}
+
+/* ---------- 签题 ---------- */
+.alm-keyword {
+  margin: 3px 0 0;
+  color: var(--alm-ink);
+  font-family: var(--alm-serif);
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.14;
+  letter-spacing: .07em;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+.alm-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 5px;
+  margin: 2px 0 0;
+  color: var(--alm-ink-2);
+  font-family: var(--alm-sans);
+  font-size: 9.5px;
+  line-height: 1.45;
+  letter-spacing: .015em;
+}
+.alm-meta-dot {
+  color: var(--alm-accent);
+  font-family: var(--alm-mono);
+  font-size: 9px;
+  opacity: .9;
+}
+.alm-k {
+  margin-right: 2px;
+  color: var(--alm-muted);
+  font-size: 8.5px;
+  letter-spacing: .05em;
+}
+.alm-meta-date { color: var(--alm-ink-2); }
+.almanac-mount--side .alm-meta-date { display: none; }
+
+/* ---------- 分隔线 ---------- */
+.alm-rule {
+  position: relative;
+  height: 0;
+  margin: 5px 0 4px;
+  border: 0;
+  border-top: 1px dashed var(--alm-rule);
+}
+.alm-rule::after {
+  content: "";
+  position: absolute;
+  top: -2.5px;
+  right: 0;
+  width: 4px;
+  height: 4px;
+  background: var(--alm-accent);
+  transform: rotate(45deg);
+  opacity: .9;
+}
+
+/* ---------- 求职宜忌：每条独立成块，左侧「宜 / 忌 / 行动提示」分栏 ---------- */
+.alm-advice { margin: 0; }
+.alm-advice-cap {
+  display: block;
+  margin: 0 0 2px;
+  color: var(--alm-muted);
+  font-family: var(--alm-sans);
+  font-size: 8.5px;
+  font-weight: 500;
+  line-height: 1.45;
+  letter-spacing: .02em;
+}
+.alm-advice-cap b {
+  color: var(--alm-ink-2);
+  font-weight: 700;
+  letter-spacing: .06em;
+}
+
+.alm-group {
+  display: flex;
+  align-items: flex-start;
+  gap: 5px;
+  min-width: 0;
+}
+.alm-group + .alm-group { margin-top: 5px; }
+.alm-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  box-sizing: border-box;
+  width: 19px;
+  height: 18px;
+  margin-top: 0;
+  border-radius: 3px;
+  font-family: var(--alm-serif);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0;
+}
+.alm-mark--do {
+  background: var(--alm-mark-bg);
+  color: var(--alm-mark-ink);
+}
+.alm-mark--dont {
+  border: 1px solid var(--alm-mark-dont-bd);
+  color: var(--alm-mark-dont-ink);
+  font-size: 10.5px;
+}
+.alm-mark--tip {
+  flex-direction: column;
+  gap: 0;
+  width: 19px;
+  height: auto;
+  min-height: 18px;
+  padding: 2px 0;
+  border: 1px solid var(--alm-rule);
+  color: var(--alm-accent-deep);
+  font-size: 7.6px;
+  line-height: 1.25;
+  letter-spacing: .02em;
+}
+.alm-mark--tip > span { display: block; }
+
+/* 每条 ①②③ 独立成块；折行自然也归在本条之内 */
+.alm-flow {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--alm-ink);
+  font-size: 10px;
+  line-height: 1.36;
+  letter-spacing: .005em;
+}
+.alm-flow li {
+  display: block;
+  position: relative;
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+.alm-flow li + li { margin-top: 4px; }
+.alm-no {
+  margin-right: 2px;
+  color: var(--alm-accent-deep);
+  font-family: var(--alm-mono);
+  font-size: 8.5px;
+  letter-spacing: 0;
+}
+
+/* ---------- 传统历法（原生 details） ---------- */
+.alm-trad {
+  margin-top: 4px;
+  padding-top: 1px;
+  border-top: 1px dashed var(--alm-rule);
+}
+.alm-trad > summary,
+.alm-inline-summary {
+  list-style: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.alm-trad > summary::-webkit-details-marker,
+.alm-inline-summary::-webkit-details-marker { display: none; }
+
+.alm-trad > summary {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 26px;
+  padding: 1px 0;
+  border-radius: 4px;
+  color: var(--alm-ink-2);
+  font-family: var(--alm-sans);
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: .035em;
+  transition: color .15s ease;
+}
+.alm-trad > summary:hover { color: var(--alm-ink); }
+.alm-chev {
+  display: inline-block;
+  flex: none;
+  width: 5px;
+  height: 5px;
+  margin-left: 1px;
+  border-right: 1.4px solid currentColor;
+  border-bottom: 1.4px solid currentColor;
+  transform: rotate(-45deg) translateY(-1px);
+  transition: transform .18s ease;
+  opacity: .9;
+}
+details[open] > summary .alm-chev {
+  transform: rotate(45deg) translateY(-1px);
+}
+.alm-more {
+  flex: none;
+  margin-left: auto;
+  color: var(--alm-accent-deep);
+  font-family: var(--alm-sans);
+  font-size: 8.5px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: .08em;
+  white-space: nowrap;
+}
+.alm-more-open { display: none; }
+details[open] > summary .alm-more-open { display: inline; }
+details[open] > summary .alm-more-closed { display: none; }
+.alm-trad-label { min-width: 0; }
+
+.alm-trad-body {
+  padding: 3px 0 2px;
+  color: var(--alm-ink-2);
+  font-size: 9.5px;
+  line-height: 1.55;
+}
+.alm-facts {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+}
+.alm-facts > div {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  min-width: 0;
+}
+.alm-facts dt {
+  flex: none;
+  width: 25px;
+  color: var(--alm-muted);
+  font-family: var(--alm-serif);
+  font-size: 8.5px;
+  font-weight: 600;
+  line-height: 1.7;
+  letter-spacing: .08em;
+}
+.alm-facts dd {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+  color: var(--alm-ink-2);
+  font-family: var(--alm-sans);
+  font-size: 9.5px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.alm-facts .alm-fact-wide { align-items: flex-start; }
+.alm-facts .alm-fact-wide dt { line-height: 1.55; padding-top: .1em; }
+.alm-trad-note {
+  margin: 6px 0 0;
+  padding-top: 5px;
+  border-top: 1px dotted var(--alm-line);
+  color: var(--alm-muted);
+  font-size: 8.5px;
+  line-height: 1.55;
+  letter-spacing: .01em;
+}
+.alm-trad-disclaimer {
+  margin: 4px 0 0;
+  color: var(--alm-muted);
+  font-size: 8.5px;
+  line-height: 1.55;
+}
+
+/* ---------- 十二时辰时柱（点选仅切本地显示，不改主签/不请求 AI） ---------- */
+.alm-hours {
+  margin-top: 6px;
+  padding-top: 5px;
+  border-top: 1px dotted var(--alm-line);
+}
+.alm-hours-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 6px;
+  margin: 0 0 4px;
+  color: var(--alm-ink-2);
+  font-family: var(--alm-sans);
+  font-size: 9.5px;
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: .04em;
+}
+.alm-hours-hint {
+  color: var(--alm-muted);
+  font-size: 8px;
+  font-weight: 400;
+  letter-spacing: .01em;
+}
+.alm-hour-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(64px, 1fr));
+  gap: 4px;
+}
+.alm-hour {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  align-content: center;
+  gap: 0 3px;
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 32px;
+  margin: 0;
+  padding: 3px 4px;
+  border: 1px solid var(--alm-line);
+  border-radius: 5px;
+  background: transparent;
+  color: var(--alm-ink-2);
+  font-family: var(--alm-sans);
+  font-size: 9px;
+  line-height: 1.3;
+  text-align: left;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color .15s ease, border-color .15s ease, color .15s ease;
+}
+.alm-hour:hover { border-color: var(--alm-chip-bd); }
+.alm-hour.is-active {
+  border-color: var(--alm-chip-bd);
+  background: var(--alm-chip-bg);
+  color: var(--alm-chip-ink);
+}
+.alm-hour-branch { font-weight: 700; white-space: nowrap; }
+.alm-hour-gz { font-weight: 600; white-space: nowrap; }
+.alm-hour.is-active .alm-hour-branch { color: var(--alm-accent-ink); }
+.alm-hour-range {
+  flex: 1 0 100%;
+  color: var(--alm-muted);
+  font-family: var(--alm-mono);
+  font-size: 8px;
+  line-height: 1.35;
+  letter-spacing: -.01em;
+  white-space: nowrap;
+}
+.alm-hour.is-active .alm-hour-range { color: var(--alm-ink-2); }
+.alm-hour-detail {
+  margin: 5px 0 0;
+  color: var(--alm-ink-2);
+  font-family: var(--alm-sans);
+  font-size: 8.5px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.alm-hours-start {
+  margin: 2px 0 0;
+  color: var(--alm-muted);
+  font-family: var(--alm-sans);
+  font-size: 8px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.alm-hours-note {
+  margin: 3px 0 0;
+  color: var(--alm-muted);
+  font-family: var(--alm-sans);
+  font-size: 8px;
+  line-height: 1.5;
+  letter-spacing: .005em;
+}
+.almanac-mount--inline .alm-hour-grid {
+  grid-template-columns: repeat(auto-fit, minmax(72px, 1fr));
+  gap: 6px;
+}
+.almanac-mount--inline .alm-hour { min-height: 44px; padding: 4px 6px; }
+
+/* ---------- 固定免责声明 ---------- */
+.alm-disclaimer {
+  margin: 4px 0 0;
+  padding-top: 3px;
+  border-top: 1px solid var(--alm-line);
+  color: var(--alm-muted);
+  font-family: var(--alm-sans);
+  font-size: 8px;
+  font-weight: 400;
+  line-height: 1.45;
+  letter-spacing: .005em;
+}
+
+/* ---------- 可选 AI 白话 ---------- */
+.alm-ai { margin: 4px 0 0; }
+.alm-ai-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  box-sizing: border-box;
+  min-height: 28px;
+  margin: 0;
+  padding: 4px 10px 4px 8px;
+  border: 1px solid var(--alm-btn-bd);
+  border-radius: 999px;
+  background: var(--alm-btn-bg);
+  color: var(--alm-btn-ink);
+  font-family: var(--alm-sans);
+  font-size: 9.5px;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: .035em;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color .15s ease, border-color .15s ease;
+}
+.alm-ai-btn:hover {
+  background: var(--alm-btn-bg-hover);
+}
+.alm-ai-btn:active { transform: translateY(.5px); }
+.alm-ai-btn[disabled] {
+  cursor: progress;
+  opacity: .72;
+}
+.alm-ai-spark {
+  flex: none;
+  color: var(--alm-accent-ink);
+  font-size: 9px;
+  line-height: 1;
+}
+.alm-ai-scope {
+  margin: 2px 0 0;
+  color: var(--alm-muted);
+  font-family: var(--alm-sans);
+  font-size: 8px;
+  line-height: 1.4;
+  letter-spacing: .005em;
+}
+.alm-ai-notice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 6px;
+  margin: 6px 0 0;
+  padding: 5px 7px;
+  border: 1px solid var(--alm-notice-bd);
+  border-radius: 6px;
+  background: var(--alm-notice-bg);
+  color: var(--alm-notice-ink);
+  font-size: 9px;
+  line-height: 1.5;
+}
+.alm-ai-notice[hidden] { display: none; }
+.alm-linkbtn {
+  flex: none;
+  margin: 0;
+  padding: 2px 3px;
+  border: 0;
+  border-bottom: 1px solid currentColor;
+  border-radius: 2px;
+  background: transparent;
+  color: var(--alm-link);
+  font-family: var(--alm-sans);
+  font-size: 9px;
+  font-weight: 600;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.alm-linkbtn[hidden] { display: none; }
+
+.alm-ai-panel {
+  margin: 6px 0 0;
+  padding: 8px 9px;
+  border: 1px solid var(--alm-panel-bd);
+  border-left: 2px solid var(--alm-accent);
+  border-radius: 7px;
+  background: var(--alm-panel-bg);
+  color: var(--alm-ink);
+  font-size: 9.5px;
+  line-height: 1.62;
+}
+.alm-ai-panel[hidden] { display: none; }
+.alm-ai-panel-head {
+  margin: 0 0 4px;
+  color: var(--alm-accent-deep);
+  font-family: var(--alm-serif);
+  font-size: 8.5px;
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: .07em;
+}
+.alm-ai-summary {
+  margin: 0 0 4px;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.alm-ai-line {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  margin: 3px 0 0;
+}
+.alm-ai-line[hidden] { display: none; }
+.alm-ai-k {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  box-sizing: border-box;
+  width: 18px;
+  height: 16px;
+  border-radius: 3px;
+  background: var(--alm-mark-bg);
+  color: var(--alm-mark-ink);
+  font-family: var(--alm-serif);
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1;
+}
+.alm-ai-line--dont .alm-ai-k {
+  background: transparent;
+  border: 1px solid var(--alm-mark-dont-bd);
+  color: var(--alm-mark-dont-ink);
+  font-size: 8.5px;
+}
+.alm-ai-line--tip .alm-ai-k {
+  background: transparent;
+  border: 1px solid var(--alm-btn-bd);
+  color: var(--alm-accent-deep);
+  font-size: 8.5px;
+  letter-spacing: 0;
+}
+.alm-ai-v {
+  flex: 1 1 auto;
+  min-width: 0;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+/* 屏幕阅读器专用 */
+.alm-sr-only {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ---------- 焦点 ---------- */
+.alm-card :focus-visible,
+.alm-inline-summary:focus-visible {
+  outline: 2px solid var(--alm-focus);
+  outline-offset: 2px;
+}
+
+/* ---------- 加载 / 错误状态 ---------- */
+.alm-pending {
+  margin: 6px 0 2px;
+  color: var(--alm-ink-2);
+  font-size: 10px;
+  line-height: 1.6;
+}
+.alm-skeleton {
+  display: block;
+  height: 8px;
+  margin-top: 6px;
+  border-radius: 4px;
+  background: var(--alm-line);
+  opacity: .55;
+  animation: alm-breathe 1.4s ease-in-out infinite;
+}
+.alm-skeleton--short { width: 58%; }
+@keyframes alm-breathe {
+  0%, 100% { opacity: .28; }
+  50% { opacity: .6; }
+}
+.alm-card--error .alm-error-title {
+  margin: 7px 0 3px;
+  color: var(--alm-ink);
+  font-family: var(--alm-serif);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: .04em;
+}
+.alm-card--error .alm-error-text {
+  margin: 0;
+  color: var(--alm-ink-2);
+  font-size: 9.5px;
+  line-height: 1.6;
+}
+.alm-retry {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 30px;
+  margin-top: 8px;
+  padding: 5px 12px;
+  border: 1px solid var(--alm-btn-bd);
+  border-radius: 999px;
+  background: var(--alm-btn-bg);
+  color: var(--alm-btn-ink);
+  font-family: var(--alm-sans);
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: .04em;
+  cursor: pointer;
+}
+.alm-retry:hover { background: var(--alm-btn-bg-hover); }
+
+/* ---------- 移动端折叠入口（details） ---------- */
+.alm-inline {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  border: 1px solid var(--alm-card-bd);
+  border-radius: 15px;
+  background-color: var(--alm-bg);
+  background-image: var(--alm-glow);
+  color: var(--alm-ink);
+  box-shadow: var(--alm-shadow);
+  overflow: hidden;
+}
+.alm-inline-summary {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  box-sizing: border-box;
+  min-height: 54px;
+  padding: 11px 12px 11px 14px;
+  color: var(--alm-ink);
+  font-family: var(--alm-sans);
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color .15s ease;
+}
+.alm-inline-summary:hover { background: rgba(26, 45, 35, .035); }
+.alm-inline-kicker {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--alm-ink);
+  font-family: var(--alm-serif);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: .1em;
+  white-space: nowrap;
+}
+.alm-inline-kicker::before {
+  content: "";
+  flex: none;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--alm-accent);
+}
+.alm-inline-demo {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  height: 16px;
+  padding: 0 5px;
+  border: 1px solid var(--alm-chip-bd);
+  border-radius: 999px;
+  background: var(--alm-chip-bg);
+  color: var(--alm-chip-ink);
+  font-family: var(--alm-sans);
+  font-size: 8px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: .08em;
+  white-space: nowrap;
+}
+.alm-inline-peek {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  padding-left: 2px;
+  color: var(--alm-ink);
+  font-family: var(--alm-serif);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: .06em;
+  text-align: right;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.alm-inline-chev {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  margin-left: 1px;
+  border: 1px solid var(--alm-line);
+  border-radius: 50%;
+  color: var(--alm-chev);
+  transition: background-color .15s ease, border-color .15s ease;
+}
+.alm-inline-chev .alm-chev {
+  width: 5px;
+  height: 5px;
+  margin: 0;
+  transform: rotate(-45deg) translate(-1px, -1px);
+}
+.alm-inline[open] .alm-inline-chev .alm-chev {
+  transform: rotate(45deg) translate(-1px, -1px);
+}
+.alm-inline-chev .alm-chev { border-color: currentColor; }
+.alm-inline-chev { color: var(--alm-ink-2); }
+.alm-inline[open] .alm-inline-chev {
+  background: rgba(154, 69, 36, .08);
+  border-color: var(--alm-chip-bd);
+  color: var(--alm-accent-deep);
+}
+.alm-inline[open] .alm-inline-summary {
+  border-bottom: 1px dashed var(--alm-rule);
+}
+.alm-inline-body { min-width: 0; }
+
+/* ---------- 移动端细节 ---------- */
+@media (max-width: 960px) {
+  .alm-card {
+    font-size: 12px;
+    line-height: 1.6;
+  }
+  .almanac-mount--inline .alm-keyword {
+    margin-top: 10px;
+    font-size: 30px;
+    letter-spacing: .08em;
+  }
+  .almanac-mount--inline .alm-meta {
+    margin-top: 5px;
+    gap: 0 6px;
+    font-size: 10.5px;
+  }
+  .almanac-mount--inline .alm-k { font-size: 9px; }
+  .almanac-mount--inline .alm-rule { margin: 11px 0 9px; }
+  .almanac-mount--inline .alm-advice-cap { margin-bottom: 6px; font-size: 9.5px; }
+  .almanac-mount--inline .alm-mark {
+    width: 22px;
+    height: 21px;
+    margin-top: 1px;
+    font-size: 12.5px;
+  }
+  .almanac-mount--inline .alm-mark--dont { font-size: 12px; }
+  .almanac-mount--inline .alm-group { gap: 7px; }
+  .almanac-mount--inline .alm-group + .alm-group { margin-top: 8px; }
+  .almanac-mount--inline .alm-flow {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+  .almanac-mount--inline .alm-flow li + li { margin-top: 4px; }
+  .almanac-mount--inline .alm-no { font-size: 10px; margin-right: 3px; }
+  .almanac-mount--inline .alm-mark--tip {
+    min-height: 22px;
+    padding: 3px 0;
+    font-size: 8.6px;
+  }
+  .almanac-mount--inline .alm-mark--tip > span { display: block; }
+  .almanac-mount--inline .alm-trad { margin-top: 10px; padding-top: 3px; }
+  .almanac-mount--inline .alm-trad > summary {
+    min-height: 44px;
+    font-size: 11px;
+  }
+  .almanac-mount--inline .alm-more { font-size: 9.5px; }
+  .almanac-mount--inline .alm-trad-body { font-size: 10.5px; }
+  .almanac-mount--inline .alm-facts dt { width: 28px; font-size: 9.5px; }
+  .almanac-mount--inline .alm-facts dd { font-size: 10.5px; }
+  .almanac-mount--inline .alm-facts { gap: 3px; }
+  .almanac-mount--inline .alm-trad-note,
+  .almanac-mount--inline .alm-trad-disclaimer { font-size: 9.5px; }
+  .almanac-mount--inline .alm-disclaimer {
+    margin-top: 10px;
+    padding-top: 8px;
+    font-size: 9.5px;
+    line-height: 1.6;
+  }
+  .almanac-mount--inline .alm-ai { margin-top: 10px; }
+  .almanac-mount--inline .alm-ai-btn {
+    min-height: 44px;
+    padding: 8px 15px 8px 12px;
+    font-size: 11.5px;
+  }
+  .almanac-mount--inline .alm-ai-scope {
+    margin-top: 6px;
+    font-size: 9.5px;
+    line-height: 1.55;
+  }
+  .almanac-mount--inline .alm-ai-notice {
+    padding: 7px 9px;
+    font-size: 10px;
+  }
+  .almanac-mount--inline .alm-linkbtn {
+    min-height: 30px;
+    padding: 3px 4px;
+    font-size: 10px;
+  }
+  .almanac-mount--inline .alm-ai-panel {
+    padding: 10px 11px;
+    font-size: 11px;
+    line-height: 1.7;
+  }
+  .almanac-mount--inline .alm-ai-panel-head { font-size: 9.5px; }
+  .almanac-mount--inline .alm-ai-k { width: 20px; height: 18px; font-size: 10px; }
+  .almanac-mount--inline .alm-ai-line--dont .alm-ai-k,
+  .almanac-mount--inline .alm-ai-line--tip .alm-ai-k { font-size: 9.5px; }
+  .almanac-mount--inline .alm-ai-line { gap: 6px; margin-top: 4px; }
+  .almanac-mount--inline .alm-retry {
+    min-height: 44px;
+    padding: 8px 16px;
+    font-size: 11.5px;
+  }
+  .almanac-mount--inline .alm-card--error .alm-error-title { font-size: 18px; }
+  .almanac-mount--inline .alm-card--error .alm-error-text { font-size: 11px; }
+}
+
+@media (max-width: 360px) {
+  .almanac-mount--inline .alm-inline-summary {
+    gap: 5px;
+    padding-left: 12px;
+    padding-right: 10px;
+  }
+  .almanac-mount--inline .alm-inline-kicker { font-size: 10.5px; letter-spacing: .08em; }
+  .almanac-mount--inline .alm-inline-peek { font-size: 15px; }
+  .almanac-mount--inline .alm-card { padding-left: 13px; padding-right: 13px; }
+  .almanac-mount--inline .alm-keyword { font-size: 27px; }
+  .almanac-mount--inline .alm-flow { font-size: 11.5px; line-height: 1.7; }
+}
+
+/* 减少动态偏好 */
+@media (prefers-reduced-motion: reduce) {
+  .alm-chev,
+  .alm-inline-chev,
+  .alm-ai-btn,
+  .alm-inline-summary,
+  .alm-trad > summary { transition: none; }
+  .alm-skeleton { animation: none; opacity: .45; }
+}

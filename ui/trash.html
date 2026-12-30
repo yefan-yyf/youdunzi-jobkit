@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>回收站 · 油墩子求职工作台</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/trash.css">
+  <link rel="stylesheet" href="/static/ux.css">
+  <link rel="stylesheet" href="/static/shell.css">
+</head>
+<body class="trash-page y-app">
+<div class="app-shell">
+  <aside class="yside" aria-label="工作区导航">
+    <a class="yside-brand" href="/">
+      <img class="yside-logo" src="/static/youdunzi-cat.jpg" width="512" height="512" alt="油墩子的猫">
+      <span class="yside-brandtext"><strong>油墩子</strong><span>求职工作台</span><small>本地版 · 不自动投递</small></span>
+    </a>
+    <div class="yside-label"><span>工作区</span><small>WORKSPACE</small></div>
+    <nav class="yside-nav" aria-label="主导航">
+        <a class="yside-link" href="/search">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span>
+          <span class="yside-txt"><strong>找工作</strong><small>搜岗位 · AI 初筛 · 多平台</small></span>
+        </a>
+        <a class="yside-link is-on" href="/" aria-current="page">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2.4"/><path d="M9 7.5V5.8A1.8 1.8 0 0 1 10.8 4h2.4A1.8 1.8 0 0 1 15 5.8v1.7M3.5 12.4h17M10.5 12.4v2h3v-2"/></svg></span>
+          <span class="yside-txt"><strong>岗位管理</strong><small>岗位库 · 证据 · 回收站</small></span>
+        </a>
+        <a class="yside-link" href="/resumes">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.3 3.8h7.2l4.2 4.2v12.2H6.3z"/><path d="M13.3 3.9v4.3h4.3M9.3 12h5.4M9.3 15.4h5.4M9.3 18.2h3.2"/></svg></span>
+          <span class="yside-txt"><strong>简历</strong><small>底稿库 · 定制工坊 · 事实账本</small></span>
+        </a>
+        <a class="yside-link" href="/tracker">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.8" y="5.3" width="16.4" height="14.9" rx="2.4"/><path d="M7.7 3.5v4M16.3 3.5v4M3.9 10h16.2M8.2 14.1l2.1 2.1 4.6-4.4"/></svg></span>
+          <span class="yside-txt"><strong>求职跟进</strong><small>跟进 · 面试 · 漏斗</small></span>
+        </a>
+    </nav>
+    <div class="yside-spacer"></div>
+    <button class="yside-kbtn" type="button" data-ux-palette>快速跳转 <kbd>⌘K</kbd></button>
+    <div class="yside-foot"><strong>本地模式 · 不自动投递</strong><small>资料保存在这台电脑</small></div>
+  </aside>
+  <div class="main-col">
+    <header class="topbar">
+    <div class="topbar-inner">
+      <a class="tb-brand" href="/" aria-label="油墩子求职工作台 首页">
+        <img class="tb-brand-mark" src="/static/youdunzi-cat.jpg" width="512" height="512" alt="" aria-hidden="true">
+        <span class="tb-brand-text">油墩子求职工作台</span>
+      </a>
+      <div class="tb-context"><span class="tb-section">岗位管理</span><span class="tb-slash" aria-hidden="true">/</span><span class="tb-page">回收站</span></div>
+      <nav class="top-actions" aria-label="快捷操作">
+        
+        <button class="tb-kbtn" type="button" data-ux-palette aria-label="快速跳转" title="快速跳转（⌘K）"><span class="tb-kbtn-ico" aria-hidden="true">⌕</span><span class="tb-kbtn-txt">快速跳转</span><kbd>⌘K</kbd></button>
+        <details class="tb-settings">
+            <summary class="tb-setbtn" aria-label="设置与工具菜单">设置与工具<span class="tb-caret" aria-hidden="true">▾</span></summary>
+            <div class="tb-menu">
+              <div class="tb-menu-title">设置与工具</div>
+              <a href="/ai"><strong>AI 设置</strong><small>模型、接口与调用日志</small></a>
+              <a href="/browser"><strong>平台登录</strong><small>受控 Chrome 登录与只读采集</small></a>
+              <a href="/tools"><strong>数据与工具</strong><small>备份恢复、MCP、Chrome 扩展</small></a>
+              <a href="/onboarding"><strong>新手指引</strong><small>六步上手进度</small></a>
+              <div class="tb-menu-foot">本地模式 · 不自动投递</div>
+            </div>
+          </details>
+      </nav>
+    </div>
+  </header>
+    <div class="ysubbar" aria-label="本组导航">
+    <div class="ysubbar-inner">
+      <nav class="ysubnav" aria-label="本组页面">
+        <a class="ysub-link" href="/">岗位库</a>
+        <a class="ysub-link" href="/evidence">岗位证据</a>
+        <a class="ysub-link is-on" href="/trash" aria-current="page">回收站</a>
+      </nav>
+      <div class="ysub-aux"><a class="ysub-auxlink" href="/api/export.csv" title="导出全部岗位为 CSV">导出 CSV</a></div>
+    </div>
+  </div>
+    <main class="wrap trash-wrap">
+    <section class="trash-hero" aria-labelledby="trash-title">
+      <div class="trash-hero-copy">
+        <div class="kicker">岗位管理 · 回收站</div>
+        <h1 id="trash-title">回收站</h1>
+        <p class="trash-hero-sub">移入回收站只影响岗位本身：评估报告、在线简历、开场白、面试准备和求职 CRM 的跟进、联系人、面试与任务记录都会原样保留。岗位只可恢复，不设自动期限，也不提供一键删除。</p>
+      </div>
+
+      <aside class="trash-slip" aria-label="回收站边界说明">
+        <div class="trash-slip-head">
+          <span class="trash-slip-tag">BOUNDARY</span>
+          <span class="trash-slip-title">这里的规矩</span>
+        </div>
+        <ul class="trash-slip-list">
+          <li>
+            <span class="trash-slip-no" aria-hidden="true">01</span>
+            <div>
+              <strong>只收岗位</strong>
+              <p>仅岗位记录移入回收站；相关资料及 CRM 保留。</p>
+            </div>
+          </li>
+          <li>
+            <span class="trash-slip-no" aria-hidden="true">02</span>
+            <div>
+              <strong>回收 ≠ 擦除</strong>
+              <p>不提供「彻底删除」，没有自动过期或定时清空。</p>
+            </div>
+          </li>
+          <li>
+            <span class="trash-slip-no" aria-hidden="true">03</span>
+            <div>
+              <strong>冲突不静默处理</strong>
+              <p>同 ID 岗位恢复时先比对，不同不会覆盖；同链接岗位要你明确确认保留两份。</p>
+            </div>
+          </li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="stats trash-stats" aria-label="回收站概况">
+      <div class="stat" style="--bar: var(--ink)">
+        <div class="n" id="stat-total">—</div>
+        <div class="l">回收站岗位</div>
+      </div>
+      <div class="stat" style="--bar: var(--amber)">
+        <div class="n" id="stat-conflict">—</div>
+        <div class="l">同 ID 冲突</div>
+      </div>
+      <div class="stat" style="--bar: var(--red)">
+        <div class="n" id="stat-corrupt">—</div>
+        <div class="l">文件损坏</div>
+      </div>
+      <div class="stat" style="--bar: var(--accent)">
+        <div class="n" id="stat-artifacts">—</div>
+        <div class="l">回收站条目的关联资料（项）</div>
+      </div>
+    </section>
+
+    <section class="trash-panel" aria-labelledby="trash-list-title">
+      <div class="trash-panel-head">
+        <div class="trash-panel-heading">
+          <h2 id="trash-list-title">回收站里的岗位</h2>
+          <p class="trash-panel-sub" id="trash-count-note">正在读取回收站…</p>
+        </div>
+        <button type="button" class="btn btn-small trash-refresh" id="trash-refresh">刷新列表</button>
+      </div>
+
+      <div id="trash-warnings" class="trash-warnings" role="status" hidden></div>
+      <div id="trash-feedback" class="trash-feedback" role="status" hidden></div>
+      <div id="trash-error" class="trash-error" role="alert" hidden></div>
+      <div id="trash-loading" class="trash-loading" role="status">正在读取回收站…</div>
+
+      <div id="trash-empty" class="empty-state trash-empty" hidden>
+        <div class="glyph" aria-hidden="true">空</div>
+        <h3>回收站是空的</h3>
+        <p>目前没有移入回收站的岗位。岗位库里的岗位与全部关联资料都保持原样；这里也不会自动收起任何东西。</p>
+        <p class="trash-empty-back"><a class="btn btn-small" href="/">回到工作台</a></p>
+      </div>
+
+      <ul id="trash-list" class="trash-list" aria-label="回收站岗位列表" hidden></ul>
+    </section>
+
+    <details class="howto trash-howto">
+      <summary>恢复时会怎样？<span class="small-note">同 ID · 同链接 · 损坏</span></summary>
+      <div class="howto-grid trash-howto-grid">
+        <div class="howto-card">
+          <div class="step">01</div>
+          <h3>普通恢复</h3>
+          <p>点「恢复岗位」并确认后，岗位回到岗位库，回收站里这份随之移除。相关报告、简历、开场白、面试准备与 CRM 记录全程不动。</p>
+        </div>
+        <div class="howto-card">
+          <div class="step">02</div>
+          <h3>同链接冲突</h3>
+          <p>岗位库里已有相同链接的岗位时，默认 <code>abort</code> 不恢复。页面会列出冲突岗位；只有你明确确认「保留两份并恢复」，才会使用 <code>keep_both</code> 重试。</p>
+        </div>
+        <div class="howto-card">
+          <div class="step">03</div>
+          <h3>同 ID 冲突与损坏</h3>
+          <p>岗位库里已有同 ID 岗位时，点击恢复后由系统比对两份内容：相同则按幂等恢复，只清理回收站里的这份副本；不同则不会覆盖，两份都保留。回收站文件损坏时无法自动恢复，但原始文件仍在回收站中，不会被删除。</p>
+        </div>
+      </div>
+    </details>
+
+    <footer class="trash-foot">
+      <span>求职工作台 · 回收站 · 本机自用</span>
+      <a href="/">← 返回工作台</a>
+    </footer>
+  </main>
+
+  <dialog id="restore-dialog" class="trash-dialog" aria-labelledby="restore-dialog-title">
+    <div class="trash-dialog-head">
+      <div class="trash-dialog-kicker" id="restore-dialog-kicker">RESTORE · 恢复确认</div>
+      <h2 id="restore-dialog-title">恢复这个岗位？</h2>
+      <p class="trash-dialog-lead" id="restore-dialog-lead"></p>
+    </div>
+    <div class="trash-dialog-body" id="restore-dialog-body"></div>
+    <p class="trash-dialog-error" id="restore-dialog-error" role="alert" hidden></p>
+    <div class="trash-dialog-actions" id="restore-dialog-actions"></div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <nav class="ybotnav" aria-label="移动端主导航">
+    <a class="ybot-link" href="/search"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span><span>找工作</span></a>
+    <a class="ybot-link is-on" href="/" aria-current="page"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2.4"/><path d="M9 7.5V5.8A1.8 1.8 0 0 1 10.8 4h2.4A1.8 1.8 0 0 1 15 5.8v1.7M3.5 12.4h17M10.5 12.4v2h3v-2"/></svg></span><span>岗位管理</span></a>
+    <a class="ybot-link" href="/resumes"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.3 3.8h7.2l4.2 4.2v12.2H6.3z"/><path d="M13.3 3.9v4.3h4.3M9.3 12h5.4M9.3 15.4h5.4M9.3 18.2h3.2"/></svg></span><span>简历</span></a>
+    <a class="ybot-link" href="/tracker"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.8" y="5.3" width="16.4" height="14.9" rx="2.4"/><path d="M7.7 3.5v4M16.3 3.5v4M3.9 10h16.2M8.2 14.1l2.1 2.1 4.6-4.4"/></svg></span><span>求职跟进</span></a>
+    <button class="ybot-link ybot-jump" type="button" data-ux-palette aria-label="快速跳转" title="快速跳转"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span><span>跳转</span></button>
+  </nav>
+
+
+  <script src="/static/trash.js"></script>
+  <script src="/static/ux.js"></script>
+</body>
+</html>

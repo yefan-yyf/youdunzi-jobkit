@@ -1,0 +1,224 @@
+{
+  "version": 1,
+  "job_id": "fake-job-01",
+  "generated_at": "2026-12-27T01:22:31+08:00",
+  "model": "synthetic-prototype-fixture (not an AI result)",
+  "summary": "仅用于定焦原型视觉验收的合成证据样例，不是 AI 实际评估。现有合成底稿支持短视频脚本、内容运营与带 4 人小组；起号、周报复盘等无原文依据，保留为待确认。",
+  "requirements": [
+    {
+      "id": "R1",
+      "text": "3 年以上抖音或短视频内容经验",
+      "kind": "must",
+      "category": "经验",
+      "weight": 5,
+      "jd_quote": "要求 3 年以上抖音或短视频内容经验",
+      "jd_quote_verified": true,
+      "status": "met",
+      "model_status": "met",
+      "match": 1.0,
+      "evidence": "6 年抖音电商内容运营经验，带过 4 人小组。",
+      "source": "当前在线简历",
+      "evidence_verified": true,
+      "reason": "在线简历写明 6 年抖音电商内容运营经验。",
+      "note": ""
+    },
+    {
+      "id": "R2",
+      "text": "能独立拆解爆款选题",
+      "kind": "must",
+      "category": "能力",
+      "weight": 4,
+      "jd_quote": "能独立拆解爆款选题",
+      "jd_quote_verified": true,
+      "status": "partial",
+      "model_status": "partial",
+      "match": 0.6,
+      "evidence": "3 个月完成 40 条短视频脚本，单条最高播放 120 万。",
+      "source": "事实底稿",
+      "evidence_verified": true,
+      "reason": "有脚本产出与播放结果，但没有写明独立拆解选题。",
+      "note": ""
+    },
+    {
+      "id": "R3",
+      "text": "带 3 人内容小组，制定排期并培养成员",
+      "kind": "must",
+      "category": "职责",
+      "weight": 4,
+      "jd_quote": "带 3 人内容小组，制定排期并培养成员",
+      "jd_quote_verified": true,
+      "status": "partial",
+      "model_status": "partial",
+      "match": 0.5,
+      "evidence": "负责抖音店铺内容运营，带领 4 人小组。",
+      "source": "事实底稿",
+      "evidence_verified": true,
+      "reason": "有带 4 人小组记录，排期和培养未写。",
+      "note": ""
+    },
+    {
+      "id": "R4",
+      "text": "熟悉平台规则与基础数据工具",
+      "kind": "must",
+      "category": "技能",
+      "weight": 3,
+      "jd_quote": "熟悉平台规则与基础数据工具",
+      "jd_quote_verified": true,
+      "status": "partial",
+      "model_status": "partial",
+      "match": 0.7,
+      "evidence": "抖音罗盘、千川投放、飞书表格",
+      "source": "当前在线简历",
+      "evidence_verified": true,
+      "reason": "列出工具，平台规则未单独说明。",
+      "note": ""
+    },
+    {
+      "id": "R5",
+      "text": "有从 0 到 1 账号起号经验",
+      "kind": "nice",
+      "category": "经验",
+      "weight": 2,
+      "jd_quote": "有从 0 到 1 账号起号经验",
+      "jd_quote_verified": true,
+      "status": "unknown",
+      "model_status": "unknown",
+      "match": null,
+      "evidence": "",
+      "source": "",
+      "evidence_verified": null,
+      "reason": "事实底稿与在线简历未写起号经历。",
+      "note": ""
+    },
+    {
+      "id": "R6",
+      "text": "能独立完成周报复盘并清楚说明取舍",
+      "kind": "nice",
+      "category": "能力",
+      "weight": 2,
+      "jd_quote": "能独立完成周报复盘并清楚说明取舍",
+      "jd_quote_verified": true,
+      "status": "unknown",
+      "model_status": "unknown",
+      "match": null,
+      "evidence": "",
+      "source": "",
+      "evidence_verified": null,
+      "reason": "资料里没有周报复盘原文。",
+      "note": ""
+    }
+  ],
+  "gates": [
+    {
+      "key": "city",
+      "label": "城市",
+      "status": "pass",
+      "detail": "未设置 city_include（城市偏好），不做城市封顶。",
+      "rule": "岗位城市不在 city_include → 结论最高「可尝试」",
+      "cap": "可尝试",
+      "observed": {
+        "city_include": []
+      }
+    },
+    {
+      "key": "salary",
+      "label": "薪资底线",
+      "status": "pass",
+      "detail": "未设置 salary_floor_k（薪资底线），不做薪资封顶。",
+      "rule": "岗位薪资上限 < salary_floor_k → 结论最高「机会小」",
+      "cap": "机会小",
+      "observed": {
+        "salary_floor_k": 0
+      }
+    },
+    {
+      "key": "title_keywords",
+      "label": "标题排除词",
+      "status": "pass",
+      "detail": "未设置 exclude_title_keywords，不做标题排除。",
+      "rule": "标题命中 exclude_title_keywords → 结论最高「机会小」",
+      "cap": "机会小",
+      "observed": {
+        "keywords": []
+      }
+    }
+  ],
+  "computed": {
+    "score": 71.9,
+    "weighted_sum": 11.5,
+    "known_weight": 16.0,
+    "unknown_weight": 4.0,
+    "total_weight": 20.0,
+    "must_weight": 16.0,
+    "nice_weight": 4.0,
+    "coverage": 0.8,
+    "coverage_pct": 80.0,
+    "verdict_before_cap": "推荐",
+    "verdict": "推荐",
+    "cap": "",
+    "cap_applied": false,
+    "cap_reasons": [],
+    "counts": {
+      "must": 4,
+      "nice": 2,
+      "met": 1,
+      "partial": 3,
+      "missing": 0,
+      "unknown": 2
+    },
+    "unknown_excluded": true,
+    "low_coverage": false,
+    "formula": "Σ(weight × match) / Σ(weight)，仅计已判定项（unknown 不计入分子与分母）",
+    "verdict_bands": "80–100 强烈推荐 / 70–79 推荐 / 55–69 可尝试 / 40–54 机会小 / <40 不建议"
+  },
+  "coverage": 0.8,
+  "verdict": "推荐",
+  "unknowns": [
+    {
+      "requirement_id": "R5",
+      "text": "有从 0 到 1 账号起号经验",
+      "question": "起号经历是否有原文补充？",
+      "who": "本人",
+      "source": "model"
+    },
+    {
+      "requirement_id": "R6",
+      "text": "能独立完成周报复盘并清楚说明取舍",
+      "question": "是否做过周报复盘？能否说明一次取舍？",
+      "who": "本人",
+      "source": "model"
+    }
+  ],
+  "model_score": null,
+  "model_verdict": "",
+  "warnings": [],
+  "source_snapshot": {
+    "job_id": "fake-job-01",
+    "jd_chars": 241,
+    "files": [
+      {
+        "name": "profile/事实底稿.md",
+        "kind": "facts",
+        "chars": 459,
+        "sent_chars": 459
+      },
+      {
+        "name": "当前在线简历（运营主管底稿（虚构））",
+        "kind": "resume",
+        "chars": 358,
+        "sent_chars": 358
+      }
+    ],
+    "missing": [],
+    "built_at": "2026-12-27T01:22:31+08:00"
+  },
+  "config_snapshot": {
+    "city_include": [],
+    "district_include": [],
+    "salary_floor_k": 0,
+    "exclude_title_keywords": [],
+    "company_blacklist": []
+  },
+  "history": [],
+  "prototype_synthetic": true
+}

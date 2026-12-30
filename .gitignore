@@ -1,0 +1,21 @@
+# 运行时与个人敏感文件 —— 永不提交
+data/ai_config.json
+data/ai_log.jsonl
+data/.capture_token
+data/backups/
+data/browser-profile/
+data/search/
+data/screening/
+data/platform_runs/
+profile/browser_sites.json
+profile/application.json
+profile/sources.json
+*.log
+.env
+.env.*
+
+# Python / macOS 缓存
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store

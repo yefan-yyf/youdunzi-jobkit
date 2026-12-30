@@ -1,0 +1,19 @@
+{
+  "_comment": "虚构演示配置，仅用于油墩子品牌原型的隔离界面验收；不是真实用户画像。",
+  "app_name": "油墩子求职工作台",
+  "city_include": [
+    "上海"
+  ],
+  "salary_floor_k": 15,
+  "bonus_keywords": [
+    "短视频",
+    "抖音"
+  ],
+  "max_post_age_days": 0,
+  "search_queries": [
+    "内容运营"
+  ],
+  "search_pages": 3,
+  "skip_seen": true,
+  "browser_port": 9223
+}

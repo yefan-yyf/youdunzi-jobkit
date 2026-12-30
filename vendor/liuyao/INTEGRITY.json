@@ -1,0 +1,26 @@
+{
+  "package": "vendor/liuyao",
+  "kind": "original independent rule engine + golden vectors (verified research handoff)",
+  "version": "1.0.0",
+  "license": "MIT",
+  "source": "original isolated research handoff (path not published; 2026-12-27 verified research)",
+  "vendoredAt": "2026-12-27",
+  "note": "Core files copied byte-identical from the research handoff; only LICENSE, NOTICE.md, README.md and INTEGRITY.json were added. README.md was lightly adapted for public release. No third-party code/data is bundled.",
+  "sourceMatches": {
+    "REPORT.md": true,
+    "hexagram-table.json": true,
+    "liuyao.mjs": true,
+    "test-vectors.json": true,
+    "test.mjs": true
+  },
+  "files": {
+    "LICENSE": "8b559921655dd7e4d35b971c3deaed8e589d25d9eb5a5185cce6ae51ebad7e25",
+    "NOTICE.md": "3ac9fbfdc9949bd61d834834d263cf2a32c77fc8bbee0a779c93a4c794274599",
+    "README.md": "4afc5a157ad6dd672b73d7ab40a70c0dde920824dbc26c0cd72448aa7d7126b4",
+    "REPORT.md": "84e9a9d28c39124963c04f707f094eac94ddff0cb58a7ad5654ceebc345be7e1",
+    "hexagram-table.json": "12e058a881cccf853b3fd2eb746bff4996fcd5b2bacd84c9ebf8973945745d27",
+    "liuyao.mjs": "fda8bbb7c2f8146acfb5e6c96f0173a41c9cecc5fcdf04514b0fb7a92b183c4f",
+    "test-vectors.json": "e57b2caa1d8c85a2f74609654e1922565029d3698b6144d4e0c82a012ba80278",
+    "test.mjs": "ad5e55f1edf30d3ccdba1ef9fc25e4cecb0a55725af41bb0de61b959684155b5"
+  }
+}

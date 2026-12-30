@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>AI 设置 · 油墩子求职工作台</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/ai.css">
+  <link rel="stylesheet" href="/static/ux.css">
+  <link rel="stylesheet" href="/static/shell.css">
+</head>
+<body class="y-app">
+<div class="app-shell">
+  <aside class="yside" aria-label="工作区导航">
+    <a class="yside-brand" href="/">
+      <img class="yside-logo" src="/static/youdunzi-cat.jpg" width="512" height="512" alt="油墩子的猫">
+      <span class="yside-brandtext"><strong>油墩子</strong><span>求职工作台</span><small>本地版 · 不自动投递</small></span>
+    </a>
+    <div class="yside-label"><span>工作区</span><small>WORKSPACE</small></div>
+    <nav class="yside-nav" aria-label="主导航">
+        <a class="yside-link" href="/search">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span>
+          <span class="yside-txt"><strong>找工作</strong><small>搜岗位 · AI 初筛 · 多平台</small></span>
+        </a>
+        <a class="yside-link" href="/">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2.4"/><path d="M9 7.5V5.8A1.8 1.8 0 0 1 10.8 4h2.4A1.8 1.8 0 0 1 15 5.8v1.7M3.5 12.4h17M10.5 12.4v2h3v-2"/></svg></span>
+          <span class="yside-txt"><strong>岗位管理</strong><small>岗位库 · 证据 · 回收站</small></span>
+        </a>
+        <a class="yside-link" href="/resumes">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.3 3.8h7.2l4.2 4.2v12.2H6.3z"/><path d="M13.3 3.9v4.3h4.3M9.3 12h5.4M9.3 15.4h5.4M9.3 18.2h3.2"/></svg></span>
+          <span class="yside-txt"><strong>简历</strong><small>底稿库 · 定制工坊 · 事实账本</small></span>
+        </a>
+        <a class="yside-link" href="/tracker">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.8" y="5.3" width="16.4" height="14.9" rx="2.4"/><path d="M7.7 3.5v4M16.3 3.5v4M3.9 10h16.2M8.2 14.1l2.1 2.1 4.6-4.4"/></svg></span>
+          <span class="yside-txt"><strong>求职跟进</strong><small>跟进 · 面试 · 漏斗</small></span>
+        </a>
+    </nav>
+    <div class="yside-spacer"></div>
+    <button class="yside-kbtn" type="button" data-ux-palette>快速跳转 <kbd>⌘K</kbd></button>
+    <div class="yside-foot"><strong>本地模式 · 不自动投递</strong><small>资料保存在这台电脑</small></div>
+  </aside>
+  <div class="main-col">
+    <header class="topbar">
+    <div class="topbar-inner">
+      <a class="tb-brand" href="/" aria-label="油墩子求职工作台 首页">
+        <img class="tb-brand-mark" src="/static/youdunzi-cat.jpg" width="512" height="512" alt="" aria-hidden="true">
+        <span class="tb-brand-text">油墩子求职工作台</span>
+      </a>
+      <div class="tb-context"><span class="tb-section">设置与工具</span><span class="tb-slash" aria-hidden="true">/</span><span class="tb-page">AI 设置</span></div>
+      <nav class="top-actions" aria-label="快捷操作">
+        
+        <button class="tb-kbtn" type="button" data-ux-palette aria-label="快速跳转" title="快速跳转（⌘K）"><span class="tb-kbtn-ico" aria-hidden="true">⌕</span><span class="tb-kbtn-txt">快速跳转</span><kbd>⌘K</kbd></button>
+        <details class="tb-settings is-settings">
+            <summary class="tb-setbtn" aria-label="设置与工具菜单">设置与工具<span class="tb-caret" aria-hidden="true">▾</span></summary>
+            <div class="tb-menu">
+              <div class="tb-menu-title">设置与工具</div>
+              <a href="/ai"><strong>AI 设置</strong><small>模型、接口与调用日志</small></a>
+              <a href="/browser"><strong>平台登录</strong><small>受控 Chrome 登录与只读采集</small></a>
+              <a href="/tools"><strong>数据与工具</strong><small>备份恢复、MCP、Chrome 扩展</small></a>
+              <a href="/onboarding"><strong>新手指引</strong><small>六步上手进度</small></a>
+              <div class="tb-menu-foot">本地模式 · 不自动投递</div>
+            </div>
+          </details>
+      </nav>
+    </div>
+  </header>
+    <div class="ysubbar" aria-label="本组导航">
+    <div class="ysubbar-inner">
+      <nav class="ysubnav" aria-label="本组页面">
+        <a class="ysub-link is-on" href="/ai" aria-current="page">AI 设置</a>
+        <a class="ysub-link" href="/browser">平台登录</a>
+        <a class="ysub-link" href="/tools">数据与工具</a>
+        <a class="ysub-link" href="/onboarding">新手指引</a>
+      </nav>
+    </div>
+  </div>
+    <main class="wrap ai-wrap">
+    <section class="hero ai-hero">
+      <div class="kicker">设置与工具 · AI 设置 · 密钥只在本机</div>
+      <h1>AI 设置</h1>
+      <p class="hero-sub">
+        任何兼容 OpenAI Chat Completions 的服务都可以：填 Base URL 和模型 ID；需要 Key 的服务再填 API Key（本地 Ollama 这类可以留空）。
+        它只在你点 AI 按钮时，把<b>当前这一个岗位</b>的资料发往你填的接口；密钥只保存在本机，不会自动投递，也不会在后台定时调用。
+      </p>
+    </section>
+
+    <div class="ai-callout" id="ai-callout" hidden></div>
+
+    <section class="card" aria-labelledby="ai-form-title">
+      <div class="card-head">
+        <h2 id="ai-form-title">模型连接</h2>
+        <span class="pill ai-pill" id="ai-status">正在读取设置…</span>
+      </div>
+      <p class="note">
+        填服务商文档里的 <b>Base URL</b>（一般到 <code>/v1</code> 为止）和 <b>模型 ID</b>。
+        工作台会自动请求 <code>{Base URL}/chat/completions</code>；如果你已经填了完整路径也可以。
+      </p>
+
+      <form id="ai-form" novalidate autocomplete="off">
+        <div class="field">
+          <label for="ai-base">Base URL</label>
+          <input id="ai-base" type="url" inputmode="url" placeholder="例如 https://api.deepseek.com/v1" spellcheck="false" autocapitalize="off">
+        </div>
+        <div class="field">
+          <label for="ai-model">模型 ID</label>
+          <input id="ai-model" type="text" placeholder="例如 deepseek-chat / qwen-plus" spellcheck="false" autocapitalize="off">
+        </div>
+        <div class="field">
+          <label for="ai-key">API Key <span class="opt" id="ai-key-state">未保存</span></label>
+          <input id="ai-key" type="password" placeholder="粘贴服务商给你的 API Key" autocomplete="new-password" spellcheck="false">
+          <p class="field-hint">
+            保存后不会再显示完整 key；留空表示不改已保存的 key。
+            密钥存在本机 <code>data/ai_config.json</code>（文件权限 600），不会进页面 HTML、接口响应或调用日志。
+          </p>
+        </div>
+
+        <div class="ai-actions">
+          <button class="btn btn-primary" id="ai-save" type="submit">保存设置</button>
+          <button class="btn" id="ai-test" type="button">测试连接</button>
+          <button class="btn ai-quiet" id="ai-clear-key" type="button" hidden>清除已存 Key</button>
+          <button class="btn ai-quiet" id="ai-clear-all" type="button">删除全部 AI 设置</button>
+        </div>
+        <p class="field-hint" id="ai-saved-at"></p>
+      </form>
+
+      <div class="ai-result" id="ai-test-result" role="status" aria-live="polite" hidden></div>
+    </section>
+
+    <section class="card" aria-labelledby="resume-import-title">
+      <div class="card-head">
+        <h2 id="resume-import-title">在线简历</h2>
+        <span class="pill ai-pill warn" id="resume-state">正在读取…</span>
+      </div>
+      <p class="note">
+        现在支持多份在线简历：到「在线简历底稿库」上传 <code>.docx</code>、<code>.pdf</code>（可复制文字）、<code>.md</code> 或 <code>.txt</code>（最大 20MB），
+        让 AI 把原文拆成结构化在线简历，再手动微调、设为当前底稿。「AI 定制简历」只使用当前在线简历；
+        每份原件都保存在本机 <code>profile/resume_library/</code>，不会因为导入而上传到任何地方。
+      </p>
+      <div class="ai-actions">
+        <a class="btn btn-primary" href="/resumes">打开在线简历底稿库 →</a>
+      </div>
+    </section>
+
+    <div class="ai-grid">
+      <section class="card" aria-labelledby="ai-send-title">
+        <div class="card-head"><h2 id="ai-send-title">点一次 AI 按钮，会发送什么</h2></div>
+        <ul class="ai-send-list">
+          <li><b>会发送</b>：这个岗位的信息与 JD、你的求职画像、事实底稿、当前在线简历、已有评估（再次评估时）、你设置的工作台规则。</li>
+          <li><b>只在「面试准备」时</b>：再发送面试故事库。</li>
+          <li><b>不会发送</b>：API Key、其他岗位、浏览器的登录态和 Cookie、<code>.capture_token</code>、浏览器的其他标签页。</li>
+        </ul>
+        <p class="note">资料会离开这台电脑，发到你填的那个接口所在的服务器。不要把不想交给第三方的资料写进底稿或 JD。</p>
+      </section>
+
+      <section class="card" aria-labelledby="ai-scope-title">
+        <div class="card-head"><h2 id="ai-scope-title">它能在哪里帮忙</h2></div>
+        <ul class="ai-send-list">
+          <li><b>岗位评估</b>：在岗位详情点「用 AI 做岗位评估」，写报告并回填评级（不会改已有状态为已投递）。</li>
+          <li><b>定制简历</b>：在线简历设为当前后才能用；生成 Markdown + HTML，旧 PDF 会被清掉，要重新导出。</li>
+          <li><b>开场白</b>：生成 BOSS 第一句话，不改状态。</li>
+          <li><b>面试准备</b>：结合 JD、评估和故事库出 12–15 题。</li>
+        </ul>
+        <p class="note">AI 写的全是草稿：<b>核对后才用</b>。报告里的数字如果有对不上底稿的，工作台会标「数字待核对」。</p>
+      </section>
+    </div>
+
+    <section class="card" aria-labelledby="ai-log-title">
+      <div class="card-head">
+        <h2 id="ai-log-title">最近的 AI 调用</h2>
+        <button class="btn btn-small" id="ai-log-refresh" type="button">刷新</button>
+      </div>
+      <p class="note">只记录时间、用途、模型、耗时、是否成功和 token 数；不记录 key，也不记录生成了什么。</p>
+      <div id="ai-log" class="ai-log"><div class="placeholder">正在读取…</div></div>
+    </section>
+
+    <p class="ai-footnote">
+      不知道 Base URL 怎么填？看服务商的 OpenAI 兼容文档。常见写法：
+      <code>https://api.deepseek.com/v1</code>、<code>https://api.openai.com/v1</code>，
+      或本地模型 <code>http://127.0.0.1:11434/v1</code>。
+      工作台不会替你注册、充值或验证账号。
+    </p>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <nav class="ybotnav" aria-label="移动端主导航">
+    <a class="ybot-link" href="/search"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span><span>找工作</span></a>
+    <a class="ybot-link" href="/"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2.4"/><path d="M9 7.5V5.8A1.8 1.8 0 0 1 10.8 4h2.4A1.8 1.8 0 0 1 15 5.8v1.7M3.5 12.4h17M10.5 12.4v2h3v-2"/></svg></span><span>岗位管理</span></a>
+    <a class="ybot-link" href="/resumes"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.3 3.8h7.2l4.2 4.2v12.2H6.3z"/><path d="M13.3 3.9v4.3h4.3M9.3 12h5.4M9.3 15.4h5.4M9.3 18.2h3.2"/></svg></span><span>简历</span></a>
+    <a class="ybot-link" href="/tracker"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.8" y="5.3" width="16.4" height="14.9" rx="2.4"/><path d="M7.7 3.5v4M16.3 3.5v4M3.9 10h16.2M8.2 14.1l2.1 2.1 4.6-4.4"/></svg></span><span>求职跟进</span></a>
+    <button class="ybot-link ybot-jump" type="button" data-ux-palette aria-label="快速跳转" title="快速跳转"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span><span>跳转</span></button>
+  </nav>
+
+  <script src="/static/ai.js"></script>
+  <script src="/static/ux.js"></script>
+</body>
+</html>

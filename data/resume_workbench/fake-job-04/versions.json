@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "job_id": "fake-job-04",
+  "created_at": "2026-12-26T23:45:31+08:00",
+  "updated_at": "2026-12-26T23:45:31+08:00",
+  "next_seq": 2,
+  "base_vid": "v0001",
+  "current_vid": "",
+  "versions": [
+    {
+      "id": "v0001",
+      "seq": 1,
+      "label": "空白基准",
+      "source": "base",
+      "note": "建立审阅时在线简历与定制简历都为空",
+      "created_at": "2026-12-26T23:45:31+08:00",
+      "chars": 0,
+      "sha": "e3b0c44298fc1c14"
+    }
+  ],
+  "generations": []
+}

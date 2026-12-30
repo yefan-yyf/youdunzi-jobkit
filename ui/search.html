@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>搜岗位 · 油墩子求职工作台</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/search.css">
+  <link rel="stylesheet" href="/static/screening.css">
+  <link rel="stylesheet" href="/static/ux.css">
+  <link rel="stylesheet" href="/static/shell.css">
+  <link rel="stylesheet" href="/static/almanac.css">
+  <script src="/static/almanac.js" defer></script>
+</head>
+<body class="y-app">
+<div class="app-shell">
+  <aside class="yside" aria-label="工作区导航">
+    <a class="yside-brand" href="/">
+      <img class="yside-logo" src="/static/youdunzi-cat.jpg" width="512" height="512" alt="油墩子的猫">
+      <span class="yside-brandtext"><strong>油墩子</strong><span>求职工作台</span><small>本地版 · 不自动投递</small></span>
+    </a>
+    <div class="yside-label"><span>工作区</span><small>WORKSPACE</small></div>
+    <nav class="yside-nav" aria-label="主导航">
+        <a class="yside-link is-on" href="/search" aria-current="page">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span>
+          <span class="yside-txt"><strong>找工作</strong><small>搜岗位 · AI 初筛 · 多平台</small></span>
+        </a>
+        <a class="yside-link" href="/">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2.4"/><path d="M9 7.5V5.8A1.8 1.8 0 0 1 10.8 4h2.4A1.8 1.8 0 0 1 15 5.8v1.7M3.5 12.4h17M10.5 12.4v2h3v-2"/></svg></span>
+          <span class="yside-txt"><strong>岗位管理</strong><small>岗位库 · 证据 · 回收站</small></span>
+        </a>
+        <a class="yside-link" href="/resumes">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.3 3.8h7.2l4.2 4.2v12.2H6.3z"/><path d="M13.3 3.9v4.3h4.3M9.3 12h5.4M9.3 15.4h5.4M9.3 18.2h3.2"/></svg></span>
+          <span class="yside-txt"><strong>简历</strong><small>底稿库 · 定制工坊 · 事实账本</small></span>
+        </a>
+        <a class="yside-link" href="/tracker">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.8" y="5.3" width="16.4" height="14.9" rx="2.4"/><path d="M7.7 3.5v4M16.3 3.5v4M3.9 10h16.2M8.2 14.1l2.1 2.1 4.6-4.4"/></svg></span>
+          <span class="yside-txt"><strong>求职跟进</strong><small>跟进 · 面试 · 漏斗</small></span>
+        </a>
+    </nav>
+    <div class="almanac-mount almanac-mount--side" data-almanac-slot="side"></div>
+    <div class="yside-spacer"></div>
+    <button class="yside-kbtn" type="button" data-ux-palette>快速跳转 <kbd>⌘K</kbd></button>
+    <div class="yside-foot"><strong>本地模式 · 不自动投递</strong><small>资料保存在这台电脑</small></div>
+  </aside>
+  <div class="main-col">
+    <header class="topbar">
+    <div class="topbar-inner">
+      <a class="tb-brand" href="/" aria-label="油墩子求职工作台 首页">
+        <img class="tb-brand-mark" src="/static/youdunzi-cat.jpg" width="512" height="512" alt="" aria-hidden="true">
+        <span class="tb-brand-text">油墩子求职工作台</span>
+      </a>
+      <div class="tb-context"><span class="tb-section">找工作</span><span class="tb-slash" aria-hidden="true">/</span><span class="tb-page">搜岗位</span></div>
+      <nav class="top-actions" aria-label="快捷操作">
+        
+        <button class="tb-kbtn" type="button" data-ux-palette aria-label="快速跳转" title="快速跳转（⌘K）"><span class="tb-kbtn-ico" aria-hidden="true">⌕</span><span class="tb-kbtn-txt">快速跳转</span><kbd>⌘K</kbd></button>
+        <details class="tb-settings">
+            <summary class="tb-setbtn" aria-label="设置与工具菜单">设置与工具<span class="tb-caret" aria-hidden="true">▾</span></summary>
+            <div class="tb-menu">
+              <div class="tb-menu-title">设置与工具</div>
+              <a href="/ai"><strong>AI 设置</strong><small>模型、接口与调用日志</small></a>
+              <a href="/browser"><strong>平台登录</strong><small>受控 Chrome 登录与只读采集</small></a>
+              <a href="/tools"><strong>数据与工具</strong><small>备份恢复、MCP、Chrome 扩展</small></a>
+              <a href="/onboarding"><strong>新手指引</strong><small>六步上手进度</small></a>
+              <div class="tb-menu-foot">本地模式 · 不自动投递</div>
+            </div>
+          </details>
+      </nav>
+    </div>
+  </header>
+    <div class="ysubbar" aria-label="本组导航">
+    <div class="ysubbar-inner">
+      <nav class="ysubnav" aria-label="本组页面">
+        <a class="ysub-link is-on" href="/search" aria-current="page">搜岗位</a>
+        <a class="ysub-link" href="/screening">AI 初筛</a>
+        <a class="ysub-link" href="/platforms">多平台</a>
+      </nav>
+      <div class="ysub-aux"><a class="ysub-auxlink" href="/browser">平台登录</a></div>
+    </div>
+  </div>
+    <main class="wrap search-wrap">
+    <div class="almanac-mount almanac-mount--inline" data-almanac-slot="inline"></div>
+    <section class="hero search-hero">
+      <div class="kicker">找工作 · 搜岗位</div>
+      <h1>搜岗位</h1>
+      <p class="hero-sub">
+        通过已登录的受控 Chrome 读取 BOSS 搜索列表，按你的条件预先筛掉不合适的岗位。
+        <b>只读列表，不点开职位、不点立即沟通、不自动投递</b>；结果只做初筛，<b>不是完整 JD 评估</b>。
+      </p>
+    </section>
+
+    <section class="search-env" aria-label="运行环境">
+      <div class="search-env-item">
+        <span class="search-env-dot" id="browser-dot" data-state="idle" aria-hidden="true"></span>
+        <span class="search-env-label">受控 Chrome</span>
+        <strong id="browser-state">读取中…</strong>
+        <a class="search-env-link" href="/browser">去登录 / 启动 →</a>
+      </div>
+      <div class="search-env-item">
+        <span class="search-env-dot" id="ai-dot" data-state="idle" aria-hidden="true"></span>
+        <span class="search-env-label">AI 初筛</span>
+        <strong id="ai-state">读取中…</strong>
+        <a class="search-env-link" href="/ai">去设置 →</a>
+      </div>
+    </section>
+
+    <div class="search-notices">
+      <p class="search-callout" id="browser-callout" hidden>
+        <span>受控 Chrome 还没启动。先到「招聘平台登录」启动 Chrome 并登录 BOSS，再回来开始找岗位。现在仍可保存条件、查看上次结果。</span>
+        <a href="/browser">去招聘平台登录 →</a>
+      </p>
+      <p class="search-callout" id="ai-callout" hidden>
+        <span>还没配置 AI 模型。搜索和导入岗位不受影响；要在「交给 AI 初筛」前，先去「AI 设置」填好模型并测试连接。</span>
+        <a href="/ai">去 AI 设置 →</a>
+      </p>
+    </div>
+
+    <section class="card search-form-card" aria-labelledby="search-criteria-title">
+      <div class="card-head">
+        <h2 id="search-criteria-title">找岗位条件</h2>
+        <span class="hint" id="prefs-hint">正在读取已保存的条件…</span>
+        <button class="linklike search-form-toggle" id="search-form-toggle" type="button"
+          aria-controls="search-form" aria-expanded="true" hidden>收起条件</button>
+      </div>
+      <div class="search-form-summary" id="search-form-summary" hidden>
+        <div class="search-summary-head">
+          <div class="search-summary-heading">
+            <b class="search-summary-title">最近一轮生效的筛选条件</b>
+            <span class="hint" id="search-summary-hint"></span>
+          </div>
+          <button class="btn btn-small btn-primary" id="research-btn" type="button">重新搜索</button>
+        </div>
+        <dl class="search-summary-list" id="search-summary-list"></dl>
+        <p class="search-summary-pending" id="search-summary-pending" role="status" hidden></p>
+      </div>
+      <p class="search-running-hint" id="search-running-hint" role="status" hidden></p>
+
+      <form id="search-form" novalidate autocomplete="off">
+        <div class="search-nl" aria-labelledby="nl-title">
+          <div class="search-nl-head">
+            <label id="nl-title" for="f-nl">懒得逐项填？直接说你想找什么</label>
+            <span class="hint">AI 只把这句需求变成下面的条件，不会自己开始搜索</span>
+          </div>
+          <div class="search-nl-row">
+            <textarea id="f-nl" name="nl_request" rows="2" maxlength="1200"
+              placeholder="如：上海浦东或徐汇，抖音运营、直播运营，月薪 15K 以上，3 年以上经验，大专以上，不要销售岗，最好双休"></textarea>
+            <button class="btn btn-primary" type="button" id="nl-parse-btn">让 AI 识别条件</button>
+          </div>
+          <p class="field-hint">识别后会回填下面的表单，你核对后再保存或开始找岗位；每次只发给已配置的 AI 接口，不会自动搜。</p>
+          <p class="search-msg search-msg--error" id="nl-error" role="alert" hidden></p>
+          <p class="search-msg search-msg--ok" id="nl-note" role="status" hidden></p>
+        </div>
+
+        <div class="search-form-group" role="group" aria-labelledby="search-group-what">
+          <h3 class="search-form-legend" id="search-group-what"><span class="step">01</span>搜什么、在哪搜</h3>
+          <div class="search-grid">
+            <div class="field span-2">
+              <label for="f-queries">搜索词</label>
+              <textarea id="f-queries" name="search_queries" rows="2" placeholder="一行一个，最多 3 个，如：&#10;抖音运营&#10;直播运营" spellcheck="false"></textarea>
+              <p class="field-hint">一行一个，最多 3 个，如：抖音运营 / 直播运营</p>
+            </div>
+            <div class="field">
+              <label for="f-city">城市</label>
+              <input id="f-city" name="city_include" type="text" placeholder="如：上海" spellcheck="false">
+              <p class="field-hint">逗号分隔，留空 = 不限</p>
+            </div>
+            <div class="field">
+              <label for="f-district-in">区县 / 商圈（包含）</label>
+              <input id="f-district-in" name="district_include" type="text" placeholder="如：浦东新区,张江" spellcheck="false">
+            </div>
+            <div class="field">
+              <label for="f-district-out">区县 / 商圈（排除）</label>
+              <input id="f-district-out" name="district_exclude" type="text" placeholder="如：嘉定,松江" spellcheck="false">
+            </div>
+            <div class="field">
+              <label for="f-pages">每轮抓几页</label>
+              <input id="f-pages" name="search_pages" type="number" min="1" max="20" step="1" value="3" inputmode="numeric">
+              <p class="field-hint">1–20 页，默认 3；每页约 30 条（BOSS 列表一次最多给 30 条）</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="search-form-group" role="group" aria-labelledby="search-group-gate">
+          <h3 class="search-form-legend" id="search-group-gate"><span class="step">02</span>门槛：不合适的先筛掉</h3>
+          <div class="search-grid">
+            <div class="field">
+              <label for="f-salary">月薪下限（K）</label>
+              <input id="f-salary" name="salary_floor_k" type="number" min="0" step="1" placeholder="如：15" inputmode="decimal">
+              <p class="field-hint">填 0 或留空 = 不限</p>
+            </div>
+            <div class="field">
+              <label for="f-experience">经验</label>
+              <input id="f-experience" name="experience_include" type="text" placeholder="如：3-5年,5-10年 或 不限" spellcheck="false">
+              <p class="field-hint">逗号分隔，可写「不限」</p>
+            </div>
+            <div class="field">
+              <label for="f-degree">学历</label>
+              <input id="f-degree" name="degree_include" type="text" placeholder="如：大专,本科,学历不限" spellcheck="false">
+              <p class="field-hint">逗号分隔，可写「学历不限」</p>
+            </div>
+            <div class="field">
+              <label for="f-industry">行业（包含）</label>
+              <input id="f-industry" name="industry_include" type="text" placeholder="如：电子商务,生活服务" spellcheck="false">
+              <p class="field-hint">逗号分隔，留空 = 不限</p>
+            </div>
+            <div class="field">
+              <label for="f-scale">公司规模（包含）</label>
+              <input id="f-scale" name="scale_include" type="text" placeholder="如：100-499人,500-999人" spellcheck="false">
+              <p class="field-hint">逗号分隔，留空 = 不限</p>
+            </div>
+            <div class="field">
+              <label for="f-stage">融资阶段（包含）</label>
+              <input id="f-stage" name="stage_include" type="text" placeholder="如：A轮,B轮,已上市" spellcheck="false">
+              <p class="field-hint">逗号分隔，留空 = 不限</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="search-form-group" role="group" aria-labelledby="search-group-welfare">
+          <h3 class="search-form-legend" id="search-group-welfare"><span class="step">03</span>福利</h3>
+          <div class="search-grid">
+            <div class="field">
+              <label for="f-welfare-in">福利包含</label>
+              <input id="f-welfare-in" name="welfare_include" type="text" placeholder="如：双休,五险一金" spellcheck="false">
+            </div>
+            <div class="field">
+              <label for="f-welfare-out">福利排除</label>
+              <input id="f-welfare-out" name="welfare_exclude" type="text" placeholder="如：单休,夜班" spellcheck="false">
+            </div>
+            <p class="field-hint search-grid-span">福利以列表上的文字为准；是否双休等只在岗位福利文字里出现时才能判断。</p>
+          </div>
+        </div>
+
+        <div class="search-form-group" role="group" aria-labelledby="search-group-exclude">
+          <h3 class="search-form-legend" id="search-group-exclude"><span class="step">04</span>排除项</h3>
+          <div class="search-grid">
+            <div class="field">
+              <label for="f-exclude-title">排除岗位词</label>
+              <textarea id="f-exclude-title" name="exclude_title_keywords" rows="2" placeholder="如：销售,电销" spellcheck="false"></textarea>
+              <p class="field-hint">岗位标题里出现就淘汰</p>
+            </div>
+            <div class="field">
+              <label for="f-company-blacklist">公司黑名单</label>
+              <textarea id="f-company-blacklist" name="company_blacklist" rows="2" placeholder="如：某某公司" spellcheck="false"></textarea>
+              <p class="field-hint">公司名里出现就淘汰</p>
+            </div>
+            <div class="field">
+              <label for="f-exclude-keywords">排除关键词</label>
+              <textarea id="f-exclude-keywords" name="exclude_keywords" rows="2" placeholder="如：外包,只做本地生活" spellcheck="false"></textarea>
+              <p class="field-hint">列表文字里出现就淘汰</p>
+            </div>
+            <p class="field-hint search-grid-span">都可逗号或换行分隔；留空 = 不排除。</p>
+          </div>
+        </div>
+
+        <div class="search-form-group" role="group" aria-labelledby="search-group-misc">
+          <h3 class="search-form-legend" id="search-group-misc"><span class="step">05</span>其他</h3>
+          <label class="checkline search-skip" for="f-skip-seen">
+            <input id="f-skip-seen" name="skip_seen" type="checkbox" checked>
+            <span>跳过岗位库里已有的同公司同岗位</span>
+          </label>
+          <p class="field-hint">默认勾选，避免重复看同一个岗位。</p>
+        </div>
+
+        <div class="search-form-actions">
+          <p class="search-actions-note">只读搜索列表 · 不点开职位 · 不沟通 · 不投递</p>
+          <button class="btn" type="button" id="save-prefs-btn">保存条件</button>
+          <button class="btn btn-primary" type="submit" id="start-search-btn">开始找岗位</button>
+        </div>
+
+        <p class="search-progress" id="search-progress" role="status" hidden>正在读取 BOSS 搜索结果…… 同步执行可能需要 10–50 秒，请留在此页。</p>
+        <p class="search-msg search-msg--error" id="form-error" role="alert" hidden></p>
+        <p class="search-msg search-msg--ok" id="form-note" role="status" hidden></p>
+      </form>
+    </section>
+
+    <section class="card search-result-card" id="result-section" aria-labelledby="result-title">
+      <div class="card-head">
+        <h2 id="result-title">本轮结果</h2>
+        <span class="hint" id="result-meta">还没有运行记录</span>
+      </div>
+
+      <div class="search-run-top">
+        <div class="search-counts" id="result-counts" aria-label="本轮计数">
+          <span class="search-count">抓取 <b id="count-fetched">0</b> 条</span>
+          <span class="search-count is-matched">命中 <b id="count-matched">0</b> 条</span>
+          <span class="search-count is-rejected">未通过 <b id="count-rejected">0</b> 条</span>
+          <span class="search-count is-manual" id="manual-count-wrap" hidden>不合适 <b id="count-manual">0</b> 条</span>
+        </div>
+        <span class="pill" id="run-status-pill" data-status="idle">尚未运行</span>
+      </div>
+
+      <p class="search-run-phase" id="run-phase" hidden></p>
+      <p class="search-msg search-msg--error" id="run-error" role="alert" hidden></p>
+      <p class="search-run-queries hint" id="run-queries" hidden></p>
+
+      <div class="search-tools" id="result-tools" hidden>
+        <div class="search-filter-group" role="group" aria-label="筛选结果">
+          <button type="button" class="search-filter-btn" id="filter-matched-btn" data-filter="matched" aria-pressed="true">只看命中</button>
+          <button type="button" class="search-filter-btn" id="filter-all-btn" data-filter="all" aria-pressed="false">全部抓取</button>
+        </div>
+        <div class="search-select-tools">
+          <button type="button" class="linklike" id="select-all-btn" title="只选择本轮命中的岗位；未通过岗位请到「全部抓取」逐条勾选">全选命中</button>
+          <button type="button" class="linklike" id="clear-selection-btn">取消全选</button>
+          <span class="hint" id="selected-count" aria-live="polite">已选 0 条</span>
+        </div>
+      </div>
+
+      <div class="search-batch" id="result-batch" hidden>
+        <button type="button" class="btn" id="import-btn">导入所选到岗位库</button>
+        <button type="button" class="btn btn-primary" id="screen-btn">交给 AI 初筛</button>
+        <span class="hint">未通过岗位也能在「全部抓取」里手动勾选；导入后去岗位详情做完整 JD 评估更准。</span>
+      </div>
+
+      <p class="search-msg search-msg--ok" id="import-success" role="status" hidden>
+        <span id="import-success-text"></span>
+        <a href="/">去全部岗位 →</a>
+      </p>
+      <p class="search-msg search-msg--ok" id="screen-success" role="status" hidden>
+        <span id="screen-success-text"></span>
+        <a href="#inline-screen">看下面的 AI 初筛结果 ↓</a>
+      </p>
+      <p class="search-msg search-msg--error" id="result-error" role="alert" hidden></p>
+      <div class="search-poll-notice" id="poll-notice" role="status" hidden>
+        <span id="poll-notice-text"></span>
+        <button class="btn btn-small" id="poll-retry-btn" type="button">重试读取</button>
+      </div>
+
+      <div class="search-items" id="result-items"></div>
+
+      <div class="search-empty" id="result-empty">
+        <h3 id="result-empty-title">还没有找岗位记录</h3>
+        <p id="result-empty-text">填好上面的条件，点「开始找岗位」。只会读取 BOSS 搜索列表，不会点开职位或投递。</p>
+      </div>
+
+      <details class="search-rejected" id="rejected-details" hidden>
+        <summary>查看未通过原因 <span class="hint" id="rejected-summary"></span></summary>
+        <div class="search-items" id="rejected-items"></div>
+      </details>
+
+      <details class="search-rejected search-exclusions" id="exclusion-section" hidden>
+        <summary>不合适记录 <span class="hint" id="exclusion-count"></span></summary>
+        <p class="hint search-exclusion-note">这些岗位以后找岗位时会被自动跳过（同 URL，或同公司 + 同岗位名）。撤销后会恢复显示。</p>
+        <div id="exclusion-list"></div>
+      </details>
+    </section>
+
+    <section class="card search-inline-screen" id="inline-screen" aria-labelledby="inline-screen-title" hidden>
+      <div class="card-head">
+        <div>
+          <div class="kicker">第 2 步 · AI 初筛</div>
+          <h2 id="inline-screen-title">这批命中岗位的初筛结果</h2>
+        </div>
+        <span class="pill" id="inline-screen-status" data-status="running">进行中</span>
+      </div>
+      <div id="inline-screen-body">
+        <p class="hint" id="inline-screen-meta"></p>
+        <div class="screen-counts" id="inline-screen-counts" aria-label="AI 初筛计数"></div>
+        <p class="search-msg search-msg--error" id="inline-screen-error" role="alert" hidden></p>
+        <div class="screen-results" id="inline-screen-items"></div>
+        <p class="hint search-inline-note">
+          初筛只看列表卡片，不是完整 JD 评估。要整页自动加载或「补全 JD 并复评」，去
+          <a href="/screening">完整 AI 初筛页</a>。
+        </p>
+      </div>
+      <div class="search-poll-notice" id="inline-screen-notice" role="status" hidden>
+        <span id="inline-screen-notice-text"></span>
+        <button class="btn btn-small" id="inline-screen-retry-btn" type="button">重试读取</button>
+      </div>
+    </section>
+
+    <section class="card search-history" id="history-section" aria-labelledby="history-title" hidden>
+      <div class="card-head">
+        <h2 id="history-title">最近几轮</h2>
+        <span class="hint">保存在本机，点一行可回看</span>
+      </div>
+      <div class="search-run-list" id="run-history"></div>
+    </section>
+
+    <section class="card search-safety" aria-labelledby="safety-title">
+      <div class="card-head"><h2 id="safety-title">怎么用这批结果</h2></div>
+      <ul class="safety-list">
+        <li><b>只读列表</b>：通过你已登录 BOSS 的受控 Chrome 读取搜索结果列表 API，只拿列表上能看到的信息，不点开职位。</li>
+        <li><b>先在站内速览</b>：点岗位标题会在工作台里展开已抓取的信息，不自动跳到 BOSS；要查看完整 JD 或投递时，再手动点「去原平台看完整 JD」，平台可能要求登录。</li>
+        <li><b>只是初筛</b>：自动筛选按你填的条件排除，未通过原因会写清楚；命中也只是候选，不是完整 JD 评估，导入岗位库做完整评估才算数。</li>
+        <li><b>不点沟通、不投递</b>：工作台不会点「立即沟通」、不会自动投递，也不会发消息；要不要联系永远由你自己决定。</li>
+        <li><b>福利不一定写全</b>：是否双休等只在岗位福利文字里出现时才能判断；没写不等于没有。</li>
+      </ul>
+    </section>
+  </main>
+
+  <dialog id="exclude-dialog" aria-labelledby="exclude-dialog-title">
+    <form id="exclude-form">
+      <div class="dialog-head">
+        <div>
+          <h2 id="exclude-dialog-title">标为不合适</h2>
+          <p id="exclude-target"></p>
+        </div>
+        <button type="button" class="icon-btn" id="exclude-close" aria-label="关闭">×</button>
+      </div>
+      <div class="search-exclude-body">
+        <p class="dialog-body-hint">写个原因，工作台会记下来；本轮的这条岗位会立刻隐藏，以后找岗位也会自动跳过它。</p>
+        <div class="search-exclude-presets" id="exclude-presets" role="group" aria-label="常见原因">
+          <button type="button" class="search-exclude-preset" data-exclude-reason="薪资不符">薪资不符</button>
+          <button type="button" class="search-exclude-preset" data-exclude-reason="经验或职级不符">经验或职级不符</button>
+          <button type="button" class="search-exclude-preset" data-exclude-reason="学历不符">学历不符</button>
+          <button type="button" class="search-exclude-preset" data-exclude-reason="行业或业务不符">行业或业务不符</button>
+          <button type="button" class="search-exclude-preset" data-exclude-reason="通勤太远">通勤太远</button>
+          <button type="button" class="search-exclude-preset" data-exclude-reason="外包或派遣">外包或派遣</button>
+          <button type="button" class="search-exclude-preset" data-exclude-reason="不想考虑这家公司">不想考虑这家公司</button>
+        </div>
+        <label class="search-exclude-label" for="exclude-reason">不合适的原因（必填，1–240 字）</label>
+        <textarea id="exclude-reason" rows="3" maxlength="240" placeholder="比如：薪资低于我的底线 / 这份工作更像外包 / 需要带 20 人但我不想做管理…"></textarea>
+      </div>
+      <div class="dialog-error" id="exclude-error" role="alert"></div>
+      <div class="dialog-foot">
+        <button type="button" class="btn" id="exclude-cancel">取消</button>
+        <button type="submit" class="btn btn-primary" id="exclude-submit">记录不合适，以后不再出现</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="job-preview-dialog" class="job-preview-dialog" aria-labelledby="job-preview-title">
+    <div class="dialog-head job-preview-head">
+      <div class="job-preview-headtext">
+        <span class="job-preview-kicker">岗位速览 · 列表已抓取信息</span>
+        <h2 id="job-preview-title">岗位速览</h2>
+        <p id="job-preview-sub"></p>
+      </div>
+      <button type="button" class="icon-btn" id="job-preview-close" aria-label="关闭岗位速览">×</button>
+    </div>
+    <div class="job-preview-body" id="job-preview-body"></div>
+    <div class="job-preview-foot">
+      <p class="job-preview-note">这里只展示列表已抓取的信息，不代替完整 JD。点「去原平台看完整 JD」才会打开外部页面，平台详情页可能要求登录；工作台不会自动打开或投递。</p>
+      <div class="job-preview-actions">
+        <button type="button" class="btn" id="job-preview-copy">复制原链接</button>
+        <a class="btn" id="job-preview-job" href="#" hidden>岗位详情 →</a>
+        <a class="btn job-preview-external" id="job-preview-external" target="_blank" rel="noopener noreferrer" hidden>去原平台看完整 JD ↗</a>
+        <button type="button" class="btn btn-primary" id="job-preview-done">关闭</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <nav class="ybotnav" aria-label="移动端主导航">
+    <a class="ybot-link is-on" href="/search" aria-current="page"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span><span>找工作</span></a>
+    <a class="ybot-link" href="/"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2.4"/><path d="M9 7.5V5.8A1.8 1.8 0 0 1 10.8 4h2.4A1.8 1.8 0 0 1 15 5.8v1.7M3.5 12.4h17M10.5 12.4v2h3v-2"/></svg></span><span>岗位管理</span></a>
+    <a class="ybot-link" href="/resumes"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.3 3.8h7.2l4.2 4.2v12.2H6.3z"/><path d="M13.3 3.9v4.3h4.3M9.3 12h5.4M9.3 15.4h5.4M9.3 18.2h3.2"/></svg></span><span>简历</span></a>
+    <a class="ybot-link" href="/tracker"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.8" y="5.3" width="16.4" height="14.9" rx="2.4"/><path d="M7.7 3.5v4M16.3 3.5v4M3.9 10h16.2M8.2 14.1l2.1 2.1 4.6-4.4"/></svg></span><span>求职跟进</span></a>
+    <button class="ybot-link ybot-jump" type="button" data-ux-palette aria-label="快速跳转" title="快速跳转"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span><span>跳转</span></button>
+  </nav>
+
+  <script src="/static/search.js"></script>
+  <script src="/static/ux.js"></script>
+</body>
+</html>

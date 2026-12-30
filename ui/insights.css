@@ -1,0 +1,113 @@
+/* 面试准备 + 投递漏斗 */
+
+/* ---------- 面试准备：故事库 ---------- */
+.interview-wrap { max-width: 1080px; }
+.interview-wrap .hero, .funnel-wrap .hero { padding: 44px 0 24px; }
+.story-list { display: grid; gap: 14px; margin-top: 14px; }
+.story-card {
+  border: 1px solid var(--line); border-radius: 14px; padding: 17px 19px;
+  background: rgba(255, 253, 249, .72);
+}
+.story-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.story-top h3 { margin: 0; font-size: 16px; line-height: 1.45; letter-spacing: -.005em; }
+.story-actions { display: flex; gap: 6px; flex: 0 0 auto; }
+.copy-btn.danger:hover { border-color: var(--red); color: var(--red); }
+.story-tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+.story-star {
+  display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 8px 12px;
+  margin: 14px 0 0; padding-top: 1px;
+}
+.story-star dt {
+  color: var(--accent); font-family: var(--font-serif); font-size: 12px; font-weight: 700;
+  letter-spacing: .01em; padding-top: 1px;
+}
+.story-star dd {
+  margin: 0; color: var(--ink-2); font-size: 13px; line-height: 1.75;
+  white-space: pre-wrap; overflow-wrap: anywhere;
+}
+
+/* ---------- 面试准备：按岗位 ---------- */
+.interview-job-list { display: grid; gap: 8px; margin-top: 12px; }
+.interview-job-row {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 13px 16px; border: 1px solid var(--line); border-radius: 12px;
+  background: rgba(255, 253, 249, .55); text-decoration: none; color: inherit;
+}
+.interview-job-row:hover { border-color: var(--accent); background: var(--card); }
+.interview-job-main { display: flex; flex-direction: column; min-width: 0; gap: 2px; }
+.interview-job-main b { font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; }
+.interview-job-main span { color: var(--muted); font-size: 12px; }
+.interview-job-side { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: flex-end; flex: 0 0 auto; }
+.story-score { color: var(--muted); font-size: 12px; white-space: nowrap; }
+.story-ready {
+  color: var(--accent-ink); background: var(--accent-soft); border-radius: 99px;
+  padding: 2px 8px; font-size: 11.5px; white-space: nowrap;
+}
+.story-todo { color: var(--muted); font-size: 11.5px; white-space: nowrap; }
+.interview-arrow { color: var(--accent); font-size: 16px; }
+
+/* ---------- 投递漏斗 ---------- */
+.funnel-wrap { max-width: 1080px; }
+.funnel-steps {
+  display: flex; align-items: stretch; gap: 8px; overflow-x: auto;
+  padding: 6px 2px 12px; scrollbar-width: thin;
+}
+.funnel-step {
+  flex: 1 0 108px; min-width: 108px; padding: 14px 12px;
+  border: 1px solid var(--line); border-radius: 14px; background: rgba(255, 253, 249, .72);
+}
+.funnel-step:last-child { border-color: #cfe7dc; background: rgba(227, 241, 234, .55); }
+.funnel-step-label { font-size: 11.5px; color: var(--muted); white-space: nowrap; }
+.funnel-step-count {
+  font-family: var(--font-serif); font-size: 32px; line-height: 1.15;
+  margin: 6px 0 2px; color: var(--ink); font-variant-numeric: tabular-nums;
+}
+.funnel-step-key {
+  font-family: var(--font-mono); font-size: 10px; letter-spacing: .03em; color: #a7a294;
+}
+.funnel-link {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 2px; min-width: 46px; flex: 0 0 auto; color: var(--accent);
+}
+.funnel-link-rate { font-size: 11px; font-weight: 700; white-space: nowrap; }
+.funnel-link-arrow { font-size: 18px; line-height: 1; }
+.funnel-divider { height: 1px; background: var(--line-2); margin: 6px 0 18px; }
+.funnel-metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.funnel-metric { border: 1px solid var(--line); border-radius: 13px; padding: 14px 16px; background: var(--paper); }
+.funnel-metric-label { font-size: 11.5px; color: var(--muted); letter-spacing: .03em; }
+.funnel-metric-value {
+  font-family: var(--font-serif); font-size: 28px; line-height: 1.25;
+  color: var(--accent-ink); font-variant-numeric: tabular-nums;
+}
+.funnel-metric-hint { font-size: 11px; color: #666156; }
+.funnel-formula, .funnel-footnote { font-size: 12px; color: var(--muted); line-height: 1.75; }
+.funnel-formula { margin: 16px 0 0; padding-top: 13px; border-top: 1px solid var(--line-2); }
+.funnel-footnote { margin: 14px 2px 0; }
+.funnel-footnote code { font-family: var(--font-mono); font-size: 11px; color: var(--accent-ink); }
+
+/* ---------- 数据表 ---------- */
+.insight-table-wrap { overflow-x: auto; margin-top: 4px; }
+.insight-table { width: 100%; border-collapse: collapse; font-size: 12.5px; min-width: 720px; }
+.insight-table thead th {
+  font-size: 11px; color: var(--muted); font-weight: 600; text-align: left;
+  padding: 9px 10px; border-bottom: 1px solid var(--line); white-space: nowrap;
+}
+.insight-table th.num, .insight-table td.num { text-align: right; font-variant-numeric: tabular-nums; }
+.insight-table td { padding: 11px 10px; border-bottom: 1px solid var(--line-2); color: var(--ink-2); vertical-align: top; }
+.insight-table td.name { font-weight: 600; color: var(--ink); }
+.insight-table tbody tr:last-child td { border-bottom: 0; }
+.insight-table tbody tr:hover td { background: rgba(233, 241, 234, .42); }
+
+@media (max-width: 820px) {
+  .funnel-metrics { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 720px) {
+  .interview-wrap .hero, .funnel-wrap .hero { padding-top: 32px; }
+  .story-top { flex-direction: column; }
+  .story-actions { align-self: flex-end; }
+  .interview-job-row { flex-direction: column; align-items: flex-start; gap: 9px; }
+  .interview-job-side { justify-content: flex-start; }
+  .funnel-step { flex-basis: 96px; min-width: 96px; }
+  .funnel-metric { padding: 12px; }
+  .funnel-metric-value { font-size: 24px; }
+}

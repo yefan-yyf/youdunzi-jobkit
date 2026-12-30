@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>在线简历底稿库 · 油墩子求职工作台</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/ai.css">
+  <link rel="stylesheet" href="/static/resume.css">
+  <link rel="stylesheet" href="/static/ux.css">
+  <link rel="stylesheet" href="/static/shell.css">
+  <link rel="stylesheet" href="/static/almanac.css">
+  <script src="/static/almanac.js" defer></script>
+</head>
+<body class="y-app">
+<div class="app-shell">
+  <aside class="yside" aria-label="工作区导航">
+    <a class="yside-brand" href="/">
+      <img class="yside-logo" src="/static/youdunzi-cat.jpg" width="512" height="512" alt="油墩子的猫">
+      <span class="yside-brandtext"><strong>油墩子</strong><span>求职工作台</span><small>本地版 · 不自动投递</small></span>
+    </a>
+    <div class="yside-label"><span>工作区</span><small>WORKSPACE</small></div>
+    <nav class="yside-nav" aria-label="主导航">
+        <a class="yside-link" href="/search">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span>
+          <span class="yside-txt"><strong>找工作</strong><small>搜岗位 · AI 初筛 · 多平台</small></span>
+        </a>
+        <a class="yside-link" href="/">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2.4"/><path d="M9 7.5V5.8A1.8 1.8 0 0 1 10.8 4h2.4A1.8 1.8 0 0 1 15 5.8v1.7M3.5 12.4h17M10.5 12.4v2h3v-2"/></svg></span>
+          <span class="yside-txt"><strong>岗位管理</strong><small>岗位库 · 证据 · 回收站</small></span>
+        </a>
+        <a class="yside-link is-on" href="/resumes" aria-current="page">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.3 3.8h7.2l4.2 4.2v12.2H6.3z"/><path d="M13.3 3.9v4.3h4.3M9.3 12h5.4M9.3 15.4h5.4M9.3 18.2h3.2"/></svg></span>
+          <span class="yside-txt"><strong>简历</strong><small>底稿库 · 定制工坊 · 事实账本</small></span>
+        </a>
+        <a class="yside-link" href="/tracker">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.8" y="5.3" width="16.4" height="14.9" rx="2.4"/><path d="M7.7 3.5v4M16.3 3.5v4M3.9 10h16.2M8.2 14.1l2.1 2.1 4.6-4.4"/></svg></span>
+          <span class="yside-txt"><strong>求职跟进</strong><small>跟进 · 面试 · 漏斗</small></span>
+        </a>
+    </nav>
+    <div class="almanac-mount almanac-mount--side" data-almanac-slot="side"></div>
+    <div class="yside-spacer"></div>
+    <button class="yside-kbtn" type="button" data-ux-palette>快速跳转 <kbd>⌘K</kbd></button>
+    <div class="yside-foot"><strong>本地模式 · 不自动投递</strong><small>资料保存在这台电脑</small></div>
+  </aside>
+  <div class="main-col">
+    <header class="topbar">
+    <div class="topbar-inner">
+      <a class="tb-brand" href="/" aria-label="油墩子求职工作台 首页">
+        <img class="tb-brand-mark" src="/static/youdunzi-cat.jpg" width="512" height="512" alt="" aria-hidden="true">
+        <span class="tb-brand-text">油墩子求职工作台</span>
+      </a>
+      <div class="tb-context"><span class="tb-section">简历</span><span class="tb-slash" aria-hidden="true">/</span><span class="tb-page">底稿库</span></div>
+      <nav class="top-actions" aria-label="快捷操作">
+        
+        <button class="tb-kbtn" type="button" data-ux-palette aria-label="快速跳转" title="快速跳转（⌘K）"><span class="tb-kbtn-ico" aria-hidden="true">⌕</span><span class="tb-kbtn-txt">快速跳转</span><kbd>⌘K</kbd></button>
+        <details class="tb-settings">
+            <summary class="tb-setbtn" aria-label="设置与工具菜单">设置与工具<span class="tb-caret" aria-hidden="true">▾</span></summary>
+            <div class="tb-menu">
+              <div class="tb-menu-title">设置与工具</div>
+              <a href="/ai"><strong>AI 设置</strong><small>模型、接口与调用日志</small></a>
+              <a href="/browser"><strong>平台登录</strong><small>受控 Chrome 登录与只读采集</small></a>
+              <a href="/tools"><strong>数据与工具</strong><small>备份恢复、MCP、Chrome 扩展</small></a>
+              <a href="/onboarding"><strong>新手指引</strong><small>六步上手进度</small></a>
+              <div class="tb-menu-foot">本地模式 · 不自动投递</div>
+            </div>
+          </details>
+      </nav>
+    </div>
+  </header>
+    <div class="ysubbar" aria-label="本组导航">
+    <div class="ysubbar-inner">
+      <nav class="ysubnav" aria-label="本组页面">
+        <a class="ysub-link is-on" href="/resumes" aria-current="page">底稿库</a>
+        <a class="ysub-link" href="/review">定制工坊</a>
+        <a class="ysub-link" href="/facts">事实账本</a>
+      </nav>
+    </div>
+  </div>
+    <main class="wrap resume-wrap">
+    <div class="almanac-mount almanac-mount--inline" data-almanac-slot="inline"></div>
+    <section class="hero resume-hero">
+      <div class="kicker">简历 · 底稿库 · 本地保存</div>
+      <h1>在线简历底稿库</h1>
+      <p class="hero-sub">
+        底稿库保存所有岗位共用的在线简历：上传后 AI 可拆成结构化模块，你逐条核对后再设为「当前底稿」。
+        按岗位定制时，先到岗位详情点「AI 定制简历」生成，再到定制简历工坊审阅、排版和导出。
+      </p>
+    </section>
+
+    <section class="resume-bridge" aria-labelledby="resume-bridge-title">
+      <div>
+        <p class="eyebrow">底稿库 → 岗位详情 → 定制工坊</p>
+        <h2 id="resume-bridge-title">先到岗位详情生成，再到工坊审阅</h2>
+        <p>底稿库管理所有岗位共用的底稿。设为「当前底稿」后，到岗位详情点「AI 定制简历」生成该岗位的定制稿；再到定制简历工坊审阅、排版和导出 PDF。工坊不调用 AI，也不会改动在线底稿。</p>
+      </div>
+      <div class="resume-bridge-actions">
+        <a class="btn" href="/">去岗位库选岗位 →</a>
+        <a class="btn btn-primary" href="/review">进入定制简历工坊 →</a>
+      </div>
+    </section>
+
+    <div class="resume-page-msg" id="page-msg" role="status" aria-live="polite" hidden></div>
+
+    <section class="card" aria-labelledby="import-title">
+      <div class="card-head">
+        <h2 id="import-title">导入一份新简历</h2>
+        <span class="pill ai-pill" id="ai-state">正在读取设置…</span>
+      </div>
+      <p class="note">
+        支持 <code>.docx</code>、<code>.pdf</code>（可复制文字）、<code>.md</code>、<code>.txt</code>，最大 20MB。
+        每次上传都会新增一份，不会覆盖旧简历；原始文件保存在本机 <code>profile/resume_library/</code>，<b>默认不发送给 AI</b>。
+        只有你勾选下方「上传后同时用 AI 拆分原文」并点「上传简历」，本次提取文本（含文件名）才会发送给「AI 设置」里配置的模型接口，可能包含姓名、电话等敏感信息，请先确认；不会自动上传到别处。
+      </p>
+      <form id="import-form" novalidate>
+        <div class="resume-import-row">
+          <div class="field">
+            <label for="file-input">选择简历文件</label>
+            <input id="file-input" type="file" accept=".docx,.pdf,.md,.markdown,.txt">
+          </div>
+          <div class="field">
+            <label for="name-input">简历名称 <span class="opt">可选</span></label>
+            <input id="name-input" type="text" maxlength="80" placeholder="例如：运营主管版 / 千川投手版" autocomplete="off">
+          </div>
+          <div class="resume-import-submit">
+            <button class="btn btn-primary" id="import-btn" type="submit">上传简历</button>
+          </div>
+        </div>
+        <label class="rs-import-ai-opt" for="import-ai-opt">
+          <input id="import-ai-opt" type="checkbox" autocomplete="off">
+          <span><b>上传后同时用 AI 拆分原文</b>（可选，默认不勾；本次提取文本会发送给已配置的 AI 接口）</span>
+        </label>
+        <p class="field-hint" id="import-hint"></p>
+        <div class="ai-result" id="import-result" role="status" aria-live="polite" hidden></div>
+      </form>
+    </section>
+
+    <section class="card" aria-labelledby="list-title">
+      <div class="card-head">
+        <h2 id="list-title">我的在线简历</h2>
+        <span class="pill ai-pill" id="count-pill">读取中…</span>
+      </div>
+      <p class="rs-photo-note" id="resume-photo-note">
+        每份底稿可各存一张照片：支持 <b>JPEG / PNG / WebP，最大 5MB</b>。
+        照片只保存在这台电脑本机，<b>不会发给 AI</b>；在定制工坊里可以单独选择是否把照片排进简历或导出 PDF。
+        上传、更换或移除照片都不会改动简历里的文字。
+      </p>
+      <div class="resume-list" id="resume-list">
+        <div class="placeholder">正在读取简历库…</div>
+      </div>
+    </section>
+
+    <section class="card" id="editor-card" aria-labelledby="editor-title" hidden>
+      <div class="card-head">
+        <h2 id="editor-title">在线简历</h2>
+        <span class="pill ai-pill" id="editor-state"></span>
+      </div>
+      <p class="note">
+        在线简历按模块保存：基本信息、求职期望、工作经历、项目经历、教育经历、证书与奖项、专业技能、核心优势。
+        每条工作 / 项目经历都可以单独增加、删除或修改，像 BOSS 的在线简历一样编辑。拖动条目左侧的 ⋮⋮ 把手可调整同一模块内的顺序
+        （聚焦把手后也可按 ↑ / ↓ 键，或用「上移 / 下移」按钮）；保存后 Markdown 与预览顺序才会更新。AI 拆分可能遗漏或写错，
+        先核对数字、时间线和职责再保存；保存时会自动生成给 AI 阅读的 Markdown，并同步到 <code>profile/主简历.md</code>。
+      </p>
+      <div class="rs-photo-panel" id="editor-photo" role="group" aria-label="简历照片"></div>
+      <div class="field">
+        <label for="edit-name">简历名称</label>
+        <input id="edit-name" type="text" maxlength="80" autocomplete="off">
+      </div>
+      <p class="field-hint" id="edit-meta"></p>
+      <div class="ai-result" id="edit-result" role="status" aria-live="polite" hidden></div>
+      <div id="module-forms" class="rs-modules"></div>
+      <div class="resume-actions">
+        <button class="btn btn-primary" id="save-btn" type="button">保存修改</button>
+        <button class="btn" id="activate-btn" type="button">设为当前在线简历</button>
+        <button class="btn" id="reparse-btn" type="button">AI 重新拆分原文</button>
+        <button class="btn btn-danger" id="delete-btn" type="button">删除这份</button>
+      </div>
+      <details class="raw-resume">
+        <summary>查看给 AI 阅读的 Markdown（由上面的模块自动生成，请点「保存修改」更新）</summary>
+        <pre id="edit-preview"></pre>
+      </details>
+      <details class="raw-resume">
+        <summary>查看原始提取文字（只读）</summary>
+        <pre id="raw-text"></pre>
+      </details>
+    </section>
+
+    <section class="card subtle resume-help" aria-labelledby="help-title">
+      <div class="card-head"><h2 id="help-title">在线简历怎么用</h2></div>
+      <ol>
+        <li><b>上传</b>：一次一份。默认只在本机保存原文，不发送给 AI。如已配置 AI，可先勾选「上传后同时用 AI 拆分原文」再点「上传简历」（本次提取文本会发送给已配置的模型接口）；不勾选时可稍后手动编辑，或点「AI 重新拆分原文」。</li>
+        <li><b>微调</b>：检查 AI 拆出的各个模块，逐条改好公司、起止时间、职责、业绩，保存。不满意可点「AI 重新拆分原文」重来。</li>
+        <li><b>设当前</b>：一个岗位用哪份底稿由你决定。岗位详情页的「AI 定制简历」只读取当前这一份，不会混用其他简历。</li>
+        <li><b>照片</b>：每份底稿可各存一张（JPEG / PNG / WebP，最大 5MB），只保存在本机，不会发给 AI。在定制工坊里可单独开关是否把照片排进简历和 PDF；移除照片只删照片，不改文字，需要时重新上传即可。</li>
+      </ol>
+      <p class="note">快捷指令：<code>python3 jobkit.py import-resume &lt;文件&gt;</code> 也能新增一份。旧版的单份 <code>profile/主简历.md</code> 如果没有占位标记，会自动迁移成第一份在线简历。</p>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <nav class="ybotnav" aria-label="移动端主导航">
+    <a class="ybot-link" href="/search"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span><span>找工作</span></a>
+    <a class="ybot-link" href="/"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2.4"/><path d="M9 7.5V5.8A1.8 1.8 0 0 1 10.8 4h2.4A1.8 1.8 0 0 1 15 5.8v1.7M3.5 12.4h17M10.5 12.4v2h3v-2"/></svg></span><span>岗位管理</span></a>
+    <a class="ybot-link is-on" href="/resumes" aria-current="page"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.3 3.8h7.2l4.2 4.2v12.2H6.3z"/><path d="M13.3 3.9v4.3h4.3M9.3 12h5.4M9.3 15.4h5.4M9.3 18.2h3.2"/></svg></span><span>简历</span></a>
+    <a class="ybot-link" href="/tracker"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.8" y="5.3" width="16.4" height="14.9" rx="2.4"/><path d="M7.7 3.5v4M16.3 3.5v4M3.9 10h16.2M8.2 14.1l2.1 2.1 4.6-4.4"/></svg></span><span>求职跟进</span></a>
+    <button class="ybot-link ybot-jump" type="button" data-ux-palette aria-label="快速跳转" title="快速跳转"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span><span>跳转</span></button>
+  </nav>
+
+  <script src="/static/resume.js"></script>
+  <script src="/static/ux.js"></script>
+</body>
+</html>

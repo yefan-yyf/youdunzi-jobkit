@@ -1,0 +1,17 @@
+{
+  "pr_0154e6f0": {
+    "id": "pr_0154e6f0",
+    "label": "油墩子（虚构演示）",
+    "gender": "female",
+    "calendar": "solar",
+    "birth": "1995-08-15",
+    "time": "10:30",
+    "is_leap_month": false,
+    "birth_place": "上海",
+    "longitude": 121.47,
+    "true_solar_time": false,
+    "zi_mode": "zichu",
+    "created_at": "2026-12-27T14:45:28+08:00",
+    "updated_at": "2026-12-27T14:45:28+08:00"
+  }
+}

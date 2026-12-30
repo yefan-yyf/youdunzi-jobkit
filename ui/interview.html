@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>面试准备 · 油墩子求职工作台</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/insights.css">
+  <link rel="stylesheet" href="/static/ux.css">
+  <link rel="stylesheet" href="/static/shell.css">
+</head>
+<body class="y-app">
+<div class="app-shell">
+  <aside class="yside" aria-label="工作区导航">
+    <a class="yside-brand" href="/">
+      <img class="yside-logo" src="/static/youdunzi-cat.jpg" width="512" height="512" alt="油墩子的猫">
+      <span class="yside-brandtext"><strong>油墩子</strong><span>求职工作台</span><small>本地版 · 不自动投递</small></span>
+    </a>
+    <div class="yside-label"><span>工作区</span><small>WORKSPACE</small></div>
+    <nav class="yside-nav" aria-label="主导航">
+        <a class="yside-link" href="/search">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span>
+          <span class="yside-txt"><strong>找工作</strong><small>搜岗位 · AI 初筛 · 多平台</small></span>
+        </a>
+        <a class="yside-link" href="/">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2.4"/><path d="M9 7.5V5.8A1.8 1.8 0 0 1 10.8 4h2.4A1.8 1.8 0 0 1 15 5.8v1.7M3.5 12.4h17M10.5 12.4v2h3v-2"/></svg></span>
+          <span class="yside-txt"><strong>岗位管理</strong><small>岗位库 · 证据 · 回收站</small></span>
+        </a>
+        <a class="yside-link" href="/resumes">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.3 3.8h7.2l4.2 4.2v12.2H6.3z"/><path d="M13.3 3.9v4.3h4.3M9.3 12h5.4M9.3 15.4h5.4M9.3 18.2h3.2"/></svg></span>
+          <span class="yside-txt"><strong>简历</strong><small>底稿库 · 定制工坊 · 事实账本</small></span>
+        </a>
+        <a class="yside-link is-on" href="/tracker" aria-current="page">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.8" y="5.3" width="16.4" height="14.9" rx="2.4"/><path d="M7.7 3.5v4M16.3 3.5v4M3.9 10h16.2M8.2 14.1l2.1 2.1 4.6-4.4"/></svg></span>
+          <span class="yside-txt"><strong>求职跟进</strong><small>跟进 · 面试 · 漏斗</small></span>
+        </a>
+    </nav>
+    <div class="yside-spacer"></div>
+    <button class="yside-kbtn" type="button" data-ux-palette>快速跳转 <kbd>⌘K</kbd></button>
+    <div class="yside-foot"><strong>本地模式 · 不自动投递</strong><small>资料保存在这台电脑</small></div>
+  </aside>
+  <div class="main-col">
+    <header class="topbar">
+    <div class="topbar-inner">
+      <a class="tb-brand" href="/" aria-label="油墩子求职工作台 首页">
+        <img class="tb-brand-mark" src="/static/youdunzi-cat.jpg" width="512" height="512" alt="" aria-hidden="true">
+        <span class="tb-brand-text">油墩子求职工作台</span>
+      </a>
+      <div class="tb-context"><span class="tb-section">求职跟进</span><span class="tb-slash" aria-hidden="true">/</span><span class="tb-page">面试准备</span></div>
+      <nav class="top-actions" aria-label="快捷操作">
+        
+        <button class="tb-kbtn" type="button" data-ux-palette aria-label="快速跳转" title="快速跳转（⌘K）"><span class="tb-kbtn-ico" aria-hidden="true">⌕</span><span class="tb-kbtn-txt">快速跳转</span><kbd>⌘K</kbd></button>
+        <details class="tb-settings">
+            <summary class="tb-setbtn" aria-label="设置与工具菜单">设置与工具<span class="tb-caret" aria-hidden="true">▾</span></summary>
+            <div class="tb-menu">
+              <div class="tb-menu-title">设置与工具</div>
+              <a href="/ai"><strong>AI 设置</strong><small>模型、接口与调用日志</small></a>
+              <a href="/browser"><strong>平台登录</strong><small>受控 Chrome 登录与只读采集</small></a>
+              <a href="/tools"><strong>数据与工具</strong><small>备份恢复、MCP、Chrome 扩展</small></a>
+              <a href="/onboarding"><strong>新手指引</strong><small>六步上手进度</small></a>
+              <div class="tb-menu-foot">本地模式 · 不自动投递</div>
+            </div>
+          </details>
+      </nav>
+    </div>
+  </header>
+    <div class="ysubbar" aria-label="本组导航">
+    <div class="ysubbar-inner">
+      <nav class="ysubnav" aria-label="本组页面">
+        <a class="ysub-link" href="/tracker">跟进工作台</a>
+        <a class="ysub-link is-on" href="/interview" aria-current="page">面试准备</a>
+        <a class="ysub-link" href="/funnel">投递漏斗</a>
+      </nav>
+    </div>
+  </div>
+    <main class="wrap interview-wrap">
+    <section class="hero">
+      <div class="kicker">求职跟进 · 面试准备</div>
+      <h1>面试准备</h1>
+      <p class="hero-sub">
+        从你真实做过的事里选故事，按 JD 准备题目和答题提纲。故事库与准备记录只保存在本机；
+        AI 只在你点击时调用，生成结果需本人核对后再用。
+      </p>
+    </section>
+
+    <section class="card" aria-labelledby="story-bank-title">
+      <div class="card-head">
+        <h2 id="story-bank-title">我的面试故事库</h2>
+        <button class="btn btn-small btn-primary" type="button" id="story-new">＋ 新增故事</button>
+      </div>
+      <p class="note">
+        建议准备 5–8 个。每个故事写清 <b>S</b> 情景、<b>T</b> 任务、<b>A</b> 行动、<b>R</b> 结果，再加一段<b>复盘</b>。
+        数字、公司、时间、职责只能写真实发生过的；没把握的写“待确认”。
+      </p>
+      <div id="story-list" class="story-list"><div class="placeholder">正在读取故事库…</div></div>
+    </section>
+
+    <section class="card" aria-labelledby="interview-jobs-title">
+      <div class="card-head">
+        <h2 id="interview-jobs-title">按岗位的面试准备</h2>
+      </div>
+      <p class="note">
+        打开岗位详情页，点「AI 出面试准备」。它会读取这份 JD、岗位评估、事实底稿和上面的故事库，
+        生成后写到 <code>data/interview/&lt;id&gt;.md</code> 并显示在岗位详情页，也会列在下面。
+      </p>
+      <div id="interview-jobs" class="interview-job-list"><div class="placeholder">正在读取岗位…</div></div>
+    </section>
+  </main>
+
+  <dialog id="story-dialog" aria-labelledby="story-dialog-title">
+    <form id="story-form" novalidate>
+      <div class="dialog-head">
+        <div>
+          <h2 id="story-dialog-title">新增面试故事</h2>
+          <p>S 情景 · T 任务 · A 行动 · R 结果 · 复盘。先写真实的东西，再润色表达。</p>
+        </div>
+        <button class="icon-btn" type="button" id="story-close" aria-label="关闭">×</button>
+      </div>
+      <div class="form-grid">
+        <div class="field full">
+          <label for="sf-title">故事标题</label>
+          <input id="sf-title" type="text" maxlength="120" placeholder="例：双十一大促直播间投放复盘" autocomplete="off">
+        </div>
+        <div class="field full">
+          <label for="sf-tags">标签 <span class="opt">逗号分隔，面试搜索用</span></label>
+          <input id="sf-tags" type="text" placeholder="例：直播运营, 千川, 管理" autocomplete="off">
+        </div>
+        <div class="field full">
+          <label for="sf-situation">S · 情景</label>
+          <textarea id="sf-situation" rows="2" placeholder="当时是什么业务、什么阶段、什么背景？"></textarea>
+        </div>
+        <div class="field full">
+          <label for="sf-task">T · 任务</label>
+          <textarea id="sf-task" rows="2" placeholder="你的目标、约束是什么？"></textarea>
+        </div>
+        <div class="field full">
+          <label for="sf-action">A · 行动</label>
+          <textarea id="sf-action" rows="4" placeholder="你具体做了什么？先做了什么、怎么判断、如何协同？"></textarea>
+        </div>
+        <div class="field full">
+          <label for="sf-result">R · 结果</label>
+          <textarea id="sf-result" rows="2" placeholder="结果用你确认过的数字和事实写；没有数字就写定性结果。"></textarea>
+        </div>
+        <div class="field full">
+          <label for="sf-reflection">复盘 <span class="opt">再选一次，你会怎么做得更好？</span></label>
+          <textarea id="sf-reflection" rows="2" placeholder="学到了什么、哪一步可以改进？"></textarea>
+        </div>
+        <div class="field full">
+          <label for="sf-evidence">证据 / 数字来源 <span class="opt">可选；写清来自哪里，方便核对</span></label>
+          <textarea id="sf-evidence" rows="2" placeholder="例：事实底稿「XX 段」；不要写没依据的数字。"></textarea>
+        </div>
+      </div>
+      <div class="dialog-error" id="story-error" role="alert"></div>
+      <div class="dialog-foot">
+        <button class="btn" type="button" id="story-cancel">取消</button>
+        <button class="btn btn-primary" type="submit" id="story-save">保存故事</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <nav class="ybotnav" aria-label="移动端主导航">
+    <a class="ybot-link" href="/search"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span><span>找工作</span></a>
+    <a class="ybot-link" href="/"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2.4"/><path d="M9 7.5V5.8A1.8 1.8 0 0 1 10.8 4h2.4A1.8 1.8 0 0 1 15 5.8v1.7M3.5 12.4h17M10.5 12.4v2h3v-2"/></svg></span><span>岗位管理</span></a>
+    <a class="ybot-link" href="/resumes"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.3 3.8h7.2l4.2 4.2v12.2H6.3z"/><path d="M13.3 3.9v4.3h4.3M9.3 12h5.4M9.3 15.4h5.4M9.3 18.2h3.2"/></svg></span><span>简历</span></a>
+    <a class="ybot-link is-on" href="/tracker" aria-current="page"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.8" y="5.3" width="16.4" height="14.9" rx="2.4"/><path d="M7.7 3.5v4M16.3 3.5v4M3.9 10h16.2M8.2 14.1l2.1 2.1 4.6-4.4"/></svg></span><span>求职跟进</span></a>
+    <button class="ybot-link ybot-jump" type="button" data-ux-palette aria-label="快速跳转" title="快速跳转"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span><span>跳转</span></button>
+  </nav>
+
+  <script src="/static/interview.js"></script>
+  <script src="/static/ux.js"></script>
+</body>
+</html>

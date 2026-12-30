@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>定制简历工坊 · 油墩子求职工作台</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/review.css">
+  <link rel="stylesheet" href="/static/ux.css">
+  <link rel="stylesheet" href="/static/shell.css">
+</head>
+<body class="review-page y-app">
+<div class="app-shell">
+  <aside class="yside" aria-label="工作区导航">
+    <a class="yside-brand" href="/">
+      <img class="yside-logo" src="/static/youdunzi-cat.jpg" width="512" height="512" alt="油墩子的猫">
+      <span class="yside-brandtext"><strong>油墩子</strong><span>求职工作台</span><small>本地版 · 不自动投递</small></span>
+    </a>
+    <div class="yside-label"><span>工作区</span><small>WORKSPACE</small></div>
+    <nav class="yside-nav" aria-label="主导航">
+        <a class="yside-link" href="/search">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span>
+          <span class="yside-txt"><strong>找工作</strong><small>搜岗位 · AI 初筛 · 多平台</small></span>
+        </a>
+        <a class="yside-link" href="/">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2.4"/><path d="M9 7.5V5.8A1.8 1.8 0 0 1 10.8 4h2.4A1.8 1.8 0 0 1 15 5.8v1.7M3.5 12.4h17M10.5 12.4v2h3v-2"/></svg></span>
+          <span class="yside-txt"><strong>岗位管理</strong><small>岗位库 · 证据 · 回收站</small></span>
+        </a>
+        <a class="yside-link is-on" href="/resumes" aria-current="page">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.3 3.8h7.2l4.2 4.2v12.2H6.3z"/><path d="M13.3 3.9v4.3h4.3M9.3 12h5.4M9.3 15.4h5.4M9.3 18.2h3.2"/></svg></span>
+          <span class="yside-txt"><strong>简历</strong><small>底稿库 · 定制工坊 · 事实账本</small></span>
+        </a>
+        <a class="yside-link" href="/tracker">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.8" y="5.3" width="16.4" height="14.9" rx="2.4"/><path d="M7.7 3.5v4M16.3 3.5v4M3.9 10h16.2M8.2 14.1l2.1 2.1 4.6-4.4"/></svg></span>
+          <span class="yside-txt"><strong>求职跟进</strong><small>跟进 · 面试 · 漏斗</small></span>
+        </a>
+    </nav>
+    <div class="yside-spacer"></div>
+    <button class="yside-kbtn" type="button" data-ux-palette>快速跳转 <kbd>⌘K</kbd></button>
+    <div class="yside-foot"><strong>本地模式 · 不自动投递</strong><small>资料保存在这台电脑</small></div>
+  </aside>
+  <div class="main-col">
+    <header class="topbar">
+    <div class="topbar-inner">
+      <a class="tb-brand" href="/" aria-label="油墩子求职工作台 首页">
+        <img class="tb-brand-mark" src="/static/youdunzi-cat.jpg" width="512" height="512" alt="" aria-hidden="true">
+        <span class="tb-brand-text">油墩子求职工作台</span>
+      </a>
+      <div class="tb-context"><span class="tb-section">简历</span><span class="tb-slash" aria-hidden="true">/</span><span class="tb-page">定制工坊</span></div>
+      <nav class="top-actions" aria-label="快捷操作">
+        
+        <button class="tb-kbtn" type="button" data-ux-palette aria-label="快速跳转" title="快速跳转（⌘K）"><span class="tb-kbtn-ico" aria-hidden="true">⌕</span><span class="tb-kbtn-txt">快速跳转</span><kbd>⌘K</kbd></button>
+        <details class="tb-settings">
+            <summary class="tb-setbtn" aria-label="设置与工具菜单">设置与工具<span class="tb-caret" aria-hidden="true">▾</span></summary>
+            <div class="tb-menu">
+              <div class="tb-menu-title">设置与工具</div>
+              <a href="/ai"><strong>AI 设置</strong><small>模型、接口与调用日志</small></a>
+              <a href="/browser"><strong>平台登录</strong><small>受控 Chrome 登录与只读采集</small></a>
+              <a href="/tools"><strong>数据与工具</strong><small>备份恢复、MCP、Chrome 扩展</small></a>
+              <a href="/onboarding"><strong>新手指引</strong><small>六步上手进度</small></a>
+              <div class="tb-menu-foot">本地模式 · 不自动投递</div>
+            </div>
+          </details>
+      </nav>
+    </div>
+  </header>
+    <div class="ysubbar" aria-label="本组导航">
+    <div class="ysubbar-inner">
+      <nav class="ysubnav" aria-label="本组页面">
+        <a class="ysub-link" href="/resumes">底稿库</a>
+        <a class="ysub-link is-on" href="/review" aria-current="page">定制工坊</a>
+        <a class="ysub-link" href="/facts">事实账本</a>
+      </nav>
+    </div>
+  </div>
+    <main class="wrap review-wrap">
+    <section class="rv-hero" aria-labelledby="rv-title">
+      <div class="rv-hero-copy">
+        <div class="rv-hero-rule">
+          <span class="kicker">简历 · 定制工坊 · 审阅与导出</span>
+          <span class="rv-hero-rule-note">版式 · 出处 · 留档</span>
+        </div>
+        <h1 id="rv-title">定制简历工坊</h1>
+        <p class="rv-hero-sub">
+          先在岗位详情点「AI 定制简历」生成定制稿，再到工坊审阅、排版和导出 PDF：选模板与版式、看逐块 diff 与版本、恢复旧版；也可在本页手动修订正文。
+          定制稿与底稿分开保存，不会改动在线简历底稿；版本与设置只保存在这台电脑。
+        </p>
+        <p class="rv-hero-tip">本页不调用 AI：逐句核对只做本地字面 / 数字比对，不是真实 ATS，也不能判断投递结果；未找到出处 ≠ 造假，请本人核对。</p>
+      </div>
+      <div class="rv-jobbar">
+        <label class="rv-jobbar-label" for="rv-job">当前岗位 · TARGET ROLE</label>
+        <select id="rv-job" aria-describedby="rv-job-note">
+          <option value="">读取岗位中…</option>
+        </select>
+        <p class="rv-hint" id="rv-job-note">切换岗位会载入该岗位的版本与版式设置。</p>
+        <div class="rv-jobbar-links">
+          <a class="btn btn-small" id="rv-job-link" href="/" hidden>回岗位页 ↗</a>
+          <a class="btn btn-small" href="/resumes">在线简历底稿库</a>
+        </div>
+      </div>
+    </section>
+
+    <div id="rv-notice" class="rv-notice" role="status" hidden></div>
+
+    <section id="rv-loading" class="rv-state" aria-live="polite">
+      <span class="rv-spinner" aria-hidden="true"></span>
+      <span>正在读取审阅数据…</span>
+    </section>
+
+    <section id="rv-error" class="rv-state rv-state-error" role="alert" hidden>
+      <div class="rv-state-mark" aria-hidden="true">!</div>
+      <div>
+        <h2>没能打开定制简历工坊</h2>
+        <p id="rv-error-msg"></p>
+        <div class="rv-state-actions">
+          <button type="button" class="btn btn-primary" id="rv-retry">重新加载</button>
+          <a class="btn" href="/">回岗位库</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="rv-empty" class="rv-state" hidden>
+      <div class="rv-state-mark" aria-hidden="true">∅</div>
+      <div>
+        <h2>还没有岗位可以审阅</h2>
+        <p>定制简历工坊按岗位管理定制稿的版本。先到岗位库打开一个岗位，在岗位详情点「AI 定制简历」生成后，再回来审阅、排版和导出。</p>
+        <div class="rv-state-actions">
+          <a class="btn btn-primary" href="/">去岗位库</a>
+          <a class="btn" href="/search">去找岗位</a>
+        </div>
+      </div>
+    </section>
+
+    <div id="rv-workspace" hidden>
+      <div class="rv-jobmeta" id="rv-jobmeta"></div>
+
+      <div class="rv-workshop">
+        <!-- 左栏 · 版式 -->
+        <aside class="rv-rail rv-rail-left" aria-label="模板与版式">
+          <section class="rv-panel rv-tpl-panel" aria-labelledby="rv-settings-title">
+            <header class="rv-panel-head">
+              <div>
+                <span class="rv-step">01 · 版式气质 <em>TEMPLATES</em></span>
+                <h2 id="rv-settings-title">版式模板</h2>
+              </div>
+              <span class="rv-count" id="rv-tpl-count"></span>
+            </header>
+            <p class="rv-hint rv-panel-lead">同一份事实，换一种被看见的方式。挑好模板后，还可以微调字号、行距与强调色。</p>
+            <div class="rv-tpl-grid" id="rv-templates" role="group" aria-label="简历模板"></div>
+            <p class="rv-hint rv-tpl-note">版式只改变外观；正文、事实与版本记录都不会被模板改动。</p>
+          </section>
+
+          <section class="rv-panel rv-photo-panel" id="rv-photo-panel" aria-labelledby="rv-photo-title">
+            <header class="rv-panel-head">
+              <div>
+                <span class="rv-step">照片 · 头像 <em>PHOTO</em></span>
+                <h2 id="rv-photo-title">简历照片</h2>
+              </div>
+              <span class="rv-count rv-photo-state" id="rv-photo-state">未配照片</span>
+            </header>
+            <p class="rv-hint rv-panel-lead">每份底稿一张照片。这里只决定本岗位的预览与 PDF 是否显示，不会改动底稿库里的照片。</p>
+            <div class="rv-photo-id">
+              <div class="rv-photo-thumb" id="rv-photo-thumb-wrap" hidden>
+                <img id="rv-photo-thumb" alt="当前底稿的照片" decoding="async">
+              </div>
+              <div class="rv-photo-meta">
+                <span class="rv-photo-name" id="rv-photo-name">当前底稿未配照片</span>
+                <span class="rv-photo-detail" id="rv-photo-detail"></span>
+              </div>
+            </div>
+            <label class="rv-photo-switch" for="rv-photo-toggle">
+              <input type="checkbox" id="rv-photo-toggle" class="rv-photo-checkbox" role="switch" checked aria-describedby="rv-photo-toggle-note rv-photo-status">
+              <span class="rv-photo-track" aria-hidden="true"><span class="rv-photo-knob"></span></span>
+              <span class="rv-photo-switch-copy">
+                <strong id="rv-photo-toggle-label">在预览与 PDF 中显示照片</strong>
+                <small id="rv-photo-toggle-note">照片来自当前底稿。</small>
+              </span>
+            </label>
+            <p class="rv-photo-status" id="rv-photo-status" role="status" aria-live="polite"></p>
+            <p class="rv-hint rv-photo-links"><a href="/resumes">去在线简历底稿库管理照片 ↗</a></p>
+          </section>
+
+          <section class="rv-panel rv-style-panel" aria-labelledby="rv-style-title">
+            <header class="rv-panel-head">
+              <div>
+                <span class="rv-step">排版微调 <em>TYPE &amp; TONE</em></span>
+                <h2 id="rv-style-title">字号、行距与颜色</h2>
+              </div>
+              <button type="button" class="rv-ghost-btn" id="rv-reset-style">恢复推荐</button>
+            </header>
+
+            <div class="rv-options">
+              <div class="rv-range">
+                <div class="rv-range-head">
+                  <label for="rv-font">正文字号</label>
+                  <output id="rv-font-out" for="rv-font">10.2 pt</output>
+                </div>
+                <input type="range" id="rv-font" min="9" max="12" step="0.1" value="10.2">
+              </div>
+
+              <div class="rv-range">
+                <div class="rv-range-head">
+                  <label for="rv-leading">行距</label>
+                  <output id="rv-leading-out" for="rv-leading">1.62</output>
+                </div>
+                <input type="range" id="rv-leading" min="1.4" max="1.9" step="0.01" value="1.62">
+              </div>
+
+              <div class="rv-range">
+                <div class="rv-range-head">
+                  <label for="rv-letter-spacing">字距</label>
+                  <output id="rv-letter-spacing-out" for="rv-letter-spacing">0.00 em</output>
+                </div>
+                <input type="range" id="rv-letter-spacing" min="0" max="0.08" step="0.01" value="0">
+              </div>
+
+              <div class="rv-range">
+                <div class="rv-range-head">
+                  <label for="rv-paragraph-gap">段间距</label>
+                  <output id="rv-paragraph-gap-out" for="rv-paragraph-gap">4 pt</output>
+                </div>
+                <input type="range" id="rv-paragraph-gap" min="0" max="12" step="0.5" value="4">
+              </div>
+
+              <div class="rv-range">
+                <div class="rv-range-head">
+                  <label for="rv-margin">页边距</label>
+                  <output id="rv-margin-out" for="rv-margin">14 mm</output>
+                </div>
+                <input type="range" id="rv-margin" min="10" max="20" step="0.5" value="14">
+              </div>
+
+              <div class="rv-opt-row">
+                <label for="rv-page-size">纸张</label>
+                <select id="rv-page-size">
+                  <option value="A4">A4 · 210 × 297 mm</option>
+                  <option value="Letter">Letter · 216 × 279 mm</option>
+                </select>
+              </div>
+
+              <div class="rv-opt-row">
+                <label for="rv-accent">强调色</label>
+                <div class="rv-color">
+                  <div class="rv-swatches" id="rv-swatches" role="group" aria-label="常用强调色">
+                    <button type="button" class="rv-swatch" data-color="#0f766e" style="--sw:#0f766e" title="墨绿"></button>
+                    <button type="button" class="rv-swatch" data-color="#8a3b2e" style="--sw:#8a3b2e" title="砖红"></button>
+                    <button type="button" class="rv-swatch" data-color="#1f3a5f" style="--sw:#1f3a5f" title="深蓝"></button>
+                    <button type="button" class="rv-swatch" data-color="#5b4636" style="--sw:#5b4636" title="棕褐"></button>
+                  </div>
+                  <input type="color" id="rv-accent" value="#0f766e" aria-label="强调色选择器">
+                  <input type="text" id="rv-accent-hex" value="#0f766e" maxlength="7" spellcheck="false" autocomplete="off" aria-label="强调色十六进制值">
+                </div>
+              </div>
+            </div>
+
+            <p class="rv-hint rv-style-note">微调会自动记住并实时重绘；模板与版式改动不会写进正文。导出的 PDF 需要按新设置重新导出。</p>
+            <p class="rv-settings-status" id="rv-settings-status" aria-live="polite"></p>
+          </section>
+        </aside>
+
+        <!-- 中栏 · 画布 / 编辑 / 改动对照 -->
+        <section class="rv-stage" aria-label="预览、编辑与改动对照">
+          <div class="rv-tabbar">
+            <div class="rv-tabs" role="tablist" aria-label="工作视图">
+              <button type="button" class="rv-tab" id="rv-view-preview" role="tab" aria-selected="true" aria-controls="rv-panel-preview">预览画布</button>
+              <button type="button" class="rv-tab" id="rv-view-edit" role="tab" aria-selected="false" aria-controls="rv-panel-edit">编辑正文<span class="rv-tab-dot" id="rv-edit-dot" hidden></span></button>
+              <button type="button" class="rv-tab" id="rv-view-diff" role="tab" aria-selected="false" aria-controls="rv-panel-diff">改动对照<span class="rv-tab-count" id="rv-diff-count"></span></button>
+            </div>
+            <div class="rv-tabbar-tags">
+              <span class="rv-tag rv-tag-draft" id="rv-draft-tag" hidden>草稿 · 未保存</span>
+              <span class="rv-tag rv-tag-version" id="rv-version-tag"></span>
+            </div>
+          </div>
+
+          <div class="rv-inline-warn" id="rv-dirty-hint" hidden>
+            编辑区有未保存的修改：先保存或放弃这些修改，才能撤回改动或导出 PDF。预览和预检已按草稿更新。
+          </div>
+
+          <section class="rv-panel-card rv-canvas-card" id="rv-panel-preview" role="tabpanel" aria-labelledby="rv-view-preview">
+            <div class="rv-canvas-bar">
+              <div class="rv-canvas-id">
+                <span class="rv-canvas-label">审阅画布 <em>REVIEW CANVAS</em></span>
+                <span class="rv-chip" id="rv-tpl-current">经典青绿</span>
+              </div>
+              <div class="rv-canvas-tools">
+                <span class="rv-chip rv-chip-soft" id="rv-page-estimate"></span>
+                <button type="button" class="rv-tool-btn" id="rv-hl-toggle" aria-pressed="true" title="在预览里高亮关键词；只影响预览，不改正文">关键词高亮</button>
+                <div class="rv-zoom" role="group" aria-label="预览缩放">
+                  <button type="button" class="rv-zoom-btn" id="rv-zoom-out" aria-label="缩小预览">−</button>
+                  <output class="rv-zoom-val" id="rv-zoom-val" aria-live="polite">100%</output>
+                  <button type="button" class="rv-zoom-btn" id="rv-zoom-in" aria-label="放大预览">+</button>
+                  <button type="button" class="rv-zoom-fit" id="rv-zoom-fit">适应</button>
+                </div>
+              </div>
+            </div>
+            <div class="rv-canvas-paper">
+              <div class="rv-preview-shell" id="rv-preview-shell">
+                <div class="rv-preview-sizer" id="rv-preview-sizer">
+                  <iframe id="rv-frame" class="rv-frame" title="简历版式预览" sandbox="" referrerpolicy="no-referrer"></iframe>
+                </div>
+              </div>
+            </div>
+            <div class="rv-preview-foot">
+              <span id="rv-preview-status" aria-live="polite">等待预览…</span>
+              <span class="rv-foot-note">连续纸预览，非真实分页；页面切分以导出 PDF 为准。</span>
+            </div>
+            <p class="rv-canvas-note">预览随草稿实时重绘；PDF 只导出「已保存的当前版」。点上方「编辑正文」可改文字，保存后才生成新版本。</p>
+          </section>
+
+          <section class="rv-panel-card rv-editor-panel" id="rv-panel-edit" role="tabpanel" aria-labelledby="rv-view-edit" hidden>
+            <div class="rv-editor-head">
+              <div>
+                <span class="rv-step">手稿 <em>MANUSCRIPT</em></span>
+                <h2 id="rv-editor-title">改写正文</h2>
+              </div>
+              <span class="rv-editor-status" id="rv-editor-status">与当前版本一致</span>
+            </div>
+            <p class="rv-hint rv-editor-hint">
+              直接改这里的内容，预览与预检会按草稿重算；点「保存为新版本」后会同时写入岗位定制稿并记入版本历史。
+              只写有事实依据的内容，不编数字、时间或职责。未保存前不会覆盖任何版本。
+            </p>
+            <label class="rv-field-label" for="rv-markdown">Markdown 正文</label>
+            <textarea id="rv-markdown" class="rv-markdown" rows="18" maxlength="200000" spellcheck="false" placeholder="在这里写或粘贴该岗位的定制简历 Markdown…"></textarea>
+
+            <div class="rv-savebar">
+              <div class="field">
+                <label for="rv-label">版本备注 <span class="rv-opt">可选，如：二面版 / 精简版</span></label>
+                <input type="text" id="rv-label" maxlength="80" autocomplete="off" placeholder="给这一版起个短名字">
+              </div>
+              <div class="field">
+                <label for="rv-note">编辑说明 <span class="rv-opt">可选</span></label>
+                <input type="text" id="rv-note" maxlength="500" autocomplete="off" placeholder="如：补了投放数据，删去无关经历">
+              </div>
+            </div>
+            <div class="rv-editor-actions">
+              <button type="button" class="btn btn-primary" id="rv-save">保存为新版本</button>
+              <button type="button" class="btn" id="rv-discard">放弃未保存修改</button>
+              <span class="rv-save-status" id="rv-save-status" role="status"></span>
+            </div>
+            <p class="rv-hint rv-editor-foot">版本备注与编辑说明是版本记录的元数据：只有正文真的改动了、保存成新版本时才会写入；只改备注不会生成新版本。</p>
+          </section>
+
+          <section class="rv-panel-card rv-diff-panel" id="rv-panel-diff" role="tabpanel" aria-labelledby="rv-view-diff" hidden>
+            <div class="rv-editor-head">
+              <div>
+                <span class="rv-step">改动留痕 <em>DIFF</em></span>
+                <h2 id="rv-diff-title">逐块审阅改动</h2>
+              </div>
+              <div class="rv-diff-stats" id="rv-diff-stats"></div>
+            </div>
+            <p class="rv-diff-meta" id="rv-diff-meta"></p>
+            <p class="rv-hint rv-diff-help">
+              对照基准版本与当前版，绿色是新增，红色是删除或改前内容。保留不动就是接受；
+              「撤回这处修改」会把这一块改回基准，并自动保存成一个新版本，可随时从版本历史恢复。
+            </p>
+            <div id="rv-diff-body"></div>
+          </section>
+        </section>
+
+        <!-- 右栏 · 事实 / 导出 / 版本 -->
+        <aside class="rv-rail rv-rail-right" aria-label="事实依据、导出与版本">
+          <section class="rv-panel rv-facts-panel" aria-labelledby="rv-facts-title">
+            <header class="rv-panel-head">
+              <div>
+                <span class="rv-step">02 · 事实依据 <em>EVIDENCE</em></span>
+                <h2 id="rv-facts-title">事实依据核对</h2>
+              </div>
+              <button type="button" class="rv-ghost-btn" id="rv-facts-sync">同步账本</button>
+            </header>
+            <p class="rv-hint rv-panel-lead">按当前编辑区的文字，逐句和「事实底稿 + 当前在线简历」做本地字面 / 数字比对；不调用 AI，也不改简历。未找到 ≠ 造假，请本人核对。</p>
+            <div class="rv-facts-state" id="rv-facts-state" role="status" aria-live="polite">正在核对事实出处…</div>
+            <div class="rv-facts-summary" id="rv-facts-summary" aria-live="polite"></div>
+            <div class="rv-facts-list" id="rv-facts-list"></div>
+            <p class="rv-hint rv-facts-note" id="rv-facts-note"></p>
+          </section>
+
+          <section class="rv-panel rv-export-panel" aria-labelledby="rv-export-title">
+            <header class="rv-panel-head">
+              <div>
+                <span class="rv-step">03 · 导出与预检 <em>EXPORT</em></span>
+                <h2 id="rv-export-title">导出与本地预检</h2>
+              </div>
+              <span class="rv-check-state" id="rv-check-state">等待检查…</span>
+            </header>
+
+            <div class="rv-stale" id="rv-stale-note" role="status" hidden>
+              <strong>导出的 PDF 不是最新</strong>
+              <p class="rv-stale-text" id="rv-stale-text"></p>
+              <p class="rv-stale-hint">当前预览与已导出文件不一致；请按现在的文字与版式重新导出。</p>
+            </div>
+
+            <div class="rv-export-offers">
+              <button type="button" class="btn btn-primary rv-export-btn" id="rv-export">导出 PDF</button>
+              <a class="rv-pdf-link" id="rv-pdf-link" href="#" target="_blank" rel="noopener" hidden>打开已导出的 PDF ↗</a>
+            </div>
+            <p class="rv-hint" id="rv-export-hint"></p>
+            <p class="rv-settings-status" id="rv-export-status" aria-live="polite"></p>
+
+            <div class="rv-preflight">
+              <div class="rv-preflight-head">
+                <h3 class="rv-subtitle" id="rv-check-title">本地预检</h3>
+                <span class="rv-preflight-tag">本地规则 · 不是 ATS</span>
+              </div>
+              <div class="rv-check-overview">
+                <div class="rv-check-total"><span id="rv-check-total">--</span><span class="rv-check-total-label">项本地规则</span></div>
+                <div class="rv-check-counts" id="rv-check-counts" aria-live="polite"></div>
+              </div>
+              <p class="rv-disclaimer" id="rv-disclaimer">本地规则检查只看格式与完整性，不是真实 ATS，不能判断是否通过筛选或拿到面试；结果请本人复核。</p>
+              <div class="rv-summary" id="rv-summary"></div>
+
+              <div class="rv-kw">
+                <label for="rv-keywords">关键词 <span class="rv-opt">逗号、顿号或换行分隔</span></label>
+                <textarea id="rv-keywords" rows="2" maxlength="1200" spellcheck="false" placeholder="如：抖音运营，千川，ROI，本地生活"></textarea>
+                <p class="rv-hint" id="rv-kw-hint"></p>
+                <div class="rv-kw-chips" id="rv-kw-chips" aria-live="polite"></div>
+              </div>
+
+              <div class="rv-check-heading">
+                <span>规则检查</span>
+                <span class="rv-hint" id="rv-check-count"></span>
+              </div>
+              <ul class="rv-checks" id="rv-checks"></ul>
+
+              <div id="rv-suggest-wrap" hidden>
+                <h3 class="rv-subtitle">可以补强的地方</h3>
+                <ol class="rv-suggestions" id="rv-suggestions"></ol>
+              </div>
+            </div>
+          </section>
+
+          <section class="rv-panel rv-versions-panel" aria-labelledby="rv-versions-title">
+            <header class="rv-panel-head">
+              <div>
+                <span class="rv-step">变更留档 <em>HISTORY</em></span>
+                <h2 id="rv-versions-title">版本历史</h2>
+              </div>
+              <span class="rv-hint" id="rv-version-count"></span>
+            </header>
+            <p class="rv-hint rv-versions-help">
+              每次保存、AI 生成、撤回与外部改动都会留档；恢复历史版本不会删除任何版本，也不会新建重复版本。
+            </p>
+            <ol class="rv-versions" id="rv-versions"></ol>
+          </section>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <div class="toast" id="rv-toast" role="status" aria-live="polite"></div>
+  <div class="rv-sr" id="rv-announce" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <nav class="ybotnav" aria-label="移动端主导航">
+    <a class="ybot-link" href="/search"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span><span>找工作</span></a>
+    <a class="ybot-link" href="/"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2.4"/><path d="M9 7.5V5.8A1.8 1.8 0 0 1 10.8 4h2.4A1.8 1.8 0 0 1 15 5.8v1.7M3.5 12.4h17M10.5 12.4v2h3v-2"/></svg></span><span>岗位管理</span></a>
+    <a class="ybot-link is-on" href="/resumes" aria-current="page"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.3 3.8h7.2l4.2 4.2v12.2H6.3z"/><path d="M13.3 3.9v4.3h4.3M9.3 12h5.4M9.3 15.4h5.4M9.3 18.2h3.2"/></svg></span><span>简历</span></a>
+    <a class="ybot-link" href="/tracker"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.8" y="5.3" width="16.4" height="14.9" rx="2.4"/><path d="M7.7 3.5v4M16.3 3.5v4M3.9 10h16.2M8.2 14.1l2.1 2.1 4.6-4.4"/></svg></span><span>求职跟进</span></a>
+    <button class="ybot-link ybot-jump" type="button" data-ux-palette aria-label="快速跳转" title="快速跳转"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span><span>跳转</span></button>
+  </nav>
+
+  <script src="/static/review.js"></script>
+  <script src="/static/ux.js"></script>
+</body>
+</html>

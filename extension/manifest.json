@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "求职工作台 · 岗位采集",
+  "version": "1.0.0",
+  "description": "把当前招聘网页的可见文字保存到本机求职工作台。只读采集，不自动投递。",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:8765/*",
+    "http://localhost:8765/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "保存当前岗位到求职工作台",
+    "default_popup": "popup.html"
+  }
+}

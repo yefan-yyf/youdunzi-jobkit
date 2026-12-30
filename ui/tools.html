@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>数据与工具 · 油墩子求职工作台</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/tools.css">
+  <link rel="stylesheet" href="/static/ux.css">
+  <link rel="stylesheet" href="/static/shell.css">
+</head>
+<body class="tools-page y-app">
+<div class="app-shell">
+  <aside class="yside" aria-label="工作区导航">
+    <a class="yside-brand" href="/">
+      <img class="yside-logo" src="/static/youdunzi-cat.jpg" width="512" height="512" alt="油墩子的猫">
+      <span class="yside-brandtext"><strong>油墩子</strong><span>求职工作台</span><small>本地版 · 不自动投递</small></span>
+    </a>
+    <div class="yside-label"><span>工作区</span><small>WORKSPACE</small></div>
+    <nav class="yside-nav" aria-label="主导航">
+        <a class="yside-link" href="/search">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span>
+          <span class="yside-txt"><strong>找工作</strong><small>搜岗位 · AI 初筛 · 多平台</small></span>
+        </a>
+        <a class="yside-link" href="/">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2.4"/><path d="M9 7.5V5.8A1.8 1.8 0 0 1 10.8 4h2.4A1.8 1.8 0 0 1 15 5.8v1.7M3.5 12.4h17M10.5 12.4v2h3v-2"/></svg></span>
+          <span class="yside-txt"><strong>岗位管理</strong><small>岗位库 · 证据 · 回收站</small></span>
+        </a>
+        <a class="yside-link" href="/resumes">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.3 3.8h7.2l4.2 4.2v12.2H6.3z"/><path d="M13.3 3.9v4.3h4.3M9.3 12h5.4M9.3 15.4h5.4M9.3 18.2h3.2"/></svg></span>
+          <span class="yside-txt"><strong>简历</strong><small>底稿库 · 定制工坊 · 事实账本</small></span>
+        </a>
+        <a class="yside-link" href="/tracker">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.8" y="5.3" width="16.4" height="14.9" rx="2.4"/><path d="M7.7 3.5v4M16.3 3.5v4M3.9 10h16.2M8.2 14.1l2.1 2.1 4.6-4.4"/></svg></span>
+          <span class="yside-txt"><strong>求职跟进</strong><small>跟进 · 面试 · 漏斗</small></span>
+        </a>
+    </nav>
+    <div class="yside-spacer"></div>
+    <button class="yside-kbtn" type="button" data-ux-palette>快速跳转 <kbd>⌘K</kbd></button>
+    <div class="yside-foot"><strong>本地模式 · 不自动投递</strong><small>资料保存在这台电脑</small></div>
+  </aside>
+  <div class="main-col">
+    <header class="topbar">
+    <div class="topbar-inner">
+      <a class="tb-brand" href="/" aria-label="油墩子求职工作台 首页">
+        <img class="tb-brand-mark" src="/static/youdunzi-cat.jpg" width="512" height="512" alt="" aria-hidden="true">
+        <span class="tb-brand-text">油墩子求职工作台</span>
+      </a>
+      <div class="tb-context"><span class="tb-section">设置与工具</span><span class="tb-slash" aria-hidden="true">/</span><span class="tb-page">数据与工具</span></div>
+      <nav class="top-actions" aria-label="快捷操作">
+        
+        <button class="tb-kbtn" type="button" data-ux-palette aria-label="快速跳转" title="快速跳转（⌘K）"><span class="tb-kbtn-ico" aria-hidden="true">⌕</span><span class="tb-kbtn-txt">快速跳转</span><kbd>⌘K</kbd></button>
+        <details class="tb-settings is-settings">
+            <summary class="tb-setbtn" aria-label="设置与工具菜单">设置与工具<span class="tb-caret" aria-hidden="true">▾</span></summary>
+            <div class="tb-menu">
+              <div class="tb-menu-title">设置与工具</div>
+              <a href="/ai"><strong>AI 设置</strong><small>模型、接口与调用日志</small></a>
+              <a href="/browser"><strong>平台登录</strong><small>受控 Chrome 登录与只读采集</small></a>
+              <a href="/tools"><strong>数据与工具</strong><small>备份恢复、MCP、Chrome 扩展</small></a>
+              <a href="/onboarding"><strong>新手指引</strong><small>六步上手进度</small></a>
+              <div class="tb-menu-foot">本地模式 · 不自动投递</div>
+            </div>
+          </details>
+      </nav>
+    </div>
+  </header>
+    <div class="ysubbar" aria-label="本组导航">
+    <div class="ysubbar-inner">
+      <nav class="ysubnav" aria-label="本组页面">
+        <a class="ysub-link" href="/ai">AI 设置</a>
+        <a class="ysub-link" href="/browser">平台登录</a>
+        <a class="ysub-link is-on" href="/tools" aria-current="page">数据与工具</a>
+        <a class="ysub-link" href="/onboarding">新手指引</a>
+      </nav>
+    </div>
+  </div>
+    <main class="wrap tools-wrap">
+    <div id="page-alert" class="page-alert" role="alert" hidden>
+      <span id="page-alert-text"></span>
+      <button type="button" class="btn btn-small" id="retry-state-btn">重新读取</button>
+    </div>
+
+    <section class="tools-hero" aria-labelledby="tools-title">
+      <div class="tools-hero-copy">
+        <div class="tools-kicker">设置与工具 · 数据与工具</div>
+        <h1 id="tools-title">数据与工具</h1>
+        <p class="tools-hero-sub">
+          把岗位、报告、简历与面试准备打成一份可恢复的 zip；让支持 MCP 的 AI 客户端
+          <strong>只读</strong>查看你的求职库；或用 Chrome 扩展把当前网页上的岗位文字存进工作台。
+          <strong>数据只留在本机。</strong>
+        </p>
+        <div class="tools-hero-actions">
+          <a class="btn btn-primary" href="#backup">先备份一份</a>
+          <a class="btn" href="#mcp">MCP 配置</a>
+          <a class="btn" href="#extension">安装 Chrome 扩展</a>
+        </div>
+      </div>
+      <aside class="tools-hero-card" aria-hidden="true">
+        <div class="hero-card-top"><span class="hero-dot"></span>LOCAL ONLY · 127.0.0.1:8765</div>
+        <ul class="hero-legend">
+          <li>
+            <span class="hero-legend-num">01</span>
+            <div><strong>backup.zip</strong><small>data / profile</small></div>
+            <em>可恢复</em>
+          </li>
+          <li>
+            <span class="hero-legend-num">02</span>
+            <div><strong>MCP · stdio</strong><small>read-only tools</small></div>
+            <em>只读</em>
+          </li>
+          <li>
+            <span class="hero-legend-num">03</span>
+            <div><strong>Chrome Extension</strong><small>activeTab</small></div>
+            <em>手动</em>
+          </li>
+        </ul>
+        <div class="hero-card-foot">备份 / 查询 / 采集，都不离开这台电脑</div>
+      </aside>
+    </section>
+
+    <div class="tools-layout">
+      <div class="tools-main">
+
+        <!-- 01 · 备份与恢复 -->
+        <section class="tool-card" id="backup" aria-labelledby="backup-title">
+          <header class="tool-head">
+            <div class="tool-num" aria-hidden="true">01</div>
+            <div>
+              <h2 id="backup-title">备份与恢复</h2>
+              <p class="tool-lead">一键打包本机求职数据；换电脑、误删或想回退时，再从 zip 里恢复。恢复前会先给当前数据拍一张快照，误操作也有退路。</p>
+            </div>
+          </header>
+
+          <div class="backup-grid">
+            <div class="backup-pane">
+              <div class="pane-head">
+                <span class="pane-letter" aria-hidden="true">A</span>
+                <h3>下载备份</h3>
+              </div>
+              <p class="pane-desc">包含岗位、报告、在线简历、开场白、面试准备与记录、搜索和初筛结果、证据评分、CRM 待办与你确认过的个人资料。</p>
+              <p class="scope-line" id="backup-scope-line">正在计算备份范围…</p>
+              <div class="scope-chips" id="backup-categories" aria-label="备份包含类别"></div>
+              <p class="scope-note" id="backup-scope-note" hidden></p>
+              <button type="button" class="btn btn-primary tool-action-btn" id="download-backup-btn" disabled>下载备份 zip</button>
+              <p class="pane-hint">zip 由浏览器保存。超过大小限制的简历 PDF 会被跳过，并在恢复前的清单里说明。</p>
+            </div>
+
+            <div class="backup-pane">
+              <div class="pane-head">
+                <span class="pane-letter" aria-hidden="true">B</span>
+                <h3>从备份恢复</h3>
+              </div>
+              <p class="pane-desc">只接受工作台白名单里的用户数据；完整校验通过后才写盘。写盘前会自动生成 <code>data/backups/pre-restore-*.zip</code> 快照。</p>
+
+              <label class="field-label" for="restore-file">备份 zip 文件</label>
+              <input class="file-input" type="file" id="restore-file" accept=".zip,application/zip">
+              <p class="file-info" id="restore-file-info">尚未选择文件（上限 50MB）</p>
+
+              <fieldset class="mode-fieldset">
+                <legend>恢复方式</legend>
+                <label class="mode-option">
+                  <input type="radio" name="restore-mode" value="merge" checked>
+                  <span class="mode-copy">
+                    <strong>合并 <em class="mode-tag">推荐</em></strong>
+                    <small>覆盖备份里的同名文件，保留当前多出来的其他数据。</small>
+                  </span>
+                </label>
+                <label class="mode-option">
+                  <input type="radio" name="restore-mode" value="replace">
+                  <span class="mode-copy">
+                    <strong>替换 <em class="mode-tag mode-tag-warn">谨慎</em></strong>
+                    <small>备份里出现的范围整体换成备份内容；当前多出来的会被移走（先自动快照）。</small>
+                  </span>
+                </label>
+              </fieldset>
+
+              <button type="button" class="btn tool-action-btn" id="restore-btn" disabled>恢复备份…</button>
+              <p class="pane-hint">点击后会弹出二次确认，确认后才会上传并写入；恢复完成需要刷新页面。</p>
+            </div>
+          </div>
+
+          <p class="exclude-line">
+            <span class="exclude-label">不会进备份</span>
+            <code>data/.capture_token</code>、<code>data/ai_config.json</code>、<code>data/ai_log.jsonl</code>、<code>data/browser-profile/</code>、临时文件。
+          </p>
+
+          <div class="backup-bottom">
+            <div id="latest-backup" class="latest-backup">正在读取最近快照…</div>
+            <details class="backup-history" id="backup-history" hidden>
+              <summary>全部本地快照</summary>
+              <ul id="backup-history-list"></ul>
+            </details>
+          </div>
+
+          <p class="feedback" id="backup-feedback" role="status" aria-live="polite" hidden></p>
+          <div class="restore-result" id="restore-result" role="status" aria-live="polite" hidden></div>
+          <div class="reload-bar" id="reload-bar" hidden>
+            <div><strong>数据已恢复</strong><span>页面里的状态和数字可能还是旧的，刷新后继续。</span></div>
+            <button type="button" class="btn btn-small" id="reload-btn">刷新页面</button>
+          </div>
+        </section>
+
+        <!-- 02 · MCP -->
+        <section class="tool-card" id="mcp" aria-labelledby="mcp-title">
+          <header class="tool-head">
+            <div class="tool-num" aria-hidden="true">02</div>
+            <div>
+              <h2 id="mcp-title">MCP 只读连接</h2>
+              <p class="tool-lead">给支持 MCP 的本地客户端一个 stdio 服务，直接查询岗位与求职资料。不需要让 AI 访问浏览器，也不会把任何密钥交给它。</p>
+            </div>
+          </header>
+
+          <p class="tool-lead">服务直接读 <code>data/</code> 与 <code>profile/</code> 的文件，不依赖工作台服务一直运行；只提供查询工具，没有写入、投递或调用 AI 的能力。</p>
+
+          <div class="code-grid">
+            <div class="code-block">
+              <div class="code-block-head">
+                <span>在工作台目录运行（stdio）</span>
+                <button type="button" class="copy-btn" data-copy-target="mcp-command" aria-label="复制 MCP 启动命令">复制</button>
+              </div>
+              <pre><code id="mcp-command">python3 mcp_server.py</code></pre>
+            </div>
+            <div class="code-block">
+              <div class="code-block-head">
+                <span>MCP 客户端配置示例（JSON）</span>
+                <button type="button" class="copy-btn" data-copy-target="mcp-config" aria-label="复制 MCP 客户端配置">复制</button>
+              </div>
+              <pre><code id="mcp-config">正在读取当前工作台路径…</code></pre>
+            </div>
+          </div>
+
+          <p class="tool-note">配置里的脚本路径必须是本机绝对路径；换目录或换电脑后，重新复制这里的 JSON。修改客户端配置后请重启客户端。</p>
+
+          <div class="mcp-meta" id="mcp-meta">stdio · 只读 · 正在读取工具清单…</div>
+          <ul class="mcp-tools" id="mcp-tools" aria-label="MCP 可用工具">
+            <li class="mcp-tool-loading">正在读取工具清单…</li>
+          </ul>
+
+          <ul class="boundary-list">
+            <li><strong>可以读</strong><span>岗位列表与详情摘要、当前在线简历、跟进待办、投递漏斗、评估摘要、本地岗位搜索。</span></li>
+            <li><strong>不会做</strong><span>写入文件、改状态、投递、发消息，或自动调用 AI。</span></li>
+            <li><strong>不返回</strong><span>AI 配置 / API Key、采集令牌、受控 Chrome 的 Cookie。</span></li>
+          </ul>
+        </section>
+
+        <!-- 03 · Chrome 扩展 -->
+        <section class="tool-card" id="extension" aria-labelledby="extension-title">
+          <header class="tool-head">
+            <div class="tool-num" aria-hidden="true">03</div>
+            <div>
+              <h2 id="extension-title">Chrome 扩展 · 任意网页手动采集</h2>
+              <p class="tool-lead">打开一个岗位页面，点一下扩展图标，就把当前页面你看到的文字保存进工作台。BOSS、猎聘、智联、前程无忧和公司官网都能用。</p>
+            </div>
+          </header>
+
+          <p class="tool-lead">只在你点击后读取当前标签页的可见文字（最多 12000 字）、标题和 URL，再通过本机接口保存。不自动登录、不翻页、不点「立即沟通」、不提交或投递，也不读取验证码。</p>
+
+          <div class="extension-cta">
+            <div class="extension-cta-info">
+              <div class="extension-version">当前扩展 <span id="extension-version">读取中…</span> · 未发布到商店，本地加载</div>
+              <div class="path-row">
+                <code id="extension-dir">正在读取扩展目录…</code>
+                <button type="button" class="copy-btn copy-btn-light" data-copy-target="extension-dir" aria-label="复制扩展目录路径">复制路径</button>
+              </div>
+            </div>
+            <button type="button" class="btn btn-primary" id="download-extension-btn" disabled>下载扩展 zip</button>
+          </div>
+
+          <ol class="install-steps">
+            <li>
+              <div>
+                <strong>下载并解压</strong>
+                <p>点「下载扩展 zip」，解压到一个固定文件夹（里面能看到 <code>manifest.json</code>）。也可以不下载，直接在下一步加载这台电脑上的扩展目录。</p>
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>打开扩展管理页</strong>
+                <p>Chrome 地址栏输入 <code>chrome://extensions</code>，打开右上角「开发者模式」。</p>
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>加载已解压的扩展程序</strong>
+                <p>点「加载已解压的扩展程序」，选择解压出来的 <code>extension</code> 文件夹，即包含 <code>manifest.json</code> 的那一层。</p>
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>回到岗位页面点扩展</strong>
+                <p>保持工作台在运行，点工具栏里的扩展图标，再点「保存当前岗位到工作台」。弹窗会显示是新入库、已存在，或是哪里出了问题。</p>
+              </div>
+            </li>
+          </ol>
+
+          <p class="tool-note">扩展只允许访问 <code>http://127.0.0.1:8765/*</code> 与 <code>http://localhost:8765/*</code>，只申请 <code>activeTab</code>、<code>scripting</code>。如果工作台改用其他端口，需要同步修改 <code>extension/manifest.json</code> 的权限并重新加载扩展。</p>
+        </section>
+
+      </div>
+
+      <aside class="tools-side" aria-label="工作台状态与快捷入口">
+        <section class="tool-card side-card" aria-labelledby="status-title">
+          <div class="side-kicker">WORKBENCH · 当前状态</div>
+          <h2 class="side-title" id="status-title">工作台现状</h2>
+          <div id="status-body" class="status-body" aria-live="polite">
+            <div class="status-loading">正在读取工作台状态…</div>
+          </div>
+        </section>
+
+        <section class="tool-card side-card" aria-labelledby="sites-title">
+          <div class="side-kicker">PLATFORMS · 多平台</div>
+          <h2 class="side-title" id="sites-title">招聘平台登录</h2>
+          <p class="side-desc">平台账号由你自己在受控 Chrome 里登录；工作台不会代你登录、提交或投递。</p>
+          <div class="browser-pill" id="browser-state-badge">正在读取受控 Chrome 状态…</div>
+          <ul class="sites-list" id="sites-list">
+            <li class="sites-loading">正在读取平台入口…</li>
+          </ul>
+          <a class="btn btn-small side-link-btn" href="/browser">去登录 / 启动 →</a>
+        </section>
+
+        <section class="tool-card side-card side-safety" aria-labelledby="safety-title">
+          <div class="side-kicker">BOUNDARIES · 边界</div>
+          <h2 class="side-title" id="safety-title">只在本机，且只读优先</h2>
+          <ul class="safety-list">
+            <li><strong>本机</strong><span>服务只绑定 127.0.0.1；备份下载与扩展也只连本机。</span></li>
+            <li><strong>只读</strong><span>MCP 与扩展都不提供写入、投递、自动沟通或翻页。</span></li>
+            <li><strong>不碰密钥</strong><span>备份排除令牌与 AI 配置；页面不显示任何密钥值。</span></li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+
+    <footer class="tools-footer">
+      <span>求职工作台 · 数据与扩展 · 本机自用</span>
+      <a href="/">← 返回岗位库</a>
+    </footer>
+  </main>
+
+  <dialog id="restore-dialog" class="restore-dialog" aria-labelledby="restore-dialog-title">
+    <div class="restore-dialog-head">
+      <div class="dialog-kicker">RESTORE · 二次确认</div>
+      <h2 id="restore-dialog-title">确认恢复这份备份？</h2>
+      <p>恢复会改写工作台里的用户数据，请核对文件名、大小和方式。</p>
+    </div>
+    <div class="restore-dialog-body">
+      <dl class="restore-review">
+        <div><dt>文件</dt><dd id="restore-dialog-file">—</dd></div>
+        <div><dt>大小</dt><dd id="restore-dialog-size">—</dd></div>
+        <div><dt>方式</dt><dd id="restore-dialog-mode">—</dd></div>
+      </dl>
+      <p class="dialog-warning" id="restore-dialog-warning"></p>
+      <p class="dialog-hint">恢复前会自动把当前数据快照到 <code>data/backups/pre-restore-*.zip</code>，快照同样不包含采集令牌、AI 配置和 Chrome Cookie。</p>
+    </div>
+    <div class="restore-dialog-actions">
+      <button type="button" class="btn" id="restore-cancel-btn" autofocus>取消</button>
+      <button type="button" class="btn btn-danger" id="restore-confirm-btn">确认恢复</button>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <nav class="ybotnav" aria-label="移动端主导航">
+    <a class="ybot-link" href="/search"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span><span>找工作</span></a>
+    <a class="ybot-link" href="/"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2.4"/><path d="M9 7.5V5.8A1.8 1.8 0 0 1 10.8 4h2.4A1.8 1.8 0 0 1 15 5.8v1.7M3.5 12.4h17M10.5 12.4v2h3v-2"/></svg></span><span>岗位管理</span></a>
+    <a class="ybot-link" href="/resumes"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.3 3.8h7.2l4.2 4.2v12.2H6.3z"/><path d="M13.3 3.9v4.3h4.3M9.3 12h5.4M9.3 15.4h5.4M9.3 18.2h3.2"/></svg></span><span>简历</span></a>
+    <a class="ybot-link" href="/tracker"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.8" y="5.3" width="16.4" height="14.9" rx="2.4"/><path d="M7.7 3.5v4M16.3 3.5v4M3.9 10h16.2M8.2 14.1l2.1 2.1 4.6-4.4"/></svg></span><span>求职跟进</span></a>
+    <button class="ybot-link ybot-jump" type="button" data-ux-palette aria-label="快速跳转" title="快速跳转"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span><span>跳转</span></button>
+  </nav>
+
+
+  <script src="/static/tools.js"></script>
+  <script src="/static/ux.js"></script>
+</body>
+</html>

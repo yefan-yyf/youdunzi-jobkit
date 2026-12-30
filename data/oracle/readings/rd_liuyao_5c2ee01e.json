@@ -1,0 +1,942 @@
+{
+  "id": "rd_liuyao_5c2ee01e",
+  "module": "liuyao",
+  "kind": null,
+  "created_at": "2026-12-27T21:22:39+08:00",
+  "title": "六爻·水天需",
+  "profile_id": null,
+  "input": {
+    "mode": "coins",
+    "coin_lines": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ]
+    ],
+    "lines": [
+      9,
+      9,
+      7,
+      8,
+      7,
+      8
+    ],
+    "question": "铜钱图案验收：这周先核对哪两个数字？",
+    "time": {
+      "year": 2026,
+      "month": 12,
+      "day": 27,
+      "hour": 21,
+      "minute": 22
+    }
+  },
+  "board": {
+    "chart": {
+      "meta": {
+        "dayGanzhi": "乙亥",
+        "dayStem": "乙",
+        "dayBranch": "亥",
+        "dayElement": "水",
+        "dayStemElement": "木",
+        "monthBranch": "子",
+        "monthElement": "水",
+        "xunKong": [
+          "申",
+          "酉"
+        ],
+        "xunName": "甲戌旬",
+        "xunStart": "甲戌",
+        "movingPositions": [
+          1,
+          2
+        ],
+        "coinConvention": "字=阴、背=阳；一背两字=少阳(7)、两背一字=少阴(8)、三背=老阳(9)、三字=老阴(6)"
+      },
+      "primary": {
+        "name": "水天需",
+        "bits": "111010",
+        "lowerTrigram": "乾",
+        "upperTrigram": "坎",
+        "palace": "坤",
+        "palaceElement": "土",
+        "stage": "游魂",
+        "shi": 4,
+        "ying": 1,
+        "liuqinBasisPalace": "坤",
+        "liuqinBasisPalaceElement": "土",
+        "movingPositions": [
+          1,
+          2
+        ],
+        "relations": {
+          "liuChong": false,
+          "liuHe": false,
+          "sanHe": [
+            {
+              "type": "full",
+              "element": "水",
+              "center": "子",
+              "branches": [
+                "申",
+                "子",
+                "辰"
+              ],
+              "positions": [
+                1,
+                3,
+                4,
+                6
+              ],
+              "includesMoving": true
+            }
+          ]
+        },
+        "lines": [
+          {
+            "position": 1,
+            "yinYang": "阳",
+            "gan": "甲",
+            "zhi": "子",
+            "ganzhi": "甲子",
+            "wuxing": "水",
+            "liuqin": "妻财",
+            "liushen": "青龙",
+            "shiYing": "应",
+            "void": false,
+            "monthState": "旺",
+            "monthRelation": "same",
+            "monthRelationLabel": "临月建（旺）",
+            "dayRelation": "same",
+            "dayRelationLabel": "日辰同五行（扶）",
+            "flags": {
+              "void": false,
+              "monthValue": true,
+              "monthBreak": false,
+              "monthCombine": false,
+              "dayValue": false,
+              "dayClash": false,
+              "dayCombine": false,
+              "monthSameElement": true,
+              "daySameElement": true
+            },
+            "value": 9,
+            "valueName": "老阳",
+            "moving": true,
+            "coins": [
+              "背",
+              "背",
+              "背"
+            ],
+            "change": {
+              "position": 1,
+              "yinYang": "阴",
+              "gan": "丙",
+              "zhi": "辰",
+              "ganzhi": "丙辰",
+              "wuxing": "土",
+              "liuqin": "兄弟",
+              "void": false,
+              "relation": "huitouKe",
+              "relationLabel": "回头克"
+            }
+          },
+          {
+            "position": 2,
+            "yinYang": "阳",
+            "gan": "甲",
+            "zhi": "寅",
+            "ganzhi": "甲寅",
+            "wuxing": "木",
+            "liuqin": "官鬼",
+            "liushen": "朱雀",
+            "shiYing": null,
+            "void": false,
+            "monthState": "相",
+            "monthRelation": "monthGeneratesLine",
+            "monthRelationLabel": "月建生爻（相）",
+            "dayRelation": "dayGeneratesLine",
+            "dayRelationLabel": "日辰生爻",
+            "flags": {
+              "void": false,
+              "monthValue": false,
+              "monthBreak": false,
+              "monthCombine": false,
+              "dayValue": false,
+              "dayClash": false,
+              "dayCombine": true,
+              "monthSameElement": false,
+              "daySameElement": false
+            },
+            "value": 9,
+            "valueName": "老阳",
+            "moving": true,
+            "coins": [
+              "背",
+              "背",
+              "背"
+            ],
+            "change": {
+              "position": 2,
+              "yinYang": "阴",
+              "gan": "丙",
+              "zhi": "午",
+              "ganzhi": "丙午",
+              "wuxing": "火",
+              "liuqin": "父母",
+              "void": false,
+              "relation": "huaXie",
+              "relationLabel": "化泄"
+            }
+          },
+          {
+            "position": 3,
+            "yinYang": "阳",
+            "gan": "甲",
+            "zhi": "辰",
+            "ganzhi": "甲辰",
+            "wuxing": "土",
+            "liuqin": "兄弟",
+            "liushen": "勾陈",
+            "shiYing": null,
+            "void": false,
+            "monthState": "囚",
+            "monthRelation": "lineControlsMonth",
+            "monthRelationLabel": "爻克月建（囚）",
+            "dayRelation": "lineControlsDay",
+            "dayRelationLabel": "爻克日辰（耗）",
+            "flags": {
+              "void": false,
+              "monthValue": false,
+              "monthBreak": false,
+              "monthCombine": false,
+              "dayValue": false,
+              "dayClash": false,
+              "dayCombine": false,
+              "monthSameElement": false,
+              "daySameElement": false
+            },
+            "value": 7,
+            "valueName": "少阳",
+            "moving": false,
+            "coins": [
+              "字",
+              "背",
+              "字"
+            ]
+          },
+          {
+            "position": 4,
+            "yinYang": "阴",
+            "gan": "戊",
+            "zhi": "申",
+            "ganzhi": "戊申",
+            "wuxing": "金",
+            "liuqin": "子孙",
+            "liushen": "腾蛇",
+            "shiYing": "世",
+            "void": true,
+            "monthState": "休",
+            "monthRelation": "lineGeneratesMonth",
+            "monthRelationLabel": "爻生月建（休）",
+            "dayRelation": "lineGeneratesDay",
+            "dayRelationLabel": "爻生日辰（泄）",
+            "flags": {
+              "void": true,
+              "monthValue": false,
+              "monthBreak": false,
+              "monthCombine": false,
+              "dayValue": false,
+              "dayClash": false,
+              "dayCombine": false,
+              "monthSameElement": false,
+              "daySameElement": false
+            },
+            "value": 8,
+            "valueName": "少阴",
+            "moving": false,
+            "coins": [
+              "背",
+              "字",
+              "背"
+            ]
+          },
+          {
+            "position": 5,
+            "yinYang": "阳",
+            "gan": "戊",
+            "zhi": "戌",
+            "ganzhi": "戊戌",
+            "wuxing": "土",
+            "liuqin": "兄弟",
+            "liushen": "白虎",
+            "shiYing": null,
+            "void": false,
+            "monthState": "囚",
+            "monthRelation": "lineControlsMonth",
+            "monthRelationLabel": "爻克月建（囚）",
+            "dayRelation": "lineControlsDay",
+            "dayRelationLabel": "爻克日辰（耗）",
+            "flags": {
+              "void": false,
+              "monthValue": false,
+              "monthBreak": false,
+              "monthCombine": false,
+              "dayValue": false,
+              "dayClash": false,
+              "dayCombine": false,
+              "monthSameElement": false,
+              "daySameElement": false
+            },
+            "value": 7,
+            "valueName": "少阳",
+            "moving": false,
+            "coins": [
+              "字",
+              "背",
+              "字"
+            ]
+          },
+          {
+            "position": 6,
+            "yinYang": "阴",
+            "gan": "戊",
+            "zhi": "子",
+            "ganzhi": "戊子",
+            "wuxing": "水",
+            "liuqin": "妻财",
+            "liushen": "玄武",
+            "shiYing": null,
+            "void": false,
+            "monthState": "旺",
+            "monthRelation": "same",
+            "monthRelationLabel": "临月建（旺）",
+            "dayRelation": "same",
+            "dayRelationLabel": "日辰同五行（扶）",
+            "flags": {
+              "void": false,
+              "monthValue": true,
+              "monthBreak": false,
+              "monthCombine": false,
+              "dayValue": false,
+              "dayClash": false,
+              "dayCombine": false,
+              "monthSameElement": true,
+              "daySameElement": true
+            },
+            "value": 8,
+            "valueName": "少阴",
+            "moving": false,
+            "coins": [
+              "背",
+              "字",
+              "背"
+            ]
+          }
+        ],
+        "hidden": [
+          {
+            "liuqin": "父母",
+            "position": 2,
+            "gan": "乙",
+            "zhi": "巳",
+            "ganzhi": "乙巳",
+            "wuxing": "火",
+            "pureHexagram": "坤为地",
+            "under": {
+              "position": 2,
+              "liuqin": "官鬼",
+              "gan": "甲",
+              "zhi": "寅",
+              "ganzhi": "甲寅",
+              "wuxing": "木"
+            },
+            "relation": "feiShengFu",
+            "relationLabel": "飞来生伏"
+          }
+        ]
+      },
+      "changed": {
+        "name": "水山蹇",
+        "bits": "001010",
+        "lowerTrigram": "艮",
+        "upperTrigram": "坎",
+        "palace": "兑",
+        "palaceElement": "金",
+        "stage": "四世",
+        "shi": 4,
+        "ying": 1,
+        "liuqinBasisPalace": "坤",
+        "liuqinBasisPalaceElement": "土",
+        "movingPositions": [],
+        "relations": {
+          "liuChong": false,
+          "liuHe": false,
+          "sanHe": [
+            {
+              "type": "full",
+              "element": "水",
+              "center": "子",
+              "branches": [
+                "申",
+                "子",
+                "辰"
+              ],
+              "positions": [
+                1,
+                3,
+                4,
+                6
+              ],
+              "includesMoving": false
+            },
+            {
+              "type": "half",
+              "element": "火",
+              "center": "午",
+              "branches": [
+                "寅",
+                "午",
+                "戌"
+              ],
+              "positions": [
+                2,
+                5
+              ],
+              "includesMoving": false
+            }
+          ]
+        },
+        "lines": [
+          {
+            "position": 1,
+            "yinYang": "阴",
+            "gan": "丙",
+            "zhi": "辰",
+            "ganzhi": "丙辰",
+            "wuxing": "土",
+            "liuqin": "兄弟",
+            "liushen": "青龙",
+            "shiYing": "应",
+            "void": false,
+            "monthState": "囚",
+            "monthRelation": "lineControlsMonth",
+            "monthRelationLabel": "爻克月建（囚）",
+            "dayRelation": "lineControlsDay",
+            "dayRelationLabel": "爻克日辰（耗）",
+            "flags": {
+              "void": false,
+              "monthValue": false,
+              "monthBreak": false,
+              "monthCombine": false,
+              "dayValue": false,
+              "dayClash": false,
+              "dayCombine": false,
+              "monthSameElement": false,
+              "daySameElement": false
+            },
+            "fromMoving": true
+          },
+          {
+            "position": 2,
+            "yinYang": "阴",
+            "gan": "丙",
+            "zhi": "午",
+            "ganzhi": "丙午",
+            "wuxing": "火",
+            "liuqin": "父母",
+            "liushen": "朱雀",
+            "shiYing": null,
+            "void": false,
+            "monthState": "死",
+            "monthRelation": "monthControlsLine",
+            "monthRelationLabel": "月建克爻（死）",
+            "dayRelation": "dayControlsLine",
+            "dayRelationLabel": "日辰克爻",
+            "flags": {
+              "void": false,
+              "monthValue": false,
+              "monthBreak": true,
+              "monthCombine": false,
+              "dayValue": false,
+              "dayClash": false,
+              "dayCombine": false,
+              "monthSameElement": false,
+              "daySameElement": false
+            },
+            "fromMoving": true
+          },
+          {
+            "position": 3,
+            "yinYang": "阳",
+            "gan": "丙",
+            "zhi": "申",
+            "ganzhi": "丙申",
+            "wuxing": "金",
+            "liuqin": "子孙",
+            "liushen": "勾陈",
+            "shiYing": null,
+            "void": true,
+            "monthState": "休",
+            "monthRelation": "lineGeneratesMonth",
+            "monthRelationLabel": "爻生月建（休）",
+            "dayRelation": "lineGeneratesDay",
+            "dayRelationLabel": "爻生日辰（泄）",
+            "flags": {
+              "void": true,
+              "monthValue": false,
+              "monthBreak": false,
+              "monthCombine": false,
+              "dayValue": false,
+              "dayClash": false,
+              "dayCombine": false,
+              "monthSameElement": false,
+              "daySameElement": false
+            },
+            "fromMoving": false
+          },
+          {
+            "position": 4,
+            "yinYang": "阴",
+            "gan": "戊",
+            "zhi": "申",
+            "ganzhi": "戊申",
+            "wuxing": "金",
+            "liuqin": "子孙",
+            "liushen": "腾蛇",
+            "shiYing": "世",
+            "void": true,
+            "monthState": "休",
+            "monthRelation": "lineGeneratesMonth",
+            "monthRelationLabel": "爻生月建（休）",
+            "dayRelation": "lineGeneratesDay",
+            "dayRelationLabel": "爻生日辰（泄）",
+            "flags": {
+              "void": true,
+              "monthValue": false,
+              "monthBreak": false,
+              "monthCombine": false,
+              "dayValue": false,
+              "dayClash": false,
+              "dayCombine": false,
+              "monthSameElement": false,
+              "daySameElement": false
+            },
+            "fromMoving": false
+          },
+          {
+            "position": 5,
+            "yinYang": "阳",
+            "gan": "戊",
+            "zhi": "戌",
+            "ganzhi": "戊戌",
+            "wuxing": "土",
+            "liuqin": "兄弟",
+            "liushen": "白虎",
+            "shiYing": null,
+            "void": false,
+            "monthState": "囚",
+            "monthRelation": "lineControlsMonth",
+            "monthRelationLabel": "爻克月建（囚）",
+            "dayRelation": "lineControlsDay",
+            "dayRelationLabel": "爻克日辰（耗）",
+            "flags": {
+              "void": false,
+              "monthValue": false,
+              "monthBreak": false,
+              "monthCombine": false,
+              "dayValue": false,
+              "dayClash": false,
+              "dayCombine": false,
+              "monthSameElement": false,
+              "daySameElement": false
+            },
+            "fromMoving": false
+          },
+          {
+            "position": 6,
+            "yinYang": "阴",
+            "gan": "戊",
+            "zhi": "子",
+            "ganzhi": "戊子",
+            "wuxing": "水",
+            "liuqin": "妻财",
+            "liushen": "玄武",
+            "shiYing": null,
+            "void": false,
+            "monthState": "旺",
+            "monthRelation": "same",
+            "monthRelationLabel": "临月建（旺）",
+            "dayRelation": "same",
+            "dayRelationLabel": "日辰同五行（扶）",
+            "flags": {
+              "void": false,
+              "monthValue": true,
+              "monthBreak": false,
+              "monthCombine": false,
+              "dayValue": false,
+              "dayClash": false,
+              "dayCombine": false,
+              "monthSameElement": true,
+              "daySameElement": true
+            },
+            "fromMoving": false
+          }
+        ],
+        "note": "变卦六亲按本卦宫五行；变卦自己的宫/卦型/世应保留在 palace/stage/shi/ying；改卦六神为同法机械排出，主流断卦通常仅用本卦六神。"
+      }
+    },
+    "analysis": {
+      "engine": "liuyao-job-heuristic",
+      "version": "1.0.0",
+      "disclaimer": "传统六爻规则的机械启发式标签，非概率、非录用预测，不构成任何单一吉凶结论。空亡、伏藏、失令、受克、月破等只提示条件/信息/节奏状态，不等于没机会；未命中标签也不等于负面。",
+      "fixedUseSpirits": {
+        "official": {
+          "liuqin": "官鬼",
+          "meaning": "职位/录取/岗位"
+        },
+        "parent": {
+          "liuqin": "父母",
+          "meaning": "文书/表现/通知"
+        },
+        "self": {
+          "liuqin": "世爻",
+          "meaning": "自己"
+        },
+        "other": {
+          "liuqin": "应爻",
+          "meaning": "对方/招聘方"
+        }
+      },
+      "useSpirits": {
+        "official": {
+          "liuqin": "官鬼",
+          "meaning": "职位/录取/岗位",
+          "positions": [
+            2
+          ],
+          "present": true,
+          "hiddenPositions": []
+        },
+        "parent": {
+          "liuqin": "父母",
+          "meaning": "文书/表现/通知",
+          "positions": [],
+          "present": false,
+          "hiddenPositions": [
+            2
+          ]
+        },
+        "self": {
+          "position": 4,
+          "meaning": "自己",
+          "ganzhi": "戊申",
+          "liuqin": "子孙"
+        },
+        "other": {
+          "position": 1,
+          "meaning": "对方/招聘方",
+          "ganzhi": "甲子",
+          "liuqin": "妻财"
+        }
+      },
+      "signals": [
+        {
+          "id": "shiying-shi-sheng-ying",
+          "domain": "世应",
+          "tone": "neutral",
+          "label": "世生应",
+          "detail": "世 四爻 戊申金·子孙；应 初爻 甲子水·妻财。世爻生应爻：自己主动投入较多，回报仍要结合官鬼、父母与动变。",
+          "positions": [
+            4,
+            1
+          ]
+        },
+        {
+          "id": "shi-void",
+          "domain": "世爻",
+          "tone": "caution",
+          "label": "世爻旬空",
+          "detail": "四爻 戊申金·子孙 旬空：自身准备/意愿/信息可能未就绪或摇摆，建议先补齐材料与预期；空不等于没机会。",
+          "positions": [
+            4
+          ]
+        },
+        {
+          "id": "official-moving-2",
+          "domain": "官鬼",
+          "tone": "info",
+          "label": "官鬼发动",
+          "detail": "二爻 甲寅木·官鬼 发动：岗位/录取环节在推进或有变数，需跟进节点与反馈。",
+          "positions": [
+            2
+          ]
+        },
+        {
+          "id": "official-deling-2",
+          "domain": "官鬼",
+          "tone": "favorable",
+          "label": "官鬼得月令",
+          "detail": "二爻 甲寅木·官鬼 月令状态「相」：岗位/录取议题有支撑或信息较充分。",
+          "positions": [
+            2
+          ]
+        },
+        {
+          "id": "official-deri-2",
+          "domain": "官鬼",
+          "tone": "favorable",
+          "label": "日辰生扶官鬼",
+          "detail": "二爻 甲寅木·官鬼：日辰生爻，岗位/录取条件或外部支持较有利。",
+          "positions": [
+            2
+          ]
+        },
+        {
+          "id": "official-change-2",
+          "domain": "官鬼",
+          "tone": "neutral",
+          "label": "官鬼化泄",
+          "detail": "二爻 甲寅木·官鬼 动化 丙午火（父母）· 化泄：本爻生变爻：泄气/付出。",
+          "positions": [
+            2
+          ]
+        },
+        {
+          "id": "shi-ke-official-2",
+          "domain": "官鬼",
+          "tone": "neutral",
+          "label": "世克官鬼",
+          "detail": "二爻 甲寅木·官鬼 受世爻克：可主动争取/驾驭岗位，但较费心力。",
+          "positions": [
+            2,
+            4
+          ]
+        },
+        {
+          "id": "official-chong-shi-2",
+          "domain": "官鬼",
+          "tone": "caution",
+          "label": "官鬼冲世",
+          "detail": "二爻 甲寅木·官鬼 与世爻地支相冲：岗位/录取带来压力、变动或节奏冲突。",
+          "positions": [
+            2,
+            4
+          ]
+        },
+        {
+          "id": "parent-hidden",
+          "domain": "父母",
+          "tone": "caution",
+          "label": "父母不上卦（伏神）",
+          "detail": "本卦无父母，伏神见：伏神 二爻 乙巳火·父母（飞来生伏）。文书/表现/通知线索未明或未落定，建议主动补材料、确认流程；伏藏不等于没机会。",
+          "positions": [
+            2
+          ]
+        },
+        {
+          "id": "ying-moving",
+          "domain": "应爻",
+          "tone": "info",
+          "label": "应爻发动",
+          "detail": "初爻 甲子水·妻财 发动：对方/招聘方主动变化、推进或态度有变，需留意反馈。",
+          "positions": [
+            1
+          ]
+        },
+        {
+          "id": "ying-deling",
+          "domain": "应爻",
+          "tone": "info",
+          "label": "应得月令",
+          "detail": "初爻 甲子水·妻财 月令状态「旺」：对方/岗位当前较稳或条件较明确。",
+          "positions": [
+            1
+          ]
+        },
+        {
+          "id": "ying-deri",
+          "domain": "应爻",
+          "tone": "info",
+          "label": "日辰生扶应",
+          "detail": "初爻 甲子水·妻财：日辰同五行（扶），对方/招聘方有外部支持或状态较稳。",
+          "positions": [
+            1
+          ]
+        },
+        {
+          "id": "ying-change-1",
+          "domain": "应爻",
+          "tone": "caution",
+          "label": "应爻化回头克",
+          "detail": "初爻 甲子水·妻财 动化 丙辰土（兄弟）· 回头克：变爻克本爻：后续受制或易有反复。",
+          "positions": [
+            1
+          ]
+        },
+        {
+          "id": "gua-sanhe-full-水",
+          "domain": "卦象",
+          "tone": "info",
+          "label": "三合局",
+          "detail": "本卦出现三合水局（申、子、辰，爻位 1、3、4、6，含动爻）：只提示合局/牵引，是否成局仍看用神旺衰与动变。",
+          "positions": [
+            1,
+            3,
+            4,
+            6
+          ]
+        }
+      ],
+      "summary": {
+        "toneCounts": {
+          "favorable": 2,
+          "caution": 4,
+          "neutral": 3,
+          "info": 5
+        },
+        "favorableLabels": [
+          "官鬼得月令",
+          "日辰生扶官鬼"
+        ],
+        "cautionLabels": [
+          "世爻旬空",
+          "官鬼冲世",
+          "父母不上卦（伏神）",
+          "应爻化回头克"
+        ],
+        "neutralLabels": [
+          "世生应",
+          "官鬼化泄",
+          "世克官鬼"
+        ],
+        "infoLabels": [
+          "官鬼发动",
+          "应爻发动",
+          "应得月令",
+          "日辰生扶应",
+          "三合局"
+        ],
+        "note": "toneCounts 仅供界面分组/排序，不是分数，不能换算为概率；不存在由标签数量决定的录用结论。"
+      }
+    },
+    "question": "铜钱图案验收：这周先核对哪两个数字？",
+    "time": {
+      "year": 2026,
+      "month": 12,
+      "day": 27,
+      "hour": 21,
+      "minute": 22
+    },
+    "calendar": {
+      "calendarInput": {
+        "year": 2026,
+        "month": 12,
+        "day": 27,
+        "hour": 21,
+        "minute": 22
+      },
+      "datetime": "2026-12-27 21:22",
+      "timezone": "Asia/Shanghai",
+      "utcOffset": "+08:00",
+      "yearGanzhi": "丙午",
+      "monthGanzhi": "庚子",
+      "monthBranch": "子",
+      "dayGanzhi": "乙亥",
+      "timeGanzhi": "丁亥",
+      "ziRule": "子初换日 23:00",
+      "ziSect": 1,
+      "dayRule": "日柱按子初换日 23:00：EightChar.setSect(1).getDay()，与独立对象 getDayInGanZhiExact() 交叉核对",
+      "monthRule": "月支按精确节令（EightChar 月柱地支；非农历月）",
+      "solarTerm": {
+        "name": "冬至",
+        "time": "2026-12-22 04:50:14"
+      },
+      "nextSolarTerm": {
+        "name": "小寒",
+        "time": "2027-01-05 22:09:58"
+      },
+      "timeSource": "input"
+    },
+    "seed": null
+  },
+  "rule_tags": [
+    "字=阴背=阳",
+    "自下而上初→上",
+    "京房八宫世应",
+    "纳甲六亲六神",
+    "用神官鬼=职位/录取/父母=文书/表现/通知",
+    "世=自己应=对方",
+    "启发式无概率",
+    "六亲以本卦宫五行为我；变卦六亲仍按本卦宫",
+    "六神按日干起、初爻至上爻",
+    "空亡按日柱旬空",
+    "月建按精确节令；日柱按子初换日 23:00",
+    "动爻：老阴6/老阳9；静爻：少阳7/少阴8"
+  ],
+  "engine": {
+    "name": "liuyao-rules",
+    "version": "1.0.0",
+    "rule_set": "京房纳甲/用户字背口径"
+  },
+  "warnings": [],
+  "disclaimer": "本内容为传统文化趣味改编，仅供内部娱乐参考，不构成职业决策或录取预测。",
+  "local": {
+    "summary": "从六爻卦看，本卦「水天需」，变卦「水山蹇」，用神「官鬼在第2爻；世在4爻」，盘面既有支持信号，也有需留意的提醒，以官鬼为职位/录取、父母为文书/表现/通知、世爻为自己、应爻为对方，作为求职参考；不预测结果。先把问题拆成一个对方能明确回答的动作，再用可核对的岗位要求和事实材料推进。",
+    "strengths": [
+      "官鬼得月令",
+      "日辰生扶官鬼"
+    ],
+    "cautions": [
+      "世爻旬空",
+      "官鬼冲世",
+      "把卦象提示当作准备与复盘的清单，不用它替代真实面试反馈、JD 和事实证据。"
+    ],
+    "interview_tips": [
+      "把所问改写成一句可核对的问题（对象、条件、时间），再决定下一步沟通或准备。",
+      "面试前补齐材料与预期：确认岗位意向、可到岗时间，并用事实底稿核对案例",
+      "对方要求或节奏可能偏紧：先确认岗位重点，准备一个有依据的具体应对案例"
+    ],
+    "suggestions": [
+      "把本次排盘当作文化参考，与求职准备分开看待",
+      "以岗位 JD 和事实底稿为准，命理不替代真实准备",
+      "有拿不准的判断时，回到事实与证据再决定"
+    ]
+  },
+  "ai": {
+    "enabled": false,
+    "status": "off",
+    "text": "",
+    "model": "",
+    "at": null,
+    "error": ""
+  },
+  "question": "铜钱图案验收：这周先核对哪两个数字？",
+  "job_id": "fake-job-01",
+  "job_label": "短视频内容运营（虚构示例）"
+}

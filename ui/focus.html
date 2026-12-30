@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>油墩子求职工作台 · 单岗决策</title>
+<link rel="icon" href="/static/youdunzi-cat.jpg">
+<link rel="stylesheet" href="/static/focus.css">
+<link rel="stylesheet" href="/static/oracle.css">
+<link rel="stylesheet" href="/static/focus-library.css">
+<link rel="stylesheet" href="/static/job-update.css">
+<script src="/static/ux.js" defer></script>
+<script src="/static/oracle.js" defer></script>
+<script src="/static/focus-library.js" defer></script>
+<script src="/static/job-update.js" defer></script>
+<script src="/static/focus-app.js" defer></script>
+</head>
+<body class="fd-body">
+<a class="fd-skip" href="#fd-main">跳到主要内容</a>
+<div class="fd-app">
+  <aside class="fd-side yside" aria-label="主导航与岗位队列侧栏">
+    <a class="yside-brand" href="/" aria-label="油墩子求职工作台 · 岗位管理首页">
+      <span class="yside-logo"><img src="/static/youdunzi-cat.jpg" alt="油墩子求职工作台标识：橘猫、蒲扇与茶壶" width="76" height="76"></span>
+      <span class="yside-brandtext">
+        <strong>油墩子</strong>
+        <span>求职工作台</span>
+        <small>本地版 · 不自动投递</small>
+      </span>
+    </a>
+
+    <p class="yside-label"><span>工作区</span><small>WORKSPACE</small></p>
+
+    <nav class="yside-nav fd-primarynav" aria-label="主导航">
+      <a class="yside-link" href="/search"><span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span><span class="yside-txt"><strong>找工作</strong><small>搜岗位 · AI 初筛 · 多平台</small></span></a>
+      <a class="yside-link is-on" href="/" aria-current="page"><span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="7.5" width="17" height="12" rx="2.4"/><path d="M9 7.5V5.8A1.8 1.8 0 0 1 10.8 4h2.4A1.8 1.8 0 0 1 15 5.8v1.7M3.5 12.4h17M10.5 12.4v2h3v-2"/></svg></span><span class="yside-txt"><strong>岗位管理</strong><small>岗位库 · 证据 · 回收站</small></span></a>
+      <a class="yside-link" href="/resumes"><span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.3 3.8h7.2l4.2 4.2v12.2H6.3z"/><path d="M13.3 3.9v4.3h4.3M9.3 12h5.4M9.3 15.4h5.4M9.3 18.2h3.2"/></svg></span><span class="yside-txt"><strong>简历</strong><small>底稿库 · 定制工坊 · 事实账本</small></span></a>
+      <a class="yside-link" href="/tracker"><span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.8" y="5.3" width="16.4" height="14.9" rx="2.4"/><path d="M7.7 3.5v4M16.3 3.5v4M3.9 10h16.2M8.2 14.1l2.1 2.1 4.6-4.4"/></svg></span><span class="yside-txt"><strong>求职跟进</strong><small>跟进 · 面试 · 漏斗</small></span></a>
+    </nav>
+
+    <div class="fd-side-intro">
+      <p class="fd-kicker"><span class="fd-kicker-dot" aria-hidden="true"></span>YOUR QUEUE</p>
+      <h2 class="fd-side-title">岗位队列</h2>
+    </div>
+
+    <nav class="fd-queue" id="fd-queue" aria-label="切换岗位队列"></nav>
+
+    <div class="yside-spacer" aria-hidden="true"></div>
+    <button class="yside-kbtn" type="button" data-ux-palette aria-haspopup="dialog" aria-label="快速跳转到其他页面" title="快速跳转到其他页面（⌘K）">快速跳转 <kbd aria-hidden="true">⌘K</kbd></button>
+
+    <div class="fd-side-foot">
+      <div class="fd-side-links">
+        <a href="/review">简历工坊 <span aria-hidden="true">↗</span></a>
+        <a href="/trash">回收站 <span aria-hidden="true">↗</span></a>
+        <a href="/evidence">岗位证据 <span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="fd-side-note"><span class="fd-mini-dot" aria-hidden="true"></span>本地保存 · 不自动投递</p>
+      <p class="fd-side-disclaimer">单岗阅读区只读，不会自动修改岗位状态或投递；岗位库的新增、改状态/备注与移入回收站只在你的明确操作下发生，也不会发送消息。</p>
+    </div>
+    <p class="yside-foot"><strong>本地模式 · 不自动投递</strong><small>资料保存在这台电脑</small></p>
+  </aside>
+
+  <div class="fd-shell">
+    <header class="fd-topbar">
+      <div class="fd-topbar-left">
+        <a class="fd-mobile-brand" href="/" aria-label="油墩子求职工作台 · 单岗决策首页">
+          <img src="/static/youdunzi-cat.jpg" alt="" width="32" height="32">
+          <span>油墩子<span class="fd-mobile-brand-sub">求职工作台</span></span>
+        </a>
+        <span class="fd-breadcrumb"><span class="fd-breadcrumb-root">岗位管理</span><span class="fd-slash" aria-hidden="true">/</span><span>单岗决策</span></span>
+        <span class="fd-focus-pill">单岗专注</span>
+      </div>
+      <div class="fd-topbar-right">
+        <form class="fd-search" id="fd-search-form" role="search">
+          <svg class="fd-search-icon" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><circle cx="10.8" cy="10.8" r="6.3" fill="none" stroke="currentColor" stroke-width="1.7"></circle><path d="M15.4 15.4 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path></svg>
+          <label class="fd-sr-only" for="fd-search-input">在岗位队列中搜索</label>
+          <input id="fd-search-input" name="q" type="search" autocomplete="off" placeholder="筛选本页岗位队列…" aria-describedby="fd-search-help">
+          <span id="fd-search-help" class="fd-sr-only">输入可筛选左侧岗位，按回车打开第一条匹配结果。</span>
+        </form>
+        <button class="fd-kjump" type="button" data-ux-palette aria-haspopup="dialog" aria-label="快速跳转到其他页面" title="快速跳转到其他页面（⌘K）">快速跳转 <kbd class="fd-kbd" aria-hidden="true">⌘K</kbd></button>
+        <select class="fd-mobile-picker" id="fd-mobile-picker" aria-label="切换岗位"></select>
+        <button class="fd-demo-pill" id="fd-info-btn" type="button" aria-haspopup="dialog" aria-controls="fd-info-dialog" data-info-open><span class="fd-demo-dot" aria-hidden="true"></span>只读说明</button>
+        <details class="tb-settings fd-settings">
+          <summary class="fd-setbtn" aria-haspopup="menu"><span class="fd-set-full">设置与工具</span><span class="fd-set-short">设置</span><span class="fd-set-caret" aria-hidden="true">▾</span></summary>
+          <div class="fd-settings-menu" role="menu" aria-label="设置与工具">
+            <a role="menuitem" href="/ai"><strong>AI 设置</strong><small>模型 · 连接测试 · 调用日志</small></a>
+            <a role="menuitem" href="/browser"><strong>平台登录</strong><small>受控 Chrome · 只做采集与预填</small></a>
+            <a role="menuitem" href="/tools"><strong>数据与工具</strong><small>备份 · MCP · Chrome 扩展</small></a>
+            <a role="menuitem" href="/onboarding"><strong>新手指引</strong><small>从 0 到第一条跟进</small></a>
+          </div>
+        </details>
+      </div>
+    </header>
+
+    <main class="fd-main" id="fd-main" tabindex="-1">
+      <section class="fl-panel" id="fd-library" aria-labelledby="fl-title">
+        <div class="fl-head">
+          <div class="fl-head-title">
+            <p class="fl-kicker"><span aria-hidden="true">◈</span> JOB LIBRARY · 全部岗位</p>
+            <h1 class="fl-title" id="fl-title">岗位库</h1>
+            <p class="fl-sub">全部岗位都在这里：筛选、搜索、添加、改状态与备注、移入回收站、导出 CSV，或进入完整岗位页。单岗共读与证据对照就在下方。</p>
+          </div>
+          <div class="fl-head-actions">
+            <button class="fl-btn fl-btn-primary" type="button" id="fl-open-add" aria-haspopup="dialog" aria-controls="fl-add-dialog">＋ 添加岗位</button>
+            <a class="fl-btn" href="/api/export.csv" id="fl-export-link" download>导出 CSV</a>
+            <button class="fl-btn fl-toggle" type="button" id="fl-toggle" aria-expanded="true" aria-controls="fl-body">收起岗位库 ▴</button>
+          </div>
+        </div>
+
+        <div id="job-update-mount"></div>
+
+        <div class="fl-body" id="fl-body">
+          <div class="fl-stats" id="fl-stats" aria-label="岗位统计"><span class="fl-stat-skeleton">正在统计岗位库…</span></div>
+          <div class="fl-next" id="fl-next" aria-live="polite"></div>
+
+          <div class="fl-controls">
+            <div class="fl-search-row">
+              <label class="fl-sr-only" for="fl-search">搜索全部岗位</label>
+              <svg class="fl-search-icon" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><circle cx="10.8" cy="10.8" r="6.3" fill="none" stroke="currentColor" stroke-width="1.7"></circle><path d="M15.4 15.4 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path></svg>
+              <input class="fl-search" id="fl-search" type="search" autocomplete="off" placeholder="搜索岗位名、公司、城市、薪资、标签或 JD 摘要…" aria-describedby="fl-list-summary">
+            </div>
+            <div class="fl-filter-row">
+              <span class="fl-filter-label">状态</span>
+              <div class="fl-chips" id="fl-status-filters" role="group" aria-label="按状态筛选"></div>
+            </div>
+            <div class="fl-filter-row">
+              <span class="fl-filter-label">粗筛</span>
+              <div class="fl-chips" id="fl-rule-filters" role="group" aria-label="按粗筛结果筛选"></div>
+            </div>
+            <div class="fl-filter-row fl-selects">
+              <label>时间 <select id="fl-time-filter"><option value="">全部时间</option><option value="post7">近 7 天发布</option><option value="post30">近 30 天发布</option><option value="seen7">近 7 天采集</option><option value="seen30">近 30 天采集</option></select></label>
+              <label>城市 <select id="fl-city-filter"><option value="">全部城市</option></select></label>
+              <button type="button" class="fl-clear" id="fl-clear" data-action="clear-filter" hidden>清空筛选</button>
+            </div>
+            <p class="fl-summary" id="fl-list-summary" role="status" aria-live="polite">正在读取岗位库…</p>
+          </div>
+
+          <div class="fl-list" id="fl-job-list" tabindex="0" aria-label="全部岗位列表"></div>
+        </div>
+      </section>
+
+      <div class="fd-grid">
+        <section class="fd-center" id="fd-center" aria-label="当前岗位决策">
+          <div class="fd-skeleton-card" role="status"><span class="fd-spinner" aria-hidden="true"></span><p>正在整理这一岗的页面…</p></div>
+        </section>
+        <aside class="fd-right" id="fd-right" aria-label="证据与下一步" tabindex="-1">
+          <div class="fd-skeleton-card fd-skeleton-side" role="status"><span class="fd-spinner" aria-hidden="true"></span><p>正在读取已有记录…</p></div>
+        </aside>
+      </div>
+      <p class="fd-bottom-note"><span class="fd-bottom-mark" aria-hidden="true">○</span> <span>这里只陈列记录里的东西、标注出处与未知；结论由你判断。本页只读，不会自动修改岗位状态或投递，也不会发送消息；岗位库的改动只在你的明确操作下发生。<button class="fd-foot-info" type="button" data-info-open>只读说明</button></span></p>
+    </main>
+  </div>
+</div>
+
+<nav class="fd-botnav" aria-label="移动端主导航">
+  <a class="fd-bot-link" href="/search"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span><span>找工作</span></a>
+  <a class="fd-bot-link is-on" href="/" aria-current="page"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2.4"/><path d="M9 7.5V5.8A1.8 1.8 0 0 1 10.8 4h2.4A1.8 1.8 0 0 1 15 5.8v1.7M3.5 12.4h17M10.5 12.4v2h3v-2"/></svg></span><span>岗位管理</span></a>
+  <a class="fd-bot-link" href="/resumes"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.3 3.8h7.2l4.2 4.2v12.2H6.3z"/><path d="M13.3 3.9v4.3h4.3M9.3 12h5.4M9.3 15.4h5.4M9.3 18.2h3.2"/></svg></span><span>简历</span></a>
+  <a class="fd-bot-link" href="/tracker"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.8" y="5.3" width="16.4" height="14.9" rx="2.4"/><path d="M7.7 3.5v4M16.3 3.5v4M3.9 10h16.2M8.2 14.1l2.1 2.1 4.6-4.4"/></svg></span><span>求职跟进</span></a>
+  <button class="fd-bot-link fd-bot-jump" type="button" data-ux-palette aria-haspopup="dialog" aria-label="快速跳转到其他页面" title="快速跳转"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span><span>跳转</span></button>
+</nav>
+
+<dialog class="fd-dialog" id="fd-info-dialog" aria-labelledby="fd-dialog-title" aria-describedby="fd-dialog-desc" aria-modal="true">
+  <div class="fd-dialog-head">
+    <p class="fd-kicker"><span class="fd-kicker-dot" aria-hidden="true"></span>READ-ONLY NOTE</p>
+    <h2 id="fd-dialog-title">单岗阅读区只读</h2>
+    <button class="fd-dialog-close" id="fd-dialog-close" type="button" aria-label="关闭只读说明">×</button>
+  </div>
+  <div class="fd-dialog-body">
+    <p id="fd-dialog-desc">这一页把岗位库、岗位队列、单岗阅读和证据对照放在一起：先选一岗，再看原文，最后对照证据、建议与下一步。全部岗位的筛选、添加、改状态与备注、移入回收站也都在上方「岗位库」里。</p>
+    <ul>
+      <li><strong>单岗阅读区只读，不改记录：</strong>切换岗位、搜索队列、展开原文与判断说明可用；单岗阅读区不会自动修改岗位状态、创建定制简历、发送消息或投递。需要变更时，请在「岗位库」里明确操作并保存，或到完整岗位页由你确认。</li>
+      <li><strong>岗位库操作由你触发：</strong>添加岗位、保存状态/备注、移入回收站只在点击保存或确认后发出一次请求；移入回收站前有确认弹窗，记录可在回收站恢复；不会自动投递或发送消息。</li>
+      <li><strong>分数保留来源：</strong>岗位队列里的「岗位分」是岗位记录里的 job.score；右侧「证据分」来自已保存的证据评估。两者口径独立；缺少证据评估时，不会用岗位分替代证据分。</li>
+    </ul>
+    <div class="fd-dialog-actions">
+      <a class="fd-btn-primary" href="#fd-library" id="fd-dialog-library">查看全部岗位 <span aria-hidden="true">→</span></a>
+      <button class="fd-btn-ghost" id="fd-dialog-done" type="button">知道了</button>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="fd-dialog fl-dialog" id="fl-add-dialog" aria-labelledby="fl-add-title" aria-modal="true">
+  <div class="fd-dialog-head">
+    <p class="fd-kicker"><span class="fd-kicker-dot" aria-hidden="true"></span>ADD JOB</p>
+    <h2 id="fl-add-title">收一个岗位</h2>
+    <button class="fd-dialog-close" id="fl-add-close" type="button" aria-label="关闭添加岗位">×</button>
+  </div>
+  <form id="fl-add-form" class="fl-form" novalidate>
+    <div class="fd-dialog-body">
+      <p class="fl-form-hint">贴岗位链接或 JD 正文，也可以一起填公司、职位、城市等。添加只保存这一条记录，不改其它岗位，也不会自动投递。</p>
+      <label for="fl-add-url">岗位链接</label>
+      <input id="fl-add-url" name="url" type="url" autocomplete="off" placeholder="https://…">
+      <div class="fl-form-grid">
+        <label>职位名称<input id="fl-add-title-input" name="title" type="text" autocomplete="off"></label>
+        <label>公司<input id="fl-add-company" name="company" type="text" autocomplete="off"></label>
+        <label>城市<input id="fl-add-location" name="location" type="text" autocomplete="off" placeholder="上海 / 杭州…"></label>
+        <label>薪资<input id="fl-add-salary" name="salary" type="text" autocomplete="off"></label>
+        <label>来源<input id="fl-add-source" name="source" type="text" autocomplete="off" placeholder="BOSS / 猎聘 / 内推…"></label>
+        <label>发布日期<input id="fl-add-posted-at" name="posted_at" type="date"></label>
+      </div>
+      <label for="fl-add-text">JD 正文</label>
+      <textarea id="fl-add-text" name="text" rows="6" placeholder="粘贴岗位职责与要求；只贴链接时本机会尝试抓取，抓不到再补正文。"></textarea>
+      <p class="fl-form-error" id="fl-add-error" role="alert" hidden></p>
+      <div class="fd-dialog-actions">
+        <button class="fl-btn fl-btn-primary" id="fl-add-submit" type="submit">收进岗位库</button>
+        <button class="fl-btn" id="fl-add-cancel" type="button">取消</button>
+      </div>
+    </div>
+  </form>
+</dialog>
+
+<dialog class="fd-dialog fl-dialog" id="fl-trash-dialog" aria-labelledby="fl-trash-title" aria-modal="true">
+  <div class="fd-dialog-head">
+    <p class="fd-kicker"><span class="fd-kicker-dot" aria-hidden="true"></span>MOVE TO TRASH</p>
+    <h2 id="fl-trash-title">移入回收站？</h2>
+    <button class="fd-dialog-close" id="fl-trash-close" type="button" aria-label="关闭移入回收站确认">×</button>
+  </div>
+  <div class="fd-dialog-body">
+    <p>将把 <strong id="fl-trash-job-title"></strong>（<span id="fl-trash-job-company"></span> · <span id="fl-trash-job-id"></span>）移入回收站。</p>
+    <ul>
+      <li>可恢复：不会永久删除，记录可在 <a href="/trash">回收站</a> 里恢复。</li>
+      <li>关联的评估报告、定制简历和跟进记录保留，不随岗位一起移动。</li>
+      <li>确认后只发一次请求；取消或按 Esc 不会改动任何记录。</li>
+    </ul>
+    <p class="fl-form-error" id="fl-trash-error" role="alert" hidden></p>
+    <div class="fd-dialog-actions">
+      <button class="fl-btn fl-btn-danger" id="fl-trash-confirm" type="button">确认移入回收站</button>
+      <button class="fl-btn" id="fl-trash-cancel" type="button">取消</button>
+    </div>
+  </div>
+</dialog>
+
+<div class="fl-toast" id="fl-toast" role="status" aria-live="polite" hidden></div>
+<div class="fd-sr-only" id="fd-live" aria-live="polite" aria-atomic="true"></div>
+<noscript><div class="fd-noscript">本页需要 JavaScript 才能切换岗位、读取岗位库与操作。岗位数据仍保存在这台电脑的 data 目录里，不会丢失。</div></noscript>
+</body>
+</html>

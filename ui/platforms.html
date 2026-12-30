@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>多平台补搜 · 油墩子求职工作台</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/ux.css">
+  <link rel="stylesheet" href="/static/platforms.css">
+  <link rel="stylesheet" href="/static/shell.css">
+</head>
+<body class="pf-page y-app">
+<div class="app-shell">
+  <aside class="yside" aria-label="工作区导航">
+    <a class="yside-brand" href="/">
+      <img class="yside-logo" src="/static/youdunzi-cat.jpg" width="512" height="512" alt="油墩子的猫">
+      <span class="yside-brandtext"><strong>油墩子</strong><span>求职工作台</span><small>本地版 · 不自动投递</small></span>
+    </a>
+    <div class="yside-label"><span>工作区</span><small>WORKSPACE</small></div>
+    <nav class="yside-nav" aria-label="主导航">
+        <a class="yside-link is-on" href="/search" aria-current="page">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span>
+          <span class="yside-txt"><strong>找工作</strong><small>搜岗位 · AI 初筛 · 多平台</small></span>
+        </a>
+        <a class="yside-link" href="/">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2.4"/><path d="M9 7.5V5.8A1.8 1.8 0 0 1 10.8 4h2.4A1.8 1.8 0 0 1 15 5.8v1.7M3.5 12.4h17M10.5 12.4v2h3v-2"/></svg></span>
+          <span class="yside-txt"><strong>岗位管理</strong><small>岗位库 · 证据 · 回收站</small></span>
+        </a>
+        <a class="yside-link" href="/resumes">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.3 3.8h7.2l4.2 4.2v12.2H6.3z"/><path d="M13.3 3.9v4.3h4.3M9.3 12h5.4M9.3 15.4h5.4M9.3 18.2h3.2"/></svg></span>
+          <span class="yside-txt"><strong>简历</strong><small>底稿库 · 定制工坊 · 事实账本</small></span>
+        </a>
+        <a class="yside-link" href="/tracker">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.8" y="5.3" width="16.4" height="14.9" rx="2.4"/><path d="M7.7 3.5v4M16.3 3.5v4M3.9 10h16.2M8.2 14.1l2.1 2.1 4.6-4.4"/></svg></span>
+          <span class="yside-txt"><strong>求职跟进</strong><small>跟进 · 面试 · 漏斗</small></span>
+        </a>
+    </nav>
+    <div class="yside-spacer"></div>
+    <button class="yside-kbtn" type="button" data-ux-palette>快速跳转 <kbd>⌘K</kbd></button>
+    <div class="yside-foot"><strong>本地模式 · 不自动投递</strong><small>资料保存在这台电脑</small></div>
+  </aside>
+  <div class="main-col">
+    <header class="topbar">
+    <div class="topbar-inner">
+      <a class="tb-brand" href="/" aria-label="油墩子求职工作台 首页">
+        <img class="tb-brand-mark" src="/static/youdunzi-cat.jpg" width="512" height="512" alt="" aria-hidden="true">
+        <span class="tb-brand-text">油墩子求职工作台</span>
+      </a>
+      <div class="tb-context"><span class="tb-section">找工作</span><span class="tb-slash" aria-hidden="true">/</span><span class="tb-page">多平台补搜</span></div>
+      <nav class="top-actions" aria-label="快捷操作">
+        
+        <button class="tb-kbtn" type="button" data-ux-palette aria-label="快速跳转" title="快速跳转（⌘K）"><span class="tb-kbtn-ico" aria-hidden="true">⌕</span><span class="tb-kbtn-txt">快速跳转</span><kbd>⌘K</kbd></button>
+        <details class="tb-settings">
+            <summary class="tb-setbtn" aria-label="设置与工具菜单">设置与工具<span class="tb-caret" aria-hidden="true">▾</span></summary>
+            <div class="tb-menu">
+              <div class="tb-menu-title">设置与工具</div>
+              <a href="/ai"><strong>AI 设置</strong><small>模型、接口与调用日志</small></a>
+              <a href="/browser"><strong>平台登录</strong><small>受控 Chrome 登录与只读采集</small></a>
+              <a href="/tools"><strong>数据与工具</strong><small>备份恢复、MCP、Chrome 扩展</small></a>
+              <a href="/onboarding"><strong>新手指引</strong><small>六步上手进度</small></a>
+              <div class="tb-menu-foot">本地模式 · 不自动投递</div>
+            </div>
+          </details>
+      </nav>
+    </div>
+  </header>
+    <div class="ysubbar" aria-label="本组导航">
+    <div class="ysubbar-inner">
+      <nav class="ysubnav" aria-label="本组页面">
+        <a class="ysub-link" href="/search">搜岗位</a>
+        <a class="ysub-link" href="/screening">AI 初筛</a>
+        <a class="ysub-link is-on" href="/platforms" aria-current="page">多平台</a>
+      </nav>
+      <div class="ysub-aux"><a class="ysub-auxlink" href="/browser">平台登录</a></div>
+    </div>
+  </div>
+    <main class="wrap pf-wrap">
+    <section class="pf-hero" aria-labelledby="pf-hero-title">
+      <div class="pf-kicker">找工作 · 多平台补搜</div>
+      <h1 id="pf-hero-title">多平台补搜</h1>
+      <p class="pf-hero-sub">
+        在你已登录的受控 Chrome 里，读取<strong>猎聘 / 智联招聘 / 前程无忧</strong>的搜索列表卡片，先预览、再勾选保存到岗位库。
+        只读列表文本，<strong>不点沟通、不自动投递、不自动登录、不绕过验证码</strong>。BOSS 的搜索与翻页仍用「搜岗位」。
+      </p>
+      <div class="pf-hero-tags" aria-hidden="true">
+        <span>猎聘</span><span>智联招聘</span><span>前程无忧</span>
+      </div>
+    </section>
+
+    <div class="pf-boot" id="pf-boot" role="alert" hidden></div>
+
+    <section class="pf-card" aria-labelledby="pf-search-title">
+      <div class="pf-card-head">
+        <div>
+          <span class="pf-step">STEP 01</span>
+          <h2 id="pf-search-title">选平台，打开搜索列表</h2>
+        </div>
+        <span class="pf-hint pf-head-hint">只打开搜索结果页；登录、验证码和筛选由你在 Chrome 里完成。</span>
+      </div>
+
+      <form id="pf-search-form" novalidate autocomplete="off">
+        <div class="pf-grid">
+          <div class="pf-field">
+            <label for="pf-platform">招聘平台</label>
+            <select id="pf-platform" name="platform">
+              <option value="liepin">猎聘</option>
+              <option value="zhaopin">智联招聘</option>
+              <option value="51job">前程无忧</option>
+            </select>
+            <p class="pf-field-hint" id="pf-platform-note">平台配置从本地 API 读取。</p>
+          </div>
+          <div class="pf-field pf-field-kw">
+            <label for="pf-keyword">搜索关键词</label>
+            <input id="pf-keyword" name="keyword" type="text" maxlength="60"
+                   placeholder="如：抖音运营" spellcheck="false" autocomplete="off">
+            <p class="pf-field-hint">一次一个关键词；多个方向可以分几次读取。</p>
+          </div>
+          <div class="pf-field">
+            <label for="pf-city">城市</label>
+            <input id="pf-city" name="city" type="text" maxlength="20" list="pf-city-list"
+                   placeholder="如：上海（留空 = 全国）" spellcheck="false" autocomplete="off">
+            <datalist id="pf-city-list"></datalist>
+            <p class="pf-field-hint">已收录城市用平台编码；没收录的会把城市名拼进关键词。</p>
+          </div>
+        </div>
+
+        <div class="pf-actions">
+          <button class="btn btn-primary" type="submit" id="pf-open">打开搜索结果页</button>
+          <span class="pf-hint">会在受控 Chrome 里新开一个标签页，不会自动登录，也不会自动开始读取。</span>
+        </div>
+        <p class="pf-msg" id="pf-open-msg" role="status" aria-live="polite" hidden></p>
+      </form>
+
+      <div class="pf-divider" role="separator"></div>
+
+      <div class="pf-subhead">
+        <div>
+          <span class="pf-step pf-step-quiet">STEP 02</span>
+          <h3 id="pf-tabs-title">你在 Chrome 里登录 / 过验证码，然后读当前页</h3>
+        </div>
+        <button class="btn btn-small" type="button" id="pf-refresh-tabs">刷新标签页</button>
+      </div>
+
+      <ol class="pf-howto">
+        <li>在受控 Chrome 里自己扫码登录、完成验证码，确认页面停在<strong>搜索结果列表页</strong>。</li>
+        <li>回到本页选那个标签页（默认按平台匹配），点「读取当前页」。只读卡片文本和链接，不点卡片、不点沟通。</li>
+        <li>检查下方预览的标题、公司、原文和链接，勾选后再保存；候选没把握就自己点开原始链接核对。</li>
+      </ol>
+
+      <div class="pf-tabs-row">
+        <label for="pf-tab">受控 Chrome 标签页</label>
+        <select id="pf-tab" aria-labelledby="pf-tabs-title">
+          <option value="">自动：按所选平台匹配第一个标签页</option>
+        </select>
+      </div>
+      <p class="pf-field-hint" id="pf-tab-hint" role="status" aria-live="polite">正在读取受控 Chrome 的标签页…</p>
+
+      <div class="pf-collect-row">
+        <button class="btn btn-primary" type="button" id="pf-collect">读取当前页</button>
+        <div class="pf-inline-field">
+          <label for="pf-scrolls">向下加载</label>
+          <select id="pf-scrolls">
+            <option value="0">不滚动（只读当前屏）</option>
+            <option value="1" selected>滚动 1 次</option>
+            <option value="2">滚动 2 次</option>
+            <option value="3">滚动 3 次</option>
+          </select>
+        </div>
+        <span class="pf-hint">每次约一屏、隔约 1 秒，只向下滚动，不点任何东西。</span>
+      </div>
+      <p class="pf-msg" id="pf-collect-msg" role="status" aria-live="polite" hidden></p>
+    </section>
+
+    <section class="pf-card" id="pf-preview-card" aria-labelledby="pf-preview-title" hidden>
+      <div class="pf-card-head">
+        <div>
+          <span class="pf-step">STEP 03</span>
+          <h2 id="pf-preview-title">预览并勾选</h2>
+        </div>
+        <span class="pf-hint pf-head-hint">勾选只保存在这次采集记录里，点按钮后才进岗位库。</span>
+      </div>
+
+      <div class="pf-preview-head">
+        <div>
+          <h3 class="pf-run-title" id="pf-run-title"></h3>
+          <p class="pf-run-meta" id="pf-run-meta"></p>
+          <p class="pf-run-note" id="pf-run-note" hidden></p>
+        </div>
+        <label class="pf-checkline" for="pf-select-all">
+          <input type="checkbox" id="pf-select-all">
+          <span>全选可保存的</span>
+        </label>
+      </div>
+
+      <ul class="pf-records" id="pf-records" aria-label="采集到的岗位列表"></ul>
+
+      <div class="pf-import-bar">
+        <button class="btn btn-primary" type="button" id="pf-import" disabled>保存选中的到岗位库</button>
+        <span class="pf-hint" id="pf-import-hint" role="status">先勾选要保存的岗位。</span>
+      </div>
+      <p class="pf-msg" id="pf-import-msg" role="status" aria-live="polite" hidden></p>
+      <p class="pf-hint pf-import-note">
+        保存的是搜索列表的卡片摘要（会标注「待补完整 JD」），不是完整职位描述；不会因为保存而打开详情、沟通或投递。
+      </p>
+    </section>
+
+    <section class="pf-card" aria-labelledby="pf-history-title">
+      <div class="pf-card-head">
+        <div>
+          <span class="pf-step pf-step-quiet">HISTORY</span>
+          <h2 id="pf-history-title">本机采集记录</h2>
+        </div>
+        <span class="pf-hint pf-head-hint">存在 data/platform_runs/；只删预览，不影响已经入库的岗位。</span>
+      </div>
+      <ul class="pf-runs" id="pf-runs">
+        <li class="pf-empty">还没有读到采集记录。</li>
+      </ul>
+      <p class="pf-msg" id="pf-history-msg" role="status" aria-live="polite" hidden></p>
+    </section>
+
+    <section class="pf-safety" aria-labelledby="pf-safety-title">
+      <h2 id="pf-safety-title">只读边界</h2>
+      <ul>
+        <li><strong>不自动登录、不碰验证码</strong>：登录、扫码、滑块验证都由你在受控 Chrome 里完成。</li>
+        <li><strong>不点卡片、不点沟通、不投递</strong>：这里只读取列表 DOM 文本，最多向下滚动几屏加载更多卡片。</li>
+        <li><strong>只存本地</strong>：采集记录在 data/platform_runs/，不写 cookie、token 或整页 HTML；原文与链接供你复核，确认勾选后才进入岗位库。</li>
+      </ul>
+    </section>
+
+    <footer class="pf-footer">本地求职工作台 · 多平台只读采集 · 只在本机运行</footer>
+  </main>
+    </div>
+  </div>
+
+  <nav class="ybotnav" aria-label="移动端主导航">
+    <a class="ybot-link is-on" href="/search" aria-current="page"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span><span>找工作</span></a>
+    <a class="ybot-link" href="/"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2.4"/><path d="M9 7.5V5.8A1.8 1.8 0 0 1 10.8 4h2.4A1.8 1.8 0 0 1 15 5.8v1.7M3.5 12.4h17M10.5 12.4v2h3v-2"/></svg></span><span>岗位管理</span></a>
+    <a class="ybot-link" href="/resumes"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.3 3.8h7.2l4.2 4.2v12.2H6.3z"/><path d="M13.3 3.9v4.3h4.3M9.3 12h5.4M9.3 15.4h5.4M9.3 18.2h3.2"/></svg></span><span>简历</span></a>
+    <a class="ybot-link" href="/tracker"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.8" y="5.3" width="16.4" height="14.9" rx="2.4"/><path d="M7.7 3.5v4M16.3 3.5v4M3.9 10h16.2M8.2 14.1l2.1 2.1 4.6-4.4"/></svg></span><span>求职跟进</span></a>
+    <button class="ybot-link ybot-jump" type="button" data-ux-palette aria-label="快速跳转" title="快速跳转"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span><span>跳转</span></button>
+  </nav>
+
+
+  <script src="/static/platforms.js"></script>
+  <script src="/static/ux.js"></script>
+</body>
+</html>

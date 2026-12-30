@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>事实账本 · 油墩子求职工作台</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/ux.css">
+  <link rel="stylesheet" href="/static/facts.css">
+  <link rel="stylesheet" href="/static/shell.css">
+</head>
+<body class="y-app">
+<div class="app-shell">
+  <aside class="yside" aria-label="工作区导航">
+    <a class="yside-brand" href="/">
+      <img class="yside-logo" src="/static/youdunzi-cat.jpg" width="512" height="512" alt="油墩子的猫">
+      <span class="yside-brandtext"><strong>油墩子</strong><span>求职工作台</span><small>本地版 · 不自动投递</small></span>
+    </a>
+    <div class="yside-label"><span>工作区</span><small>WORKSPACE</small></div>
+    <nav class="yside-nav" aria-label="主导航">
+        <a class="yside-link" href="/search">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span>
+          <span class="yside-txt"><strong>找工作</strong><small>搜岗位 · AI 初筛 · 多平台</small></span>
+        </a>
+        <a class="yside-link" href="/">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2.4"/><path d="M9 7.5V5.8A1.8 1.8 0 0 1 10.8 4h2.4A1.8 1.8 0 0 1 15 5.8v1.7M3.5 12.4h17M10.5 12.4v2h3v-2"/></svg></span>
+          <span class="yside-txt"><strong>岗位管理</strong><small>岗位库 · 证据 · 回收站</small></span>
+        </a>
+        <a class="yside-link is-on" href="/resumes" aria-current="page">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.3 3.8h7.2l4.2 4.2v12.2H6.3z"/><path d="M13.3 3.9v4.3h4.3M9.3 12h5.4M9.3 15.4h5.4M9.3 18.2h3.2"/></svg></span>
+          <span class="yside-txt"><strong>简历</strong><small>底稿库 · 定制工坊 · 事实账本</small></span>
+        </a>
+        <a class="yside-link" href="/tracker">
+          <span class="yside-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.8" y="5.3" width="16.4" height="14.9" rx="2.4"/><path d="M7.7 3.5v4M16.3 3.5v4M3.9 10h16.2M8.2 14.1l2.1 2.1 4.6-4.4"/></svg></span>
+          <span class="yside-txt"><strong>求职跟进</strong><small>跟进 · 面试 · 漏斗</small></span>
+        </a>
+    </nav>
+    <div class="yside-spacer"></div>
+    <button class="yside-kbtn" type="button" data-ux-palette>快速跳转 <kbd>⌘K</kbd></button>
+    <div class="yside-foot"><strong>本地模式 · 不自动投递</strong><small>资料保存在这台电脑</small></div>
+  </aside>
+  <div class="main-col">
+    <header class="topbar">
+    <div class="topbar-inner">
+      <a class="tb-brand" href="/" aria-label="油墩子求职工作台 首页">
+        <img class="tb-brand-mark" src="/static/youdunzi-cat.jpg" width="512" height="512" alt="" aria-hidden="true">
+        <span class="tb-brand-text">油墩子求职工作台</span>
+      </a>
+      <div class="tb-context"><span class="tb-section">简历</span><span class="tb-slash" aria-hidden="true">/</span><span class="tb-page">事实账本</span></div>
+      <nav class="top-actions" aria-label="快捷操作">
+        
+        <button class="tb-kbtn" type="button" data-ux-palette aria-label="快速跳转" title="快速跳转（⌘K）"><span class="tb-kbtn-ico" aria-hidden="true">⌕</span><span class="tb-kbtn-txt">快速跳转</span><kbd>⌘K</kbd></button>
+        <details class="tb-settings">
+            <summary class="tb-setbtn" aria-label="设置与工具菜单">设置与工具<span class="tb-caret" aria-hidden="true">▾</span></summary>
+            <div class="tb-menu">
+              <div class="tb-menu-title">设置与工具</div>
+              <a href="/ai"><strong>AI 设置</strong><small>模型、接口与调用日志</small></a>
+              <a href="/browser"><strong>平台登录</strong><small>受控 Chrome 登录与只读采集</small></a>
+              <a href="/tools"><strong>数据与工具</strong><small>备份恢复、MCP、Chrome 扩展</small></a>
+              <a href="/onboarding"><strong>新手指引</strong><small>六步上手进度</small></a>
+              <div class="tb-menu-foot">本地模式 · 不自动投递</div>
+            </div>
+          </details>
+      </nav>
+    </div>
+  </header>
+    <div class="ysubbar" aria-label="本组导航">
+    <div class="ysubbar-inner">
+      <nav class="ysubnav" aria-label="本组页面">
+        <a class="ysub-link" href="/resumes">底稿库</a>
+        <a class="ysub-link" href="/review">定制工坊</a>
+        <a class="ysub-link is-on" href="/facts" aria-current="page">事实账本</a>
+      </nav>
+    </div>
+  </div>
+    <main class="wrap fact-wrap">
+    <section class="hero fact-hero">
+      <div class="kicker">简历 · 事实账本</div>
+      <h1>事实账本</h1>
+      <p class="hero-sub">
+        账本只从<strong>事实底稿</strong>和<strong>当前在线简历</strong>里拆句子，不调用模型、不编不改。
+        每一条带原文、行号和来源指纹；确认和备注只写这本账本，<strong>不会改动任何源文档</strong>。
+        「未找到」只是本地账本没有依据，<strong>不等于造假</strong>。
+      </p>
+    </section>
+
+    <div id="errorBox" class="fact-alert fact-alert-error" role="alert" hidden></div>
+    <div id="noticeBox" class="fact-alert fact-alert-notice" role="status" hidden></div>
+
+    <section class="fact-card fact-overview" aria-label="账本概览">
+      <div class="fact-overview-head">
+        <div>
+          <h2>账本概览</h2>
+          <p class="fact-hint" id="ledgerMeta">正在读取账本…</p>
+        </div>
+        <div class="fact-actions">
+          <button id="syncBtn" class="btn btn-primary" type="button">一键同步</button>
+          <button id="checkBtn" class="btn" type="button">用当前简历对账</button>
+        </div>
+      </div>
+      <div class="fact-stats" aria-live="polite">
+        <div class="fact-stat"><span>总条目</span><strong id="statTotal">—</strong></div>
+        <div class="fact-stat"><span>可核对 / 可作为依据</span><strong id="statUsable">—</strong></div>
+        <div class="fact-stat"><span>本人已确认</span><strong id="statConfirmed">—</strong></div>
+        <div class="fact-stat"><span>未确认 / 禁写区</span><strong id="statBlocked">—</strong></div>
+      </div>
+      <div class="fact-progress-wrap">
+        <div class="fact-progress" role="progressbar" aria-labelledby="progressLabel" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBar">
+          <span id="progressFill"></span>
+        </div>
+        <p class="fact-hint" id="progressLabel">确认进度读取中…</p>
+      </div>
+      <div id="sourceList" class="fact-source-list" aria-label="账本来源文档"></div>
+      <p id="syncHint" class="fact-hint"></p>
+    </section>
+
+    <section id="uninitBox" class="fact-card fact-empty" hidden>
+      <h2>事实账本还没生成</h2>
+      <p>点上面的「一键同步」，会从 <code>profile/事实底稿.md</code> 和当前在线简历生成 <code>data/fact_ledger.json</code>。如果源文档之后有改动，再点一次会重新索引并保留你的确认与备注。</p>
+    </section>
+
+    <section class="fact-card" aria-label="账本条目">
+      <div class="fact-section-head">
+        <div>
+          <h2>账本条目 <span class="fact-count" id="factCount"></span></h2>
+          <p class="fact-hint">按类别或确认状态筛选，或搜索一句话里的关键词。来源原文在每条下面展开。</p>
+        </div>
+      </div>
+      <div class="fact-filters">
+        <label class="fact-field fact-field-search">
+          <span>搜索条目 / 来源 / 类别</span>
+          <input id="searchInput" class="fact-input" type="search" placeholder="例如：油墩子示例、ROI、2022、团队" autocomplete="off">
+        </label>
+        <label class="fact-field">
+          <span>类别</span>
+          <select id="categoryFilter" class="fact-input"><option value="all">全部类别</option></select>
+        </label>
+        <label class="fact-field">
+          <span>确认状态</span>
+          <select id="statusFilter" class="fact-input">
+            <option value="all">全部状态</option>
+            <option value="unconfirmed">仅未确认</option>
+            <option value="confirmed">仅本人已确认</option>
+            <option value="blocked">仅未确认 / 禁写区</option>
+            <option value="usable">仅可作为依据</option>
+          </select>
+        </label>
+      </div>
+      <p class="fact-hint" id="factFilterHint" aria-live="polite"></p>
+      <div id="factList" class="fact-list"></div>
+      <p id="factEmpty" class="fact-empty-note" hidden>当前筛选下没有条目。</p>
+    </section>
+
+    <details class="fact-card fact-textcheck" id="textCheckBox">
+      <summary><span>核对一段文字（可选）</span><span class="fact-hint">不自动改任何文档</span></summary>
+      <p class="fact-hint">把想核对的句子贴在下面。会检查数字、年份、月份、公司/学校名称和职责措辞能否在账本原文找到依据；只做本地字面比对。</p>
+      <label class="fact-field">
+        <span>待核对文字</span>
+        <textarea id="textInput" class="fact-input" rows="4" placeholder="例如：月 GMV 约 50 万，团队 5 人。"></textarea>
+      </label>
+      <div class="fact-actions fact-textcheck-actions">
+        <button id="textCheckBtn" class="btn" type="button">核对这段文字</button>
+        <span class="fact-hint">核对完只会显示在这里，不会写回简历。</span>
+      </div>
+      <div id="textCheckStale" class="fact-alert fact-alert-notice" hidden>账本在核对后有更新；下面仍是当时的快照，建议重新核对。</div>
+      <div id="textCheckSummary" class="fact-check-summary" hidden></div>
+      <div id="textCheckList" class="fact-check-list"></div>
+    </details>
+
+    <section id="checkSection" class="fact-card" aria-label="用当前简历对账" hidden>
+      <div class="fact-section-head">
+        <div>
+          <h2>用当前简历对账 <span class="fact-count" id="checkBadge"></span></h2>
+          <p class="fact-hint">只读取当前在线简历并比对账本，不会自动改简历。结果只是本地依据提示，请本人逐条核对。</p>
+        </div>
+      </div>
+      <p id="checkContext" class="fact-hint"></p>
+      <div id="checkStale" class="fact-alert fact-alert-notice" hidden>账本在本次对账后有更新（确认或同步）；下面仍是当时的快照，请再点一次「用当前简历对账」。</div>
+      <label id="recordWrap" class="fact-record" hidden>
+        <input id="recordCheck" type="checkbox">
+        <span>把这次核对摘要记到该岗位的账本检查记录里（只写 <code>data/fact_ledger.json</code> 的 checks，不改岗位状态，不改简历）</span>
+      </label>
+      <div id="checkSummary" class="fact-check-summary" aria-live="polite"></div>
+      <div class="fact-banner" role="note">
+        <strong>怎么读：</strong>「底稿支持」= 数字/时间/专名和原文语境对得上；「仅当前简历」= 事实底稿没有、只有当前在线简历里有；
+        「无法判断」= 本地关键词没法确定；「账本未找到依据」= 两个来源里都没找到。
+        <strong>未找到 ≠ 造假。</strong>
+      </div>
+      <div id="checkTabs" class="fact-tabs" role="tablist" aria-label="按核对结果筛选"></div>
+      <div id="checkList" class="fact-check-list"></div>
+      <p id="checkEmpty" class="fact-empty-note" hidden>这个筛选下没有核对条目。</p>
+    </section>
+  </main>
+
+  <footer class="fact-footer">
+    <p>仅在本机运行。账本与确认状态保存在 <code>data/fact_ledger.json</code>；不调用外部模型，不改事实底稿 / 在线简历 / 岗位库。未找到依据 ≠ 造假。</p>
+  </footer>
+
+  <div id="toast" class="fact-toast" role="status" aria-live="polite" hidden></div>
+    </div>
+  </div>
+
+  <nav class="ybotnav" aria-label="移动端主导航">
+    <a class="ybot-link" href="/search"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span><span>找工作</span></a>
+    <a class="ybot-link" href="/"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2.4"/><path d="M9 7.5V5.8A1.8 1.8 0 0 1 10.8 4h2.4A1.8 1.8 0 0 1 15 5.8v1.7M3.5 12.4h17M10.5 12.4v2h3v-2"/></svg></span><span>岗位管理</span></a>
+    <a class="ybot-link is-on" href="/resumes" aria-current="page"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.3 3.8h7.2l4.2 4.2v12.2H6.3z"/><path d="M13.3 3.9v4.3h4.3M9.3 12h5.4M9.3 15.4h5.4M9.3 18.2h3.2"/></svg></span><span>简历</span></a>
+    <a class="ybot-link" href="/tracker"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.8" y="5.3" width="16.4" height="14.9" rx="2.4"/><path d="M7.7 3.5v4M16.3 3.5v4M3.9 10h16.2M8.2 14.1l2.1 2.1 4.6-4.4"/></svg></span><span>求职跟进</span></a>
+    <button class="ybot-link ybot-jump" type="button" data-ux-palette aria-label="快速跳转" title="快速跳转"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg></span><span>跳转</span></button>
+  </nav>
+
+  <script src="/static/facts.js"></script>
+  <script src="/static/ux.js"></script>
+</body>
+</html>
